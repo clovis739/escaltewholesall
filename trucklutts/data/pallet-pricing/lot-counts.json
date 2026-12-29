@@ -1,0 +1,1124 @@
+{
+  "amazon-7-foot-high-piece": {
+    "pieces_per_lot": 20000,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Saved published lot quantity"
+  },
+  "amazon-blue-wrap-premium": {
+    "pieces_per_lot": 600,
+    "pallet_count": 26,
+    "estimated": true,
+    "quantity_evidence": "Saved published lot quantity"
+  },
+  "amazon-bulk-returns": {
+    "pieces_per_lot": 24000,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required"
+  },
+  "amazon-clothing": {
+    "pieces_per_lot": 24000,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Saved published lot quantity"
+  },
+  "amazon-grocery": {
+    "pieces_per_lot": 10000,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Saved published lot quantity"
+  },
+  "amazon-high-piece": {
+    "pieces_per_lot": 9000,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Saved published lot quantity"
+  },
+  "amazon-premium-mediums": {
+    "pieces_per_lot": 800,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Saved published lot quantity"
+  },
+  "amazon-mystery-general-merchandise": {
+    "pieces_per_lot": 8000,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Saved published lot quantity"
+  },
+  "amazon-shoes": {
+    "pieces_per_lot": 7000,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Saved published lot quantity"
+  },
+  "baby-gear": {
+    "pieces_per_lot": 600,
+    "pallet_count": 26,
+    "estimated": true,
+    "quantity_evidence": "Saved published lot quantity"
+  },
+  "bed-bath-beyond-truckload": {
+    "pieces_per_lot": 800,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Saved published lot quantity"
+  },
+  "costco-general-merchandise-truckload": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: exactly_1000"
+  },
+  "drug-store": {
+    "pieces_per_lot": 8000,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Saved published lot quantity"
+  },
+  "designer-mens-clothing-overstock-pallet": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: 21_cent_item"
+  },
+  "dollar-general": {
+    "pieces_per_lot": 10000,
+    "pallet_count": 26,
+    "estimated": true,
+    "quantity_evidence": "Saved published lot quantity"
+  },
+  "amazon-electronics-small-appliances": {
+    "pieces_per_lot": 5000,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Saved published lot quantity"
+  },
+  "harbor-freight-tools": {
+    "pieces_per_lot": 700,
+    "pallet_count": 25,
+    "estimated": true,
+    "quantity_evidence": "Saved published lot quantity"
+  },
+  "home-depot-general-merchandise": {
+    "pieces_per_lot": 800,
+    "pallet_count": 22,
+    "estimated": true,
+    "quantity_evidence": "Saved published lot quantity"
+  },
+  "home-depot-tools-hardware": {
+    "pieces_per_lot": 600,
+    "pallet_count": 22,
+    "estimated": true,
+    "quantity_evidence": "Saved published lot quantity"
+  },
+  "home-depot": {
+    "pieces_per_lot": 600,
+    "pallet_count": 23,
+    "estimated": true,
+    "quantity_evidence": "Saved published lot quantity"
+  },
+  "kohls-housewares-bedding": {
+    "pieces_per_lot": 700,
+    "pallet_count": 26,
+    "estimated": true,
+    "quantity_evidence": "Saved published lot quantity"
+  },
+  "lowes-home-improvement": {
+    "pieces_per_lot": 700,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Saved published lot quantity"
+  },
+  "new-bedding": {
+    "pieces_per_lot": 864,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Saved published lot quantity"
+  },
+  "new-modern-furniture": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: below_500"
+  },
+  "overstock-housewares-pallets": {
+    "pieces_per_lot": 500,
+    "pallet_count": 3,
+    "estimated": true,
+    "quantity_evidence": "Saved published lot quantity"
+  },
+  "paper-products-diapers-truckload": {
+    "pieces_per_lot": 5000,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Saved published lot quantity"
+  },
+  "sams-club-truckload": {
+    "pieces_per_lot": 600,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Saved published lot quantity"
+  },
+  "bp-sporting-goods": {
+    "pieces_per_lot": 2000,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Saved published lot quantity"
+  },
+  "target-bedding": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: exactly_1000"
+  },
+  "target-high-piece": {
+    "pieces_per_lot": 3000,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Saved published lot quantity"
+  },
+  "target-overstock-case-pack": {
+    "pieces_per_lot": 5000,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Saved published lot quantity"
+  },
+  "target-casepack-clothing": {
+    "pieces_per_lot": 15000,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Saved published lot quantity"
+  },
+  "target-clothing": {
+    "pieces_per_lot": 24000,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Saved published lot quantity"
+  },
+  "target-export-container": {
+    "pieces_per_lot": 6000,
+    "pallet_count": 20,
+    "estimated": true,
+    "quantity_evidence": "Saved published lot quantity"
+  },
+  "target-raw-general-merchandise": {
+    "pieces_per_lot": 3000,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Saved published lot quantity"
+  },
+  "target-premium-mediums": {
+    "pieces_per_lot": 800,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Saved published lot quantity"
+  },
+  "walmart-general-merchandise-truckload": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: exactly_1000"
+  },
+  "wayfair-furniture": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: below_500"
+  },
+  "wholesale-bed-in-bags-supplier": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: below_500"
+  },
+  "wholesale-bedding-pallets": {
+    "pieces_per_lot": 2000,
+    "pallet_count": 2,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required"
+  },
+  "wholesale-mens-dress-shirts": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: 21_cent_item"
+  },
+  "wholesale-mens-jeans-supplier": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: below_500"
+  },
+  "wholesale-mens-polo-shirts-bulk": {
+    "pieces_per_lot": 500,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Saved published lot quantity; pallet count estimated from the owner-described lot sizes"
+  },
+  "wholesale-mens-suits-overstock-bulk": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: below_500"
+  },
+  "wholesale-new-toys-overstock": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: below_500"
+  },
+  "wholesale-sheet-sets-bulk": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: below_500"
+  },
+  "target-toys": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Saved published lot quantity"
+  },
+  "ssw-walmart-high-piece-count": {
+    "pieces_per_lot": 26000,
+    "pallet_count": 26,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required"
+  },
+  "ssw-amazon-coffinbox": {
+    "pieces_per_lot": 24000,
+    "pallet_count": 16,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required; pallet count estimated from the owner-described lot sizes"
+  },
+  "ssw-baby-truck-load": {
+    "pieces_per_lot": 26000,
+    "pallet_count": 26,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required"
+  },
+  "ssw-ashley-furniture": {
+    "pieces_per_lot": 24000,
+    "pallet_count": 16,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required; pallet count estimated from the owner-described lot sizes"
+  },
+  "ssw-cvs-and-amazon-hba": {
+    "pieces_per_lot": 24000,
+    "pallet_count": 16,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required; pallet count estimated from the owner-described lot sizes"
+  },
+  "ssw-amazon-lpn-shoes": {
+    "pieces_per_lot": 24000,
+    "pallet_count": 16,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required; pallet count estimated from the owner-described lot sizes"
+  },
+  "ssw-amazon-fc-2": {
+    "pieces_per_lot": 24000,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required"
+  },
+  "ssw-high-value-shoes": {
+    "pieces_per_lot": 24000,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required"
+  },
+  "ssw-raw-lex1-lpn-raw-fc": {
+    "pieces_per_lot": 6500,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Saved published lot quantity"
+  },
+  "ssw-senix-tools": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: exactly_1000"
+  },
+  "ssw-shein-clothing": {
+    "pieces_per_lot": 24000,
+    "pallet_count": 16,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required; pallet count estimated from the owner-described lot sizes"
+  },
+  "ssw-target-general-merchandise": {
+    "pieces_per_lot": 26000,
+    "pallet_count": 26,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required"
+  },
+  "ssw-clothing-truckloads": {
+    "pieces_per_lot": 24000,
+    "pallet_count": 16,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required; pallet count estimated from the owner-described lot sizes"
+  },
+  "ssw-grocery-truckloads": {
+    "pieces_per_lot": 24000,
+    "pallet_count": 16,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required; pallet count estimated from the owner-described lot sizes"
+  },
+  "ssw-lowes-truckloads": {
+    "pieces_per_lot": 24000,
+    "pallet_count": 16,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required; pallet count estimated from the owner-described lot sizes"
+  },
+  "ssw-cvs-manifested": {
+    "pieces_per_lot": 24000,
+    "pallet_count": 16,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required; pallet count estimated from the owner-described lot sizes"
+  },
+  "ssw-rug-truckloads": {
+    "pieces_per_lot": 24000,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required"
+  },
+  "ssw-build-a-custom-load-florida": {
+    "pieces_per_lot": 24000,
+    "pallet_count": 16,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required; pallet count estimated from the owner-described lot sizes"
+  },
+  "ssw-amazon-fc-ft-payne-alabama": {
+    "pieces_per_lot": 6500,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Saved published lot quantity"
+  },
+  "ssw-amazon-sdf9-lpn": {
+    "pieces_per_lot": 7000,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Saved published lot quantity"
+  },
+  "ssw-kohls-manifested-general-merchandise": {
+    "pieces_per_lot": 24000,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required"
+  },
+  "ssw-target-fc-clothing": {
+    "pieces_per_lot": 15000,
+    "pallet_count": 10,
+    "estimated": true,
+    "quantity_evidence": "Saved published lot quantity; pallet count estimated from the owner-described lot sizes"
+  },
+  "ssw-manifested-amazon-lpn": {
+    "pieces_per_lot": 7000,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Saved published lot quantity"
+  },
+  "ssw-amazon-fc": {
+    "pieces_per_lot": 8000,
+    "pallet_count": 6,
+    "estimated": true,
+    "quantity_evidence": "Saved published lot quantity; pallet count estimated from the owner-described lot sizes"
+  },
+  "ssw-amazon-cha1-lpn": {
+    "pieces_per_lot": 7000,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Saved published lot quantity"
+  },
+  "ssw-online-returns": {
+    "pieces_per_lot": 1250,
+    "pallet_count": 28,
+    "estimated": true,
+    "quantity_evidence": "Saved published lot quantity"
+  },
+  "ssw-frito-truckload": {
+    "pieces_per_lot": 24000,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required"
+  },
+  "ssw-online-returns-truckload": {
+    "pieces_per_lot": 24000,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required"
+  },
+  "ssw-amazon-food-loads": {
+    "pieces_per_lot": 24000,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required"
+  },
+  "ssw-amazon-lpn": {
+    "pieces_per_lot": 24000,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required"
+  },
+  "ssw-amazon-monster-mediums": {
+    "pieces_per_lot": 28000,
+    "pallet_count": 28,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required"
+  },
+  "ssw-amazon-casepack": {
+    "pieces_per_lot": 22000,
+    "pallet_count": 22,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required"
+  },
+  "ssw-trget-mix-shoes": {
+    "pieces_per_lot": 24000,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required"
+  },
+  "ssw-trget-case-pack-apparel": {
+    "pieces_per_lot": 24000,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required"
+  },
+  "ssw-trget-mix-apparel": {
+    "pieces_per_lot": 24000,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required"
+  },
+  "ssw-trget-mix-undergarments": {
+    "pieces_per_lot": 24000,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required"
+  },
+  "ssw-target-hpc": {
+    "pieces_per_lot": 24000,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required"
+  },
+  "ssw-walmart-gm": {
+    "pieces_per_lot": 24000,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required"
+  },
+  "ssw-amazon-mystery-boxes": {
+    "pieces_per_lot": 24000,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required"
+  },
+  "ssw-mail-truck-loads": {
+    "pieces_per_lot": 24000,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required"
+  },
+  "ssw-amazon-lpn-3": {
+    "pieces_per_lot": 24000,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required"
+  },
+  "ssw-target-raw-gm-2": {
+    "pieces_per_lot": 24000,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required"
+  },
+  "ssw-amazon-lpn-clothing": {
+    "pieces_per_lot": 23000,
+    "pallet_count": 26,
+    "estimated": true,
+    "quantity_evidence": "Saved published lot quantity"
+  },
+  "ssw-cvs-hba": {
+    "pieces_per_lot": 24000,
+    "pallet_count": 16,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required; pallet count estimated from the owner-described lot sizes"
+  },
+  "ssw-amazon-high-piece-count": {
+    "pieces_per_lot": 24000,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required"
+  },
+  "ssw-target-casepack": {
+    "pieces_per_lot": 24000,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required"
+  },
+  "ssw-beverage-load": {
+    "pieces_per_lot": 24000,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required"
+  },
+  "ssw-target-raw-gm": {
+    "pieces_per_lot": 24000,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required"
+  },
+  "ssw-home-depot-turbo": {
+    "pieces_per_lot": 24000,
+    "pallet_count": 24,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required"
+  },
+  "ssw-grocery-mixed-truckloads": {
+    "pieces_per_lot": 25000,
+    "pallet_count": 25,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required"
+  },
+  "ssw-dollar-general": {
+    "pieces_per_lot": 26000,
+    "pallet_count": 26,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required"
+  },
+  "orotex-2989": {
+    "pieces_per_lot": 1200,
+    "pallet_count": 1,
+    "estimated": false,
+    "quantity_evidence": "Published pieces per pallet"
+  },
+  "orotex-4809": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: exactly_1000"
+  },
+  "orotex-5989": {
+    "pieces_per_lot": 24000,
+    "pallet_count": 16,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required; pallet count estimated from the owner-described lot sizes"
+  },
+  "orotex-6179": {
+    "pieces_per_lot": 1200,
+    "pallet_count": 1,
+    "estimated": false,
+    "quantity_evidence": "Published pieces per pallet"
+  },
+  "orotex-6116": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: exactly_1000"
+  },
+  "orotex-5935": {
+    "pieces_per_lot": 24000,
+    "pallet_count": 16,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required; pallet count estimated from the owner-described lot sizes"
+  },
+  "orotex-7022": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: 21_cent_item"
+  },
+  "orotex-3907": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: exactly_1000"
+  },
+  "orotex-9266": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "estimated": false,
+    "quantity_evidence": "Owner-set offered lot quantity: exactly_1000"
+  },
+  "orotex-4794": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: exactly_1000"
+  },
+  "orotex-5188": {
+    "pieces_per_lot": 24000,
+    "pallet_count": 16,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required; pallet count estimated from the owner-described lot sizes"
+  },
+  "orotex-3103": {
+    "pieces_per_lot": 1200,
+    "pallet_count": 1,
+    "estimated": false,
+    "quantity_evidence": "Published pieces per pallet"
+  },
+  "orotex-6182": {
+    "pieces_per_lot": 1200,
+    "pallet_count": 1,
+    "estimated": false,
+    "quantity_evidence": "Published pieces per pallet"
+  },
+  "orotex-6002": {
+    "pieces_per_lot": 24000,
+    "pallet_count": 16,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required; pallet count estimated from the owner-described lot sizes"
+  },
+  "orotex-5055": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "estimated": false,
+    "quantity_evidence": "Owner-set offered lot quantity: below_500"
+  },
+  "orotex-5079": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: exactly_1000"
+  },
+  "orotex-5061": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: exactly_1000"
+  },
+  "orotex-5049": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: exactly_1000"
+  },
+  "orotex-9247": {
+    "pieces_per_lot": 650,
+    "pallet_count": 1,
+    "estimated": false,
+    "quantity_evidence": "Published pieces per pallet"
+  },
+  "orotex-9224": {
+    "pieces_per_lot": 500,
+    "pallet_count": 1,
+    "estimated": false,
+    "quantity_evidence": "Published pieces per pallet"
+  },
+  "orotex-4406": {
+    "pieces_per_lot": 800,
+    "pallet_count": 1,
+    "estimated": false,
+    "quantity_evidence": "Published pieces per pallet"
+  },
+  "orotex-9102": {
+    "pieces_per_lot": 1100,
+    "pallet_count": 1,
+    "estimated": false,
+    "quantity_evidence": "Published pieces per pallet"
+  },
+  "orotex-6574": {
+    "pieces_per_lot": 700,
+    "pallet_count": 1,
+    "estimated": false,
+    "quantity_evidence": "Published pieces per pallet"
+  },
+  "orotex-6543": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "estimated": false,
+    "quantity_evidence": "Owner-set offered lot quantity: 21_cent_item"
+  },
+  "orotex-6552": {
+    "pieces_per_lot": 24000,
+    "pallet_count": 16,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required; pallet count estimated from the owner-described lot sizes"
+  },
+  "orotex-6583": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "estimated": false,
+    "quantity_evidence": "Owner-set offered lot quantity: 21_cent_item"
+  },
+  "orotex-6526": {
+    "pieces_per_lot": 1200,
+    "pallet_count": 1,
+    "estimated": false,
+    "quantity_evidence": "Published pieces per pallet"
+  },
+  "orotex-7008": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "estimated": false,
+    "quantity_evidence": "Owner-set offered lot quantity: exactly_1000"
+  },
+  "orotex-9207": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "estimated": false,
+    "quantity_evidence": "Owner-set offered lot quantity: exactly_1000"
+  },
+  "orotex-4450": {
+    "pieces_per_lot": 1200,
+    "pallet_count": 1,
+    "estimated": false,
+    "quantity_evidence": "Published pieces per pallet"
+  },
+  "orotex-6559": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: 21_cent_item"
+  },
+  "orotex-5109": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "estimated": false,
+    "quantity_evidence": "Owner-set offered lot quantity: exactly_1000"
+  },
+  "orotex-5087": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: exactly_1000"
+  },
+  "orotex-6110": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "estimated": false,
+    "quantity_evidence": "Owner-set offered lot quantity: 21_cent_item"
+  },
+  "orotex-5844": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: 21_cent_item"
+  },
+  "orotex-3090": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "estimated": false,
+    "quantity_evidence": "Owner-set offered lot quantity: exactly_1000"
+  },
+  "orotex-3651": {
+    "pieces_per_lot": 1200,
+    "pallet_count": 1,
+    "estimated": false,
+    "quantity_evidence": "Published pieces per pallet"
+  },
+  "orotex-3059": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "estimated": false,
+    "quantity_evidence": "Owner-set offered lot quantity: exactly_1000"
+  },
+  "orotex-3679": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "estimated": false,
+    "quantity_evidence": "Owner-set offered lot quantity: exactly_1000"
+  },
+  "orotex-4050": {
+    "pieces_per_lot": 800,
+    "pallet_count": 1,
+    "estimated": false,
+    "quantity_evidence": "Published pieces per pallet"
+  },
+  "orotex-3636": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: exactly_1000"
+  },
+  "orotex-5576": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: exactly_1000"
+  },
+  "orotex-5561": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: exactly_1000"
+  },
+  "orotex-2996": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "estimated": false,
+    "quantity_evidence": "Owner-set offered lot quantity: exactly_1000"
+  },
+  "orotex-6104": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: exactly_1000"
+  },
+  "orotex-5797": {
+    "pieces_per_lot": 24000,
+    "pallet_count": 16,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required; pallet count estimated from the owner-described lot sizes"
+  },
+  "orotex-3997": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: exactly_1000"
+  },
+  "orotex-5978": {
+    "pieces_per_lot": 24000,
+    "pallet_count": 16,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required; pallet count estimated from the owner-described lot sizes"
+  },
+  "orotex-4065": {
+    "pieces_per_lot": 1200,
+    "pallet_count": 1,
+    "estimated": false,
+    "quantity_evidence": "Published pieces per pallet"
+  },
+  "orotex-3698": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "estimated": false,
+    "quantity_evidence": "Owner-set offered lot quantity: exactly_1000"
+  },
+  "orotex-6580": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "estimated": false,
+    "quantity_evidence": "Owner-set offered lot quantity: 21_cent_item"
+  },
+  "orotex-5070": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: exactly_1000"
+  },
+  "orotex-3658": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "estimated": false,
+    "quantity_evidence": "Owner-set offered lot quantity: below_500"
+  },
+  "orotex-3008": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: exactly_1000"
+  },
+  "orotex-6172": {
+    "pieces_per_lot": 694,
+    "pallet_count": 1,
+    "estimated": false,
+    "quantity_evidence": "Published pieces per pallet"
+  },
+  "orotex-5970": {
+    "pieces_per_lot": 24000,
+    "pallet_count": 16,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required; pallet count estimated from the owner-described lot sizes"
+  },
+  "orotex-6176": {
+    "pieces_per_lot": 638,
+    "pallet_count": 1,
+    "estimated": false,
+    "quantity_evidence": "Published pieces per pallet"
+  },
+  "orotex-5983": {
+    "pieces_per_lot": 24000,
+    "pallet_count": 16,
+    "estimated": true,
+    "quantity_evidence": "Planning estimate: 1,000 pieces per pallet; admin review required; pallet count estimated from the owner-described lot sizes"
+  },
+  "orotex-6169": {
+    "pieces_per_lot": 700,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Published whole-lot count; pallet count estimated from the owner-described lot sizes"
+  },
+  "orotex-3938": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: exactly_1000"
+  },
+  "orotex-7429": {
+    "pieces_per_lot": 5040,
+    "pallet_count": 4,
+    "estimated": true,
+    "quantity_evidence": "Published whole-lot count; pallet count estimated from the owner-described lot sizes"
+  },
+  "orotex-8161": {
+    "pieces_per_lot": 500,
+    "pallet_count": 1,
+    "estimated": false,
+    "quantity_evidence": "Published pieces per pallet"
+  },
+  "orotex-8145": {
+    "pieces_per_lot": 500,
+    "pallet_count": 1,
+    "estimated": false,
+    "quantity_evidence": "Published pieces per pallet"
+  },
+  "orotex-6930": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "estimated": false,
+    "quantity_evidence": "Owner-set offered lot quantity: below_500"
+  },
+  "owner-american-eagle-aerie-apparel-500-piece-minimum": {
+    "pieces_per_lot": 500,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-provided pieces per offered lot; pallet allocation subject to admin review; pallet count estimated from the owner-described lot sizes"
+  },
+  "owner-arabic-brand-perfumes-50-unit-casepack": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: below_500"
+  },
+  "owner-boot-barn-mixed-western-boots-50-pair-minimum": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: below_500"
+  },
+  "owner-chicme-womens-clothing-200-units": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: below_500"
+  },
+  "owner-christmas-clothing-pallet-250-pieces": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "estimated": false,
+    "quantity_evidence": "Owner-set offered lot quantity: below_500"
+  },
+  "owner-converse-shoes-50-pair-minimum": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: below_500"
+  },
+  "owner-costco-mixed-mens-womens-clothing-250-pieces": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: below_500"
+  },
+  "owner-endless-rose-english-factory-500-unit-minimum": {
+    "pieces_per_lot": 500,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-provided pieces per offered lot; pallet allocation subject to admin review; pallet count estimated from the owner-described lot sizes"
+  },
+  "owner-essentials-fear-of-god-hoodies-100-pieces": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: below_500"
+  },
+  "owner-good-american-womens-apparel-moq-100": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: below_500"
+  },
+  "owner-kids-character-clothing-1000-units": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "estimated": false,
+    "quantity_evidence": "Owner-set offered lot quantity: exactly_1000"
+  },
+  "owner-kids-christmas-clothing-pallet-250-units": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "estimated": false,
+    "quantity_evidence": "Owner-set offered lot quantity: below_500"
+  },
+  "owner-lululemon-mixed-clothing-50-unit-casepack": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: below_500"
+  },
+  "owner-lulus-womens-apparel-1500": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-provided pieces per offered lot; pallet allocation subject to admin review; pallet count estimated from the owner-described lot sizes"
+  },
+  "owner-monrow-revolve-apparel-100-piece-minimum": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: below_500"
+  },
+  "owner-name-brand-mini-perfumes-150-units": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: below_500"
+  },
+  "owner-name-brand-sports-clothing-500-units": {
+    "pieces_per_lot": 500,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-provided pieces per offered lot; pallet allocation subject to admin review; pallet count estimated from the owner-described lot sizes"
+  },
+  "owner-nautica-mens-sleepwear-100-two-pack-sets": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: below_500"
+  },
+  "owner-nike-fanatics-sports-apparel-100-unit-minimum": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: below_500"
+  },
+  "owner-ohio-state-jackets-hoodies-100-unit-minimum": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: below_500"
+  },
+  "owner-preloved-lululemon-clothing-100-unit-minimum": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: below_500"
+  },
+  "owner-tom-ford-perfume-50-unit-casepack": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: below_500"
+  },
+  "owner-tommy-hilfiger-jackets-100-unit-minimum": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: below_500"
+  },
+  "owner-womens-evening-gowns-150-unit-casepack": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: 21_cent_item"
+  },
+  "owner-womens-new-shoes-150-pair-minimum": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "estimated": true,
+    "quantity_evidence": "Owner-set offered lot quantity: below_500"
+  }
+}

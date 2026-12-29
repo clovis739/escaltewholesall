@@ -1,0 +1,84 @@
+{
+  "id": "owner-milwaukee-tools-gaylord-20-25-new-in-box",
+  "slug": "milwaukee-tools-gaylord-20-25-new-in-box",
+  "title": "Milwaukee Tools Gaylord - 20 to 25 New-in-Box Tools",
+  "brand": "Milwaukee",
+  "category_slug": "tools-hardware",
+  "condition": "NEW",
+  "condition_detail": "New in box, Home Depot stock; some retail boxes show shelf wear",
+  "units": 20,
+  "minimum_order_units": 20,
+  "total_available_units": null,
+  "unit_price_cents": 3000,
+  "price_cents": 60000,
+  "currency": "USD",
+  "price_basis": "One gaylord of 20 to 25 tools",
+  "unit_counting": "One unit is one boxed tool, kit or accessory. Price is figured on the minimum of 20.",
+  "available_lots": 1,
+  "status": "ACTIVE",
+  "gallery_status": "ready",
+  "lot_size": "PALLET",
+  "pallet_count": 1,
+  "description": "A gaylord of 20 to 25 mixed Milwaukee tools from Home Depot stock, new in box. Milwaukee is one of the most trusted professional power tool brands, and its M18, M12 and FUEL lines hold their resale value well.\n\nThe photos show the kind of mix these gaylords carry: M18 and M12 FUEL power tools such as drills, impact wrenches, grinders and nailers, M18 REDLITHIUM battery and charger starter kits, PACKOUT socket sets, wrench sets, drill bit sets, screwdrivers, tape measures, lasers, BOLT hard hats, work wear, tool bags and hard cases.\n\nAt $600 for the gaylord, the tools work out to about $24 to $30 each, which leaves strong resale margin for tool resellers, flea market and swap meet vendors, online marketplace sellers and TikTok live sellers.\n\nEach gaylord's exact contents vary, and some retail boxes show shelf wear. Ask our team about the current gaylord before you order.",
+  "spanish_title": "Gaylord de herramientas Milwaukee - 20 a 25 herramientas nuevas en caja",
+  "spanish_description": "Un gaylord con 20 a 25 herramientas Milwaukee mixtas de inventario de Home Depot, nuevas en caja. Milwaukee es una de las marcas de herramientas eléctricas profesionales más confiables, y sus líneas M18, M12 y FUEL mantienen bien su valor de reventa.\n\nLas fotos muestran el tipo de mezcla que traen estos gaylords: herramientas eléctricas M18 y M12 FUEL como taladros, llaves de impacto, esmeriladoras y clavadoras, kits de inicio de batería y cargador M18 REDLITHIUM, juegos de dados PACKOUT, juegos de llaves, juegos de brocas, desarmadores, cintas métricas, láseres, cascos BOLT, ropa de trabajo, bolsas de herramientas y estuches rígidos.\n\nA 600 USD por gaylord, las herramientas salen en unos 24 a 30 USD cada una, lo que deja un buen margen de reventa para revendedores de herramientas, vendedores de tianguis y swap meets, vendedores en marketplaces en línea y en vivos de TikTok.\n\nEl contenido exacto de cada gaylord varía, y algunas cajas de venta muestran desgaste de anaquel. Pregunta a nuestro equipo por el gaylord actual antes de hacer tu pedido.",
+  "source_photo_directory": "milwaukee-tools-gaylord-20-25-new-in-box",
+  "photo_directory": "/images/products/milwaukee-tools-gaylord-20-25-new-in-box/",
+  "photos": [
+    {
+      "filename": "01-milwaukee-gaylord-m18-fuel-drill-accessories.jpg",
+      "url": "/images/products/milwaukee-tools-gaylord-20-25-new-in-box/01-milwaukee-gaylord-m18-fuel-drill-accessories.jpg",
+      "alt": "Gaylord of boxed Milwaukee tools, batteries and accessories",
+      "description": "Mixed Milwaukee stock laid out from a gaylord: M18 drill, M18 FUEL impact wrench, M18 and M12 batteries, Shockwave drill bit set, screwdrivers, BOLT hard hats, a work vest and accessories.",
+      "sha256": "dc73be326f998a246305b7ca36fa76babcbda17a2a9fde0b7ae957fb212bfe7c",
+      "width": 1280,
+      "height": 1094,
+      "byte_size": 331159,
+      "gallery_order": 1
+    },
+    {
+      "filename": "02-milwaukee-gaylord-m18-fuel-packout-sockets.jpg",
+      "url": "/images/products/milwaukee-tools-gaylord-20-25-new-in-box/02-milwaukee-gaylord-m18-fuel-packout-sockets.jpg",
+      "alt": "Gaylord of Milwaukee M18 FUEL and M12 FUEL tools with cases",
+      "description": "Milwaukee gaylord with an M18 FUEL grinder, M12 FUEL tool, 106-piece PACKOUT socket set, laser, ratcheting wrenches, tape measures and hard cases.",
+      "sha256": "d79bab637039136d4c5c511d047bb597f1091e255e8eed1a1c2777551949fce6",
+      "width": 1280,
+      "height": 976,
+      "byte_size": 277583,
+      "gallery_order": 2
+    },
+    {
+      "filename": "03-milwaukee-gaylord-nailer-wrench-set-cases.jpg",
+      "url": "/images/products/milwaukee-tools-gaylord-20-25-new-in-box/03-milwaukee-gaylord-nailer-wrench-set-cases.jpg",
+      "alt": "Gaylord of Milwaukee tools, wrench set, nailer and bags",
+      "description": "Milwaukee gaylord with an M18 FUEL nailer, MAX BITE combination wrench set, M12 FUEL tool, BOLT hard hats, tool bags, a work jacket and hard cases.",
+      "sha256": "180ddf6de4417d3f29767dee7095be229bc7b0c8fc05c0f746e51a198097c535",
+      "width": 1280,
+      "height": 1169,
+      "byte_size": 283830,
+      "gallery_order": 3
+    },
+    {
+      "filename": "04-milwaukee-m18-battery-starter-kits.jpg",
+      "url": "/images/products/milwaukee-tools-gaylord-20-25-new-in-box/04-milwaukee-m18-battery-starter-kits.jpg",
+      "alt": "Gaylord of boxed Milwaukee M18 REDLITHIUM battery starter kits",
+      "description": "Boxed Milwaukee M18 REDLITHIUM battery and charger starter kits, each marked $337 total value on the box.",
+      "sha256": "ac460a21111117476f268ff0d08740d380be08571e95b3a6d5002844ffcb5f75",
+      "width": 1280,
+      "height": 960,
+      "byte_size": 273049,
+      "gallery_order": 4
+    }
+  ],
+  "review_notes": [
+    "Owner message: Home Depot Milwaukee tools gaylord, $600, 20 to 25 new in box tools, mixed.",
+    "Units set to 20 (the stated minimum) at $30 so units x unit price = $600."
+  ],
+  "specifications": {
+    "Tools per gaylord": "20 to 25",
+    "Source": "Home Depot stock",
+    "Product lines pictured": "M18, M12, FUEL, REDLITHIUM, PACKOUT, BOLT"
+  },
+  "provided_by": "Store owner",
+  "provided_on": "2026-12-21"
+}

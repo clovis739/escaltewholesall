@@ -1,0 +1,18 @@
+# Dependencies, generated output, downloaded inventory and private local files.
+node_modules/
+.next*/
+.tmp/
+.git/
+.netlify/
+out/
+build/
+uploads/
+public/
+data/**/*.json
+data/**/*.html
+data/**/*.csv
+package-lock.json
+next-env.d.ts
+*.tsbuildinfo
+.env*
+__pycache__/

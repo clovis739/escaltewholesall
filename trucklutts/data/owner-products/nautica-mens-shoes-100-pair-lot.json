@@ -1,0 +1,140 @@
+{
+  "id": "owner-nautica-mens-shoes-100-pair-lot",
+  "slug": "nautica-mens-shoes-100-pair-lot",
+  "title": "Nautica Men's Shoes - 100 Pairs, New in Box",
+  "brand": "Nautica",
+  "category_slug": "footwear",
+  "condition": "NEW",
+  "condition_detail": "New with box (owner reported)",
+  "units": 100,
+  "minimum_order_units": 100,
+  "total_available_units": null,
+  "unit_price_cents": 700,
+  "price_cents": 70000,
+  "currency": "USD",
+  "price_basis": "One order of 100 pairs",
+  "unit_counting": "One unit is one pair of shoes.",
+  "available_lots": 1,
+  "status": "ACTIVE",
+  "gallery_status": "ready",
+  "lot_size": "CASE",
+  "pallet_count": 0,
+  "sizes": "Mixed men's sizes",
+  "description": "A 100-pair wholesale lot of Nautica men's shoes, new in their original boxes. Nautica is a well-known American lifestyle brand, and this assortment covers the casual styles shoppers look for every day.\n\nThe photos show clean white court sneakers with black stripes or navy heels, black low-tops, retro joggers in grey and olive, navy mesh sport sneakers, brown runners, and knit sneakers in beige and cream. Several pairs carry OrthoLite comfort foam insole tags.\n\nBoxed, branded footwear is easy to display and sell, which makes this lot a good fit for shoe stores, clothing boutiques, online sellers and market vendors.\n\nThe exact mix of styles, colours and sizes varies by shipment. Ask our team for the current breakdown before you order.",
+  "spanish_title": "Calzado Nautica para hombre - 100 pares, nuevos en caja",
+  "spanish_description": "Lote mayorista de 100 pares de calzado Nautica para hombre, nuevos en sus cajas originales. Nautica es una reconocida marca estadounidense de estilo de vida, y este surtido reúne los estilos casuales que los clientes buscan todos los días.\n\nLas fotos muestran tenis tipo court blancos con franjas negras o talón azul marino, tenis negros de corte bajo, joggers retro en gris y verde olivo, tenis deportivos de malla azul marino, runners cafés y tenis de tejido en beige y crema. Varios pares llevan etiquetas de plantillas de espuma OrthoLite.\n\nEl calzado de marca en caja es fácil de exhibir y vender, por lo que este lote es ideal para zapaterías, boutiques de ropa, vendedores en línea y comerciantes de mercado.\n\nLa combinación exacta de estilos, colores y tallas varía según el envío. Pide a nuestro equipo el desglose actual antes de hacer tu pedido.",
+  "source_photo_directory": "nautica-mens-shoes-100-pair-lot",
+  "photo_directory": "/images/products/nautica-mens-shoes-100-pair-lot/",
+  "photos": [
+    {
+      "filename": "01-nautica-white-court-sneaker-black-stripe.jpg",
+      "url": "/images/products/nautica-mens-shoes-100-pair-lot/01-nautica-white-court-sneaker-black-stripe.jpg",
+      "alt": "Pair of Nautica white court sneakers with a black side stripe in the box",
+      "description": "Nautica court sneakers in white with suede-look panels, a black side stripe and brown stitched welt.",
+      "sha256": "79e39b02404f8390cb71e0e339f15c8ec31e515540cedc7c4a397c2a0daec7d3",
+      "width": 960,
+      "height": 1280,
+      "byte_size": 210140,
+      "gallery_order": 1
+    },
+    {
+      "filename": "02-nautica-retro-jogger-grey-olive.jpg",
+      "url": "/images/products/nautica-mens-shoes-100-pair-lot/02-nautica-retro-jogger-grey-olive.jpg",
+      "alt": "Pair of Nautica retro jogger sneakers in grey and cream with olive stripes in the box",
+      "description": "Nautica retro joggers in light grey and cream with olive-green side stripes and a white sole.",
+      "sha256": "0ab634e7f57ac594575854d34d8c9f49df0a47d11cdab01d9b8462370e6c38d6",
+      "width": 960,
+      "height": 1280,
+      "byte_size": 248160,
+      "gallery_order": 2
+    },
+    {
+      "filename": "03-nautica-navy-mesh-sport-sneaker.jpg",
+      "url": "/images/products/nautica-mens-shoes-100-pair-lot/03-nautica-navy-mesh-sport-sneaker.jpg",
+      "alt": "Pair of Nautica navy mesh sport sneakers with an OrthoLite tag in the box",
+      "description": "Nautica sport sneakers in navy mesh with black overlays and a grey-and-blue sole, with the OrthoLite insole tag.",
+      "sha256": "8bb8e234816a9c84099363255cd0c228537c6e9e8016eff053803477fdf0f832",
+      "width": 960,
+      "height": 1280,
+      "byte_size": 292724,
+      "gallery_order": 3
+    },
+    {
+      "filename": "04-nautica-black-low-top-sneaker.jpg",
+      "url": "/images/products/nautica-mens-shoes-100-pair-lot/04-nautica-black-low-top-sneaker.jpg",
+      "alt": "Pair of Nautica black pebbled low-top sneakers with white laces in the box",
+      "description": "Nautica low-top sneakers in black pebbled finish with white laces and a white cupsole.",
+      "sha256": "3b7c7fa63ee746aa05bf9bab1300febe5f06cf2304510339f27914764527e519",
+      "width": 960,
+      "height": 1280,
+      "byte_size": 222417,
+      "gallery_order": 4
+    },
+    {
+      "filename": "05-nautica-white-perforated-court-sneaker.jpg",
+      "url": "/images/products/nautica-mens-shoes-100-pair-lot/05-nautica-white-perforated-court-sneaker.jpg",
+      "alt": "Pair of Nautica white perforated court sneakers with a navy heel in the box",
+      "description": "Nautica court sneakers in white perforated finish with a navy heel tab and white sole.",
+      "sha256": "adad2901b767a3453754f3abcba8c58feab5830f350919d4747f833bd7d97534",
+      "width": 960,
+      "height": 1280,
+      "byte_size": 171526,
+      "gallery_order": 5
+    },
+    {
+      "filename": "06-nautica-brown-runner-sneaker.jpg",
+      "url": "/images/products/nautica-mens-shoes-100-pair-lot/06-nautica-brown-runner-sneaker.jpg",
+      "alt": "Pair of Nautica brown runner sneakers in the box",
+      "description": "Nautica runners in brown with textured mesh panels, brown laces and a cream sole.",
+      "sha256": "e66909a7b57dd1eaff5d1195497436cfef677503fa1aab487165ba9a91119e09",
+      "width": 960,
+      "height": 1280,
+      "byte_size": 250215,
+      "gallery_order": 6
+    },
+    {
+      "filename": "07-nautica-beige-knit-sneaker-ortholite.jpg",
+      "url": "/images/products/nautica-mens-shoes-100-pair-lot/07-nautica-beige-knit-sneaker-ortholite.jpg",
+      "alt": "Pair of Nautica beige knit sneakers with an OrthoLite comfort foam insole tag in the box",
+      "description": "Nautica knit sneakers in beige and cream with a sculpted white sole and OrthoLite comfort foam insoles.",
+      "sha256": "55dbd7ece7564389e5657bd9259f4be1fe0880431e7efa40c5f28a61f1344c7d",
+      "width": 960,
+      "height": 1280,
+      "byte_size": 240386,
+      "gallery_order": 7
+    },
+    {
+      "filename": "08-nautica-beige-platform-sneaker.jpg",
+      "url": "/images/products/nautica-mens-shoes-100-pair-lot/08-nautica-beige-platform-sneaker.jpg",
+      "alt": "Pair of Nautica beige lace-up sneakers on a white platform sole in the box",
+      "description": "Nautica lace-up sneakers in beige suede-look finish on a ribbed white platform sole.",
+      "sha256": "3a1eec069618d808c2252571743204788dcde88700cb6bbdfe8fe6546877db59",
+      "width": 960,
+      "height": 1280,
+      "byte_size": 174358,
+      "gallery_order": 8
+    },
+    {
+      "filename": "09-nautica-cream-knit-runner.jpg",
+      "url": "/images/products/nautica-mens-shoes-100-pair-lot/09-nautica-cream-knit-runner.jpg",
+      "alt": "Pair of Nautica cream knit running sneakers with tan accents in the box",
+      "description": "Nautica running sneakers in cream knit with tan accents and a cushioned white sole.",
+      "sha256": "bb4614a2caa6fab8383692452cc9a85da9c93569ad6bc2a307a77750156bd79f",
+      "width": 960,
+      "height": 1280,
+      "byte_size": 190146,
+      "gallery_order": 9
+    }
+  ],
+  "review_notes": [
+    "Owner message: Nautical (Nautica) men's shoes, 100-pair lot, $700, new with box, original. Brand spelled NAUTICA on the shoes.",
+    "Authenticity is the owner's claim."
+  ],
+  "specifications": {
+    "Styles pictured": "Court sneakers, low-tops, retro joggers, sport sneakers, runners, knit sneakers",
+    "Packaging": "Each pair in its original Nautica box",
+    "Authenticity": "Original branded stock (owner reported)"
+  },
+  "provided_by": "Store owner",
+  "provided_on": "2026-12-20"
+}

@@ -1,0 +1,485 @@
+{
+  "costco-general-merchandise-truckload": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "rule": "exactly_1000",
+    "previous_pieces_per_lot": 1000,
+    "owner_requested": true
+  },
+  "designer-mens-clothing-overstock-pallet": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "rule": "21_cent_item",
+    "previous_pieces_per_lot": 500,
+    "owner_requested": true
+  },
+  "new-modern-furniture": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "rule": "below_500",
+    "previous_pieces_per_lot": 120,
+    "owner_requested": true
+  },
+  "orotex-2996": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "rule": "exactly_1000",
+    "previous_pieces_per_lot": 1000,
+    "owner_requested": true
+  },
+  "orotex-3008": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "rule": "exactly_1000",
+    "previous_pieces_per_lot": 1000,
+    "owner_requested": true
+  },
+  "orotex-3059": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "rule": "exactly_1000",
+    "previous_pieces_per_lot": 1000,
+    "owner_requested": true
+  },
+  "orotex-3090": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "rule": "exactly_1000",
+    "previous_pieces_per_lot": 1000,
+    "owner_requested": true
+  },
+  "orotex-3636": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "rule": "exactly_1000",
+    "previous_pieces_per_lot": 1000,
+    "owner_requested": true
+  },
+  "orotex-3658": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "rule": "below_500",
+    "previous_pieces_per_lot": 250,
+    "owner_requested": true
+  },
+  "orotex-3679": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "rule": "exactly_1000",
+    "previous_pieces_per_lot": 1000,
+    "owner_requested": true
+  },
+  "orotex-3698": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "rule": "exactly_1000",
+    "previous_pieces_per_lot": 1000,
+    "owner_requested": true
+  },
+  "orotex-3907": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "rule": "exactly_1000",
+    "previous_pieces_per_lot": 1000,
+    "owner_requested": true
+  },
+  "orotex-3938": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "rule": "exactly_1000",
+    "previous_pieces_per_lot": 1000,
+    "owner_requested": true
+  },
+  "orotex-3997": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "rule": "exactly_1000",
+    "previous_pieces_per_lot": 1000,
+    "owner_requested": true
+  },
+  "orotex-4794": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "rule": "exactly_1000",
+    "previous_pieces_per_lot": 1000,
+    "owner_requested": true
+  },
+  "orotex-4809": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "rule": "exactly_1000",
+    "previous_pieces_per_lot": 1000,
+    "owner_requested": true
+  },
+  "orotex-5049": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "rule": "exactly_1000",
+    "previous_pieces_per_lot": 1000,
+    "owner_requested": true
+  },
+  "orotex-5055": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "rule": "below_500",
+    "previous_pieces_per_lot": 400,
+    "owner_requested": true
+  },
+  "orotex-5061": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "rule": "exactly_1000",
+    "previous_pieces_per_lot": 1000,
+    "owner_requested": true
+  },
+  "orotex-5070": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "rule": "exactly_1000",
+    "previous_pieces_per_lot": 1000,
+    "owner_requested": true
+  },
+  "orotex-5079": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "rule": "exactly_1000",
+    "previous_pieces_per_lot": 1000,
+    "owner_requested": true
+  },
+  "orotex-5087": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "rule": "exactly_1000",
+    "previous_pieces_per_lot": 1000,
+    "owner_requested": true
+  },
+  "orotex-5109": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "rule": "exactly_1000",
+    "previous_pieces_per_lot": 1000,
+    "owner_requested": true
+  },
+  "orotex-5561": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "rule": "exactly_1000",
+    "previous_pieces_per_lot": 1000,
+    "owner_requested": true
+  },
+  "orotex-5576": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "rule": "exactly_1000",
+    "previous_pieces_per_lot": 1000,
+    "owner_requested": true
+  },
+  "orotex-5844": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "rule": "21_cent_item",
+    "previous_pieces_per_lot": 24000,
+    "owner_requested": true
+  },
+  "orotex-6104": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "rule": "exactly_1000",
+    "previous_pieces_per_lot": 1000,
+    "owner_requested": true
+  },
+  "orotex-6110": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "rule": "21_cent_item",
+    "previous_pieces_per_lot": 1300,
+    "owner_requested": true
+  },
+  "orotex-6116": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "rule": "exactly_1000",
+    "previous_pieces_per_lot": 1000,
+    "owner_requested": true
+  },
+  "orotex-6543": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "rule": "21_cent_item",
+    "previous_pieces_per_lot": 250,
+    "owner_requested": true
+  },
+  "orotex-6559": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "rule": "21_cent_item",
+    "previous_pieces_per_lot": 24000,
+    "owner_requested": true
+  },
+  "orotex-6580": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "rule": "21_cent_item",
+    "previous_pieces_per_lot": 650,
+    "owner_requested": true
+  },
+  "orotex-6583": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "rule": "21_cent_item",
+    "previous_pieces_per_lot": 742,
+    "owner_requested": true
+  },
+  "orotex-6930": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "rule": "below_500",
+    "previous_pieces_per_lot": 250,
+    "owner_requested": true
+  },
+  "orotex-7008": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "rule": "exactly_1000",
+    "previous_pieces_per_lot": 1000,
+    "owner_requested": true
+  },
+  "orotex-7022": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "rule": "21_cent_item",
+    "previous_pieces_per_lot": 500,
+    "owner_requested": true
+  },
+  "orotex-9207": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "rule": "exactly_1000",
+    "previous_pieces_per_lot": 1000,
+    "owner_requested": true
+  },
+  "orotex-9266": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "rule": "exactly_1000",
+    "previous_pieces_per_lot": 1000,
+    "owner_requested": true
+  },
+  "owner-arabic-brand-perfumes-50-unit-casepack": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "rule": "below_500",
+    "previous_pieces_per_lot": 50,
+    "owner_requested": true
+  },
+  "owner-boot-barn-mixed-western-boots-50-pair-minimum": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "rule": "below_500",
+    "previous_pieces_per_lot": 50,
+    "owner_requested": true
+  },
+  "owner-chicme-womens-clothing-200-units": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "rule": "below_500",
+    "previous_pieces_per_lot": 200,
+    "owner_requested": true
+  },
+  "owner-christmas-clothing-pallet-250-pieces": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "rule": "below_500",
+    "previous_pieces_per_lot": 250,
+    "owner_requested": true
+  },
+  "owner-converse-shoes-50-pair-minimum": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "rule": "below_500",
+    "previous_pieces_per_lot": 50,
+    "owner_requested": true
+  },
+  "owner-costco-mixed-mens-womens-clothing-250-pieces": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "rule": "below_500",
+    "previous_pieces_per_lot": 250,
+    "owner_requested": true
+  },
+  "owner-essentials-fear-of-god-hoodies-100-pieces": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "rule": "below_500",
+    "previous_pieces_per_lot": 100,
+    "owner_requested": true
+  },
+  "owner-good-american-womens-apparel-moq-100": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "rule": "below_500",
+    "previous_pieces_per_lot": 100,
+    "owner_requested": true
+  },
+  "owner-kids-character-clothing-1000-units": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "rule": "exactly_1000",
+    "previous_pieces_per_lot": 1000,
+    "owner_requested": true
+  },
+  "owner-kids-christmas-clothing-pallet-250-units": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "rule": "below_500",
+    "previous_pieces_per_lot": 250,
+    "owner_requested": true
+  },
+  "owner-lululemon-mixed-clothing-50-unit-casepack": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "rule": "below_500",
+    "previous_pieces_per_lot": 50,
+    "owner_requested": true
+  },
+  "owner-monrow-revolve-apparel-100-piece-minimum": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "rule": "below_500",
+    "previous_pieces_per_lot": 100,
+    "owner_requested": true
+  },
+  "owner-name-brand-mini-perfumes-150-units": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "rule": "below_500",
+    "previous_pieces_per_lot": 150,
+    "owner_requested": true
+  },
+  "owner-nautica-mens-sleepwear-100-two-pack-sets": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "rule": "below_500",
+    "previous_pieces_per_lot": 100,
+    "owner_requested": true
+  },
+  "owner-nike-fanatics-sports-apparel-100-unit-minimum": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "rule": "below_500",
+    "previous_pieces_per_lot": 100,
+    "owner_requested": true
+  },
+  "owner-ohio-state-jackets-hoodies-100-unit-minimum": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "rule": "below_500",
+    "previous_pieces_per_lot": 100,
+    "owner_requested": true
+  },
+  "owner-preloved-lululemon-clothing-100-unit-minimum": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "rule": "below_500",
+    "previous_pieces_per_lot": 100,
+    "owner_requested": true
+  },
+  "owner-tom-ford-perfume-50-unit-casepack": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "rule": "below_500",
+    "previous_pieces_per_lot": 50,
+    "owner_requested": true
+  },
+  "owner-tommy-hilfiger-jackets-100-unit-minimum": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "rule": "below_500",
+    "previous_pieces_per_lot": 100,
+    "owner_requested": true
+  },
+  "owner-womens-evening-gowns-150-unit-casepack": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "rule": "21_cent_item",
+    "previous_pieces_per_lot": 150,
+    "owner_requested": true
+  },
+  "owner-womens-new-shoes-150-pair-minimum": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "rule": "below_500",
+    "previous_pieces_per_lot": 150,
+    "owner_requested": true
+  },
+  "ssw-senix-tools": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "rule": "exactly_1000",
+    "previous_pieces_per_lot": 1000,
+    "owner_requested": true
+  },
+  "target-bedding": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "rule": "exactly_1000",
+    "previous_pieces_per_lot": 1000,
+    "owner_requested": true
+  },
+  "walmart-general-merchandise-truckload": {
+    "pieces_per_lot": 1500,
+    "pallet_count": 1,
+    "rule": "exactly_1000",
+    "previous_pieces_per_lot": 1000,
+    "owner_requested": true
+  },
+  "wayfair-furniture": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "rule": "below_500",
+    "previous_pieces_per_lot": 150,
+    "owner_requested": true
+  },
+  "wholesale-bed-in-bags-supplier": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "rule": "below_500",
+    "previous_pieces_per_lot": 120,
+    "owner_requested": true
+  },
+  "wholesale-mens-dress-shirts": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "rule": "21_cent_item",
+    "previous_pieces_per_lot": 300,
+    "owner_requested": true
+  },
+  "wholesale-mens-jeans-supplier": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "rule": "below_500",
+    "previous_pieces_per_lot": 360,
+    "owner_requested": true
+  },
+  "wholesale-mens-suits-overstock-bulk": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "rule": "below_500",
+    "previous_pieces_per_lot": 100,
+    "owner_requested": true
+  },
+  "wholesale-new-toys-overstock": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "rule": "below_500",
+    "previous_pieces_per_lot": 400,
+    "owner_requested": true
+  },
+  "wholesale-sheet-sets-bulk": {
+    "pieces_per_lot": 1000,
+    "pallet_count": 1,
+    "rule": "below_500",
+    "previous_pieces_per_lot": 240,
+    "owner_requested": true
+  }
+}

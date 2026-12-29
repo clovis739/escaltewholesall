@@ -1,0 +1,562 @@
+{
+  "changed": 69,
+  "by_rule": {
+    "below_500": 29,
+    "exactly_1000": 30,
+    "21_cent_item": 10
+  },
+  "products": [
+    {
+      "id": "costco-general-merchandise-truckload",
+      "previous_units": 1000,
+      "units": 1500,
+      "previous_price_cents": 745000,
+      "price_cents": 1117500,
+      "rule": "exactly_1000"
+    },
+    {
+      "id": "designer-mens-clothing-overstock-pallet",
+      "previous_units": 500,
+      "units": 1000,
+      "previous_price_cents": 10500,
+      "price_cents": 21000,
+      "rule": "21_cent_item"
+    },
+    {
+      "id": "new-modern-furniture",
+      "previous_units": 120,
+      "units": 1000,
+      "previous_price_cents": 995000,
+      "price_cents": 8291667,
+      "rule": "below_500"
+    },
+    {
+      "id": "orotex-2996",
+      "previous_units": 1000,
+      "units": 1500,
+      "previous_price_cents": 20000,
+      "price_cents": 30000,
+      "rule": "exactly_1000"
+    },
+    {
+      "id": "orotex-3008",
+      "previous_units": 1000,
+      "units": 1500,
+      "previous_price_cents": 20000,
+      "price_cents": 30000,
+      "rule": "exactly_1000"
+    },
+    {
+      "id": "orotex-3059",
+      "previous_units": 1000,
+      "units": 1500,
+      "previous_price_cents": 20000,
+      "price_cents": 30000,
+      "rule": "exactly_1000"
+    },
+    {
+      "id": "orotex-3090",
+      "previous_units": 1000,
+      "units": 1500,
+      "previous_price_cents": 20000,
+      "price_cents": 30000,
+      "rule": "exactly_1000"
+    },
+    {
+      "id": "orotex-3636",
+      "previous_units": 1000,
+      "units": 1500,
+      "previous_price_cents": 20000,
+      "price_cents": 30000,
+      "rule": "exactly_1000"
+    },
+    {
+      "id": "orotex-3658",
+      "previous_units": 250,
+      "units": 1000,
+      "previous_price_cents": 5000,
+      "price_cents": 20000,
+      "rule": "below_500"
+    },
+    {
+      "id": "orotex-3679",
+      "previous_units": 1000,
+      "units": 1500,
+      "previous_price_cents": 20000,
+      "price_cents": 30000,
+      "rule": "exactly_1000"
+    },
+    {
+      "id": "orotex-3698",
+      "previous_units": 1000,
+      "units": 1500,
+      "previous_price_cents": 20000,
+      "price_cents": 30000,
+      "rule": "exactly_1000"
+    },
+    {
+      "id": "orotex-3907",
+      "previous_units": 1000,
+      "units": 1500,
+      "previous_price_cents": 20000,
+      "price_cents": 30000,
+      "rule": "exactly_1000"
+    },
+    {
+      "id": "orotex-3938",
+      "previous_units": 1000,
+      "units": 1500,
+      "previous_price_cents": 20000,
+      "price_cents": 30000,
+      "rule": "exactly_1000"
+    },
+    {
+      "id": "orotex-3997",
+      "previous_units": 1000,
+      "units": 1500,
+      "previous_price_cents": 20000,
+      "price_cents": 30000,
+      "rule": "exactly_1000"
+    },
+    {
+      "id": "orotex-4794",
+      "previous_units": 1000,
+      "units": 1500,
+      "previous_price_cents": 20000,
+      "price_cents": 30000,
+      "rule": "exactly_1000"
+    },
+    {
+      "id": "orotex-4809",
+      "previous_units": 1000,
+      "units": 1500,
+      "previous_price_cents": 100000,
+      "price_cents": 150000,
+      "rule": "exactly_1000"
+    },
+    {
+      "id": "orotex-5049",
+      "previous_units": 1000,
+      "units": 1500,
+      "previous_price_cents": 20000,
+      "price_cents": 30000,
+      "rule": "exactly_1000"
+    },
+    {
+      "id": "orotex-5055",
+      "previous_units": 400,
+      "units": 1000,
+      "previous_price_cents": 8000,
+      "price_cents": 20000,
+      "rule": "below_500"
+    },
+    {
+      "id": "orotex-5061",
+      "previous_units": 1000,
+      "units": 1500,
+      "previous_price_cents": 20000,
+      "price_cents": 30000,
+      "rule": "exactly_1000"
+    },
+    {
+      "id": "orotex-5070",
+      "previous_units": 1000,
+      "units": 1500,
+      "previous_price_cents": 20000,
+      "price_cents": 30000,
+      "rule": "exactly_1000"
+    },
+    {
+      "id": "orotex-5079",
+      "previous_units": 1000,
+      "units": 1500,
+      "previous_price_cents": 20000,
+      "price_cents": 30000,
+      "rule": "exactly_1000"
+    },
+    {
+      "id": "orotex-5087",
+      "previous_units": 1000,
+      "units": 1500,
+      "previous_price_cents": 20000,
+      "price_cents": 30000,
+      "rule": "exactly_1000"
+    },
+    {
+      "id": "orotex-5109",
+      "previous_units": 1000,
+      "units": 1500,
+      "previous_price_cents": 20000,
+      "price_cents": 30000,
+      "rule": "exactly_1000"
+    },
+    {
+      "id": "orotex-5561",
+      "previous_units": 1000,
+      "units": 1500,
+      "previous_price_cents": 20000,
+      "price_cents": 30000,
+      "rule": "exactly_1000"
+    },
+    {
+      "id": "orotex-5576",
+      "previous_units": 1000,
+      "units": 1500,
+      "previous_price_cents": 20000,
+      "price_cents": 30000,
+      "rule": "exactly_1000"
+    },
+    {
+      "id": "orotex-5844",
+      "previous_units": 24000,
+      "units": 1000,
+      "previous_price_cents": 504000,
+      "price_cents": 21000,
+      "rule": "21_cent_item"
+    },
+    {
+      "id": "orotex-6104",
+      "previous_units": 1000,
+      "units": 1500,
+      "previous_price_cents": 20000,
+      "price_cents": 30000,
+      "rule": "exactly_1000"
+    },
+    {
+      "id": "orotex-6110",
+      "previous_units": 1300,
+      "units": 1000,
+      "previous_price_cents": 27300,
+      "price_cents": 21000,
+      "rule": "21_cent_item"
+    },
+    {
+      "id": "orotex-6116",
+      "previous_units": 1000,
+      "units": 1500,
+      "previous_price_cents": 20000,
+      "price_cents": 30000,
+      "rule": "exactly_1000"
+    },
+    {
+      "id": "orotex-6543",
+      "previous_units": 250,
+      "units": 1000,
+      "previous_price_cents": 5250,
+      "price_cents": 21000,
+      "rule": "21_cent_item"
+    },
+    {
+      "id": "orotex-6559",
+      "previous_units": 24000,
+      "units": 1000,
+      "previous_price_cents": 504000,
+      "price_cents": 21000,
+      "rule": "21_cent_item"
+    },
+    {
+      "id": "orotex-6580",
+      "previous_units": 650,
+      "units": 1000,
+      "previous_price_cents": 13650,
+      "price_cents": 21000,
+      "rule": "21_cent_item"
+    },
+    {
+      "id": "orotex-6583",
+      "previous_units": 742,
+      "units": 1000,
+      "previous_price_cents": 15582,
+      "price_cents": 21000,
+      "rule": "21_cent_item"
+    },
+    {
+      "id": "orotex-6930",
+      "previous_units": 250,
+      "units": 1000,
+      "previous_price_cents": 57500,
+      "price_cents": 230000,
+      "rule": "below_500"
+    },
+    {
+      "id": "orotex-7008",
+      "previous_units": 1000,
+      "units": 1500,
+      "previous_price_cents": 20000,
+      "price_cents": 30000,
+      "rule": "exactly_1000"
+    },
+    {
+      "id": "orotex-7022",
+      "previous_units": 500,
+      "units": 1000,
+      "previous_price_cents": 10500,
+      "price_cents": 21000,
+      "rule": "21_cent_item"
+    },
+    {
+      "id": "orotex-9207",
+      "previous_units": 1000,
+      "units": 1500,
+      "previous_price_cents": 20000,
+      "price_cents": 30000,
+      "rule": "exactly_1000"
+    },
+    {
+      "id": "orotex-9266",
+      "previous_units": 1000,
+      "units": 1500,
+      "previous_price_cents": 20000,
+      "price_cents": 30000,
+      "rule": "exactly_1000"
+    },
+    {
+      "id": "owner-arabic-brand-perfumes-50-unit-casepack",
+      "previous_units": 50,
+      "units": 1000,
+      "previous_price_cents": 5000,
+      "price_cents": 100000,
+      "rule": "below_500"
+    },
+    {
+      "id": "owner-boot-barn-mixed-western-boots-50-pair-minimum",
+      "previous_units": 50,
+      "units": 1000,
+      "previous_price_cents": 12500,
+      "price_cents": 250000,
+      "rule": "below_500"
+    },
+    {
+      "id": "owner-chicme-womens-clothing-200-units",
+      "previous_units": 200,
+      "units": 1000,
+      "previous_price_cents": 4000,
+      "price_cents": 20000,
+      "rule": "below_500"
+    },
+    {
+      "id": "owner-christmas-clothing-pallet-250-pieces",
+      "previous_units": 250,
+      "units": 1000,
+      "previous_price_cents": 5000,
+      "price_cents": 20000,
+      "rule": "below_500"
+    },
+    {
+      "id": "owner-converse-shoes-50-pair-minimum",
+      "previous_units": 50,
+      "units": 1000,
+      "previous_price_cents": 10000,
+      "price_cents": 200000,
+      "rule": "below_500"
+    },
+    {
+      "id": "owner-costco-mixed-mens-womens-clothing-250-pieces",
+      "previous_units": 250,
+      "units": 1000,
+      "previous_price_cents": 5000,
+      "price_cents": 20000,
+      "rule": "below_500"
+    },
+    {
+      "id": "owner-essentials-fear-of-god-hoodies-100-pieces",
+      "previous_units": 100,
+      "units": 1000,
+      "previous_price_cents": 12000,
+      "price_cents": 120000,
+      "rule": "below_500"
+    },
+    {
+      "id": "owner-good-american-womens-apparel-moq-100",
+      "previous_units": 100,
+      "units": 1000,
+      "previous_price_cents": 2000,
+      "price_cents": 20000,
+      "rule": "below_500"
+    },
+    {
+      "id": "owner-kids-character-clothing-1000-units",
+      "previous_units": 1000,
+      "units": 1500,
+      "previous_price_cents": 20000,
+      "price_cents": 30000,
+      "rule": "exactly_1000"
+    },
+    {
+      "id": "owner-kids-christmas-clothing-pallet-250-units",
+      "previous_units": 250,
+      "units": 1000,
+      "previous_price_cents": 5000,
+      "price_cents": 20000,
+      "rule": "below_500"
+    },
+    {
+      "id": "owner-lululemon-mixed-clothing-50-unit-casepack",
+      "previous_units": 50,
+      "units": 1000,
+      "previous_price_cents": 1000,
+      "price_cents": 20000,
+      "rule": "below_500"
+    },
+    {
+      "id": "owner-monrow-revolve-apparel-100-piece-minimum",
+      "previous_units": 100,
+      "units": 1000,
+      "previous_price_cents": 2000,
+      "price_cents": 20000,
+      "rule": "below_500"
+    },
+    {
+      "id": "owner-name-brand-mini-perfumes-150-units",
+      "previous_units": 150,
+      "units": 1000,
+      "previous_price_cents": 3750,
+      "price_cents": 25000,
+      "rule": "below_500"
+    },
+    {
+      "id": "owner-nautica-mens-sleepwear-100-two-pack-sets",
+      "previous_units": 100,
+      "units": 1000,
+      "previous_price_cents": 2000,
+      "price_cents": 20000,
+      "rule": "below_500"
+    },
+    {
+      "id": "owner-nike-fanatics-sports-apparel-100-unit-minimum",
+      "previous_units": 100,
+      "units": 1000,
+      "previous_price_cents": 2000,
+      "price_cents": 20000,
+      "rule": "below_500"
+    },
+    {
+      "id": "owner-ohio-state-jackets-hoodies-100-unit-minimum",
+      "previous_units": 100,
+      "units": 1000,
+      "previous_price_cents": 12000,
+      "price_cents": 120000,
+      "rule": "below_500"
+    },
+    {
+      "id": "owner-preloved-lululemon-clothing-100-unit-minimum",
+      "previous_units": 100,
+      "units": 1000,
+      "previous_price_cents": 2000,
+      "price_cents": 20000,
+      "rule": "below_500"
+    },
+    {
+      "id": "owner-tom-ford-perfume-50-unit-casepack",
+      "previous_units": 50,
+      "units": 1000,
+      "previous_price_cents": 5000,
+      "price_cents": 100000,
+      "rule": "below_500"
+    },
+    {
+      "id": "owner-tommy-hilfiger-jackets-100-unit-minimum",
+      "previous_units": 100,
+      "units": 1000,
+      "previous_price_cents": 2000,
+      "price_cents": 20000,
+      "rule": "below_500"
+    },
+    {
+      "id": "owner-womens-evening-gowns-150-unit-casepack",
+      "previous_units": 150,
+      "units": 1000,
+      "previous_price_cents": 3150,
+      "price_cents": 21000,
+      "rule": "21_cent_item"
+    },
+    {
+      "id": "owner-womens-new-shoes-150-pair-minimum",
+      "previous_units": 150,
+      "units": 1000,
+      "previous_price_cents": 27000,
+      "price_cents": 180000,
+      "rule": "below_500"
+    },
+    {
+      "id": "ssw-senix-tools",
+      "previous_units": 1000,
+      "units": 1500,
+      "previous_price_cents": 199750,
+      "price_cents": 299625,
+      "rule": "exactly_1000"
+    },
+    {
+      "id": "target-bedding",
+      "previous_units": 1000,
+      "units": 1500,
+      "previous_price_cents": 695000,
+      "price_cents": 1042500,
+      "rule": "exactly_1000"
+    },
+    {
+      "id": "walmart-general-merchandise-truckload",
+      "previous_units": 1000,
+      "units": 1500,
+      "previous_price_cents": 845000,
+      "price_cents": 1267500,
+      "rule": "exactly_1000"
+    },
+    {
+      "id": "wayfair-furniture",
+      "previous_units": 150,
+      "units": 1000,
+      "previous_price_cents": 495000,
+      "price_cents": 3300000,
+      "rule": "below_500"
+    },
+    {
+      "id": "wholesale-bed-in-bags-supplier",
+      "previous_units": 120,
+      "units": 1000,
+      "previous_price_cents": 12000,
+      "price_cents": 100000,
+      "rule": "below_500"
+    },
+    {
+      "id": "wholesale-mens-dress-shirts",
+      "previous_units": 300,
+      "units": 1000,
+      "previous_price_cents": 6300,
+      "price_cents": 21000,
+      "rule": "21_cent_item"
+    },
+    {
+      "id": "wholesale-mens-jeans-supplier",
+      "previous_units": 360,
+      "units": 1000,
+      "previous_price_cents": 7200,
+      "price_cents": 20000,
+      "rule": "below_500"
+    },
+    {
+      "id": "wholesale-mens-suits-overstock-bulk",
+      "previous_units": 100,
+      "units": 1000,
+      "previous_price_cents": 2000,
+      "price_cents": 20000,
+      "rule": "below_500"
+    },
+    {
+      "id": "wholesale-new-toys-overstock",
+      "previous_units": 400,
+      "units": 1000,
+      "previous_price_cents": 40000,
+      "price_cents": 100000,
+      "rule": "below_500"
+    },
+    {
+      "id": "wholesale-sheet-sets-bulk",
+      "previous_units": 240,
+      "units": 1000,
+      "previous_price_cents": 24000,
+      "price_cents": 100000,
+      "rule": "below_500"
+    }
+  ]
+}

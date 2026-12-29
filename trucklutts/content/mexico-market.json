@@ -1,0 +1,12 @@
+{
+  "country": "MX",
+  "locale": "es-MX",
+  "displayCurrency": "MXN",
+  "sourceCurrency": "USD",
+  "usdToMxn": 19.0228,
+  "rateDate": "2026-11-20",
+  "verifiedAt": "2026-11-23",
+  "rateSource": "Banco de México, FIX determinado el 20 de noviembre de 2026",
+  "rateSourceUrl": "https://www.banxico.org.mx/SieInternet/consultarDirectorioInternetAction.do?accion=consultarCuadro&idCuadro=CF102&locale=es&sector=7",
+  "estimated": true
+}

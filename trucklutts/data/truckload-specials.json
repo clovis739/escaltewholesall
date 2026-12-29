@@ -1,0 +1,1421 @@
+{
+  "deprecated": true,
+  "replacement_catalog": "./truckloads/catalog.json",
+  "snapshot_warning": "Historical collection from the first two requests. Use truckloads/catalog.json for the complete, live-page-verified normalized catalog. This snapshot is retained as an import/editorial reference.",
+  "source_url": "https://www.truckloadliquidations.com/truckload-specials",
+  "collected_on": "2026-11-22",
+  "currency": "USD",
+  "product_count": 32,
+  "description_type": "Original summaries of the linked product descriptions",
+  "notes": [
+    "Includes every product linked by View More Details on the specials page; related-product recommendations are excluded.",
+    "Prices and specifications reflect the source pages accessed on the collection date and may change. The specials and detail pages sometimes disagree; both prices are preserved without choosing a current price.",
+    "Availability is as reported by the detail pages, not independently confirmed. Product categories describe possible contents, not guaranteed manifests.",
+    "Expanded with products reached through the truckload-deals category directory. Products are deduplicated by linked product URL and local id, not solely by the supplier's product code.",
+    "New products have null specials_price and price_mismatch because they were not on the original specials page. Historical WAS, struck-through and starting-at prices are recorded separately from detail_price. Null means unavailable or not verified."
+  ],
+  "products": [
+    {
+      "id": "target-premium-mediums",
+      "name": "Target Premium Mediums Truckload",
+      "product_code": "TGTPMED1",
+      "source_url": "https://www.truckloadliquidations.com/target-mediums-truckload",
+      "specials_price": 16900,
+      "detail_price": 16900,
+      "price_mismatch": false,
+      "availability": "in_stock",
+      "description": "A mixed load of medium and large Target goods sourced from distribution centers. Inventory is mainly overstock and shelf pulls, suited to discount shops, auctions and export resale. Possible contents include televisions, toys, kitchen equipment, furniture, baby supplies and outdoor goods. Clothing and small items are excluded.",
+      "specials_load_size": "24-26 pallets",
+      "detail_load_size": "24 tall pallets",
+      "estimated_original_retail": 66000,
+      "piece_count": {
+        "min": 800,
+        "max": 800,
+        "approximate": true
+      },
+      "condition": "Mostly overstock",
+      "ships_from": [
+        "NC",
+        "TX"
+      ],
+      "shipping_business_days": {
+        "min": 5,
+        "max": 5,
+        "after": "payment",
+        "approximate": true
+      },
+      "data_notes": [
+        "Pallet quantities differ between the specials and detail pages."
+      ],
+      "categories": [
+        "target-liquidation-truckloads",
+        "bin-store-truckloads",
+        "general-merchandise-truckload"
+      ],
+      "listed_on": [
+        "https://www.truckloadliquidations.com/truckload-specials",
+        "https://www.truckloadliquidations.com/truckload-deals"
+      ]
+    },
+    {
+      "id": "amazon-high-piece",
+      "name": "Amazon High Piece Truckload",
+      "product_code": "AMZHPC",
+      "source_url": "https://www.truckloadliquidations.com/amazon-high-piece-bin-store-truckload",
+      "specials_price": 15900,
+      "detail_price": 16900,
+      "price_mismatch": true,
+      "availability": "in_stock",
+      "description": "Thousands of smaller Amazon goods intended for bin stores and other volume resellers. The assortment can include phone accessories, beauty supplies, kitchen utensils, toys, personal care goods and household accessories. Loads come directly from distribution centers in Florida and Texas and are described as mainly overstock.",
+      "specials_load_size": "24 pallets",
+      "detail_load_size": "24 pallets",
+      "estimated_original_retail": 55000,
+      "piece_count": {
+        "min": 9000,
+        "max": null,
+        "approximate": true
+      },
+      "condition": "Mostly overstock",
+      "ships_from": [
+        "FL",
+        "TX"
+      ],
+      "shipping_business_days": {
+        "min": 5,
+        "max": 7,
+        "after": "payment",
+        "approximate": true
+      },
+      "data_notes": [
+        "The specials price is $1,000 below the detail-page price."
+      ],
+      "categories": [
+        "amazon-truckloads",
+        "bin-store-truckloads",
+        "general-merchandise-truckload"
+      ],
+      "listed_on": [
+        "https://www.truckloadliquidations.com/truckload-specials",
+        "https://www.truckloadliquidations.com/truckload-deals"
+      ]
+    },
+    {
+      "id": "target-overstock-case-pack",
+      "name": "Target Overstock Case Pack Truckload",
+      "product_code": "TGTCP1",
+      "source_url": "https://www.truckloadliquidations.com/target-case-pack-truckload",
+      "specials_price": 13900,
+      "detail_price": 14900,
+      "price_mismatch": true,
+      "availability": "in_stock",
+      "description": "Case-packed Target merchandise across home, kitchen, toys, electronics, clothing, bedding, outdoor, tools and office categories. Intended for resellers needing substantial item counts and a varied assortment, with direct shipment from North Carolina or Texas. The specification table labels the goods new overstock, while the breakdown also mentions customer returns.",
+      "specials_load_size": "24 pallets",
+      "detail_load_size": "24 large, approximately 6-foot pallets",
+      "estimated_original_retail": 60000,
+      "piece_count": {
+        "min": 5000,
+        "max": 8000,
+        "approximate": true
+      },
+      "condition": "New overstock according to specification table; breakdown also mentions returns",
+      "ships_from": [
+        "NC",
+        "TX"
+      ],
+      "shipping_business_days": {
+        "min": 5,
+        "max": 7,
+        "after": "payment",
+        "approximate": true
+      },
+      "data_notes": [
+        "The specials price is $1,000 below the detail-page price.",
+        "Condition statements differ within the detail page."
+      ],
+      "categories": [
+        "target-liquidation-truckloads",
+        "bin-store-truckloads",
+        "general-merchandise-truckload"
+      ],
+      "listed_on": [
+        "https://www.truckloadliquidations.com/truckload-specials",
+        "https://www.truckloadliquidations.com/truckload-deals"
+      ]
+    },
+    {
+      "id": "lowes-home-improvement",
+      "name": "Lowes Home Improvement Truckload",
+      "product_code": "LOWTK1",
+      "source_url": "https://www.truckloadliquidations.com/lowes-truckload",
+      "specials_price": 9900,
+      "detail_price": 9900,
+      "price_mismatch": false,
+      "availability": "in_stock",
+      "description": "Assorted Lowe's home improvement returns, including larger goods such as appliances, air conditioners, patio products and lawn equipment. Distribution-center shipments offer mixed categories for discount retailers, liquidation businesses and exporters. Merchandise is described as open box and customer returns.",
+      "specials_load_size": "Full truckload",
+      "detail_load_size": "24 pallets",
+      "estimated_original_retail": 30000,
+      "piece_count": {
+        "min": 700,
+        "max": 800,
+        "approximate": true
+      },
+      "condition": "Open box / returns",
+      "ships_from": [
+        "NC",
+        "GA",
+        "FL",
+        "WY",
+        "CA"
+      ],
+      "shipping_business_days": null,
+      "data_notes": [
+        "The detail page includes Georgia among shipping origins; the specials page does not."
+      ],
+      "categories": [
+        "tools-truckloads"
+      ],
+      "listed_on": [
+        "https://www.truckloadliquidations.com/truckload-specials",
+        "https://www.truckloadliquidations.com/truckload-deals"
+      ]
+    },
+    {
+      "id": "target-high-piece",
+      "name": "Target High Piece Truckload",
+      "product_code": "TGTHPC",
+      "source_url": "https://www.truckloadliquidations.com/target-bin-store-truckload",
+      "specials_price": 17900,
+      "detail_price": 15900,
+      "price_mismatch": true,
+      "availability": "in_stock",
+      "description": "Small Target consumer goods for bin stores and other retailers selling high volumes of individual items. Most inventory is described as new overstock. Possible contents include electronics accessories, kitchen gadgets, toys, personal care items, school supplies and seasonal goods. Loads ship directly from North Carolina and Texas distribution centers.",
+      "specials_load_size": "24 pallets",
+      "detail_load_size": "24 pallets",
+      "estimated_original_retail": 60000,
+      "piece_count": {
+        "min": 3000,
+        "max": 4000,
+        "approximate": true
+      },
+      "condition": "Mostly overstock",
+      "ships_from": [
+        "NC",
+        "TX"
+      ],
+      "shipping_business_days": {
+        "min": 5,
+        "max": 5,
+        "after": "payment",
+        "approximate": true
+      },
+      "data_notes": [
+        "The specials price is $2,000 above the detail-page price."
+      ],
+      "categories": [
+        "target-liquidation-truckloads",
+        "bin-store-truckloads",
+        "general-merchandise-truckload"
+      ],
+      "listed_on": [
+        "https://www.truckloadliquidations.com/truckload-specials",
+        "https://www.truckloadliquidations.com/truckload-deals"
+      ]
+    },
+    {
+      "id": "amazon-premium-mediums",
+      "name": "Amazon Premium Mediums Truckload",
+      "product_code": "AMZMED2",
+      "source_url": "https://www.truckloadliquidations.com/amazon-medium-truckload",
+      "specials_price": 14900,
+      "detail_price": 14900,
+      "price_mismatch": false,
+      "availability": "in_stock",
+      "description": "Mixed medium-sized Amazon products for shops, auctions and online resale. Possible inventory includes toys, kitchenware, electronics, small furniture, sporting equipment, garden goods and home accessories. The seller says pallets are shipped from distribution centers without prior picking. Conditions include open box goods and overstock.",
+      "specials_load_size": "24 tall pallets",
+      "detail_load_size": "24 tall pallets",
+      "estimated_original_retail": 45000,
+      "piece_count": {
+        "min": 800,
+        "max": 1000,
+        "approximate": true
+      },
+      "condition": "Open box / overstock",
+      "ships_from": [
+        "AL",
+        "AR",
+        "TN"
+      ],
+      "shipping_business_days": {
+        "min": 7,
+        "max": 10,
+        "after": "payment",
+        "approximate": true
+      },
+      "data_notes": [
+        "The specials page lists only Alabama as the shipping origin; the detail page also lists Arkansas and Tennessee."
+      ],
+      "categories": [
+        "amazon-truckloads",
+        "general-merchandise-truckload"
+      ],
+      "listed_on": [
+        "https://www.truckloadliquidations.com/truckload-specials",
+        "https://www.truckloadliquidations.com/truckload-deals"
+      ]
+    },
+    {
+      "id": "amazon-electronics-small-appliances",
+      "name": "Amazon Electronics / Small Appliances",
+      "product_code": "ELCTK1",
+      "source_url": "https://www.truckloadliquidations.com/electronics-truckload-liquidation",
+      "specials_price": 16900,
+      "detail_price": 15900,
+      "price_mismatch": true,
+      "availability": "in_stock",
+      "description": "Amazon-channel electronics and compact appliances in assorted brands. Possible goods include audio equipment, air fryers, coffee makers, massage devices, printers and other consumer gadgets. The load is described as primarily overstock, with additional shelf pulls, new items and open box inventory, shipping from New Jersey.",
+      "specials_load_size": "24 pallets",
+      "detail_load_size": "24 pallets",
+      "estimated_original_retail": null,
+      "piece_count": {
+        "min": 5000,
+        "max": 8000,
+        "approximate": true
+      },
+      "condition": "Open box / overstock",
+      "ships_from": [
+        "NJ"
+      ],
+      "shipping_business_days": {
+        "min": 5,
+        "max": 7,
+        "after": "payment",
+        "approximate": true
+      },
+      "data_notes": [
+        "The specials price is $1,000 above the detail-page price.",
+        "The source also uses code ELCTK1 for Home Depot Hardware Truckload 1B; the two products have different URLs and local ids."
+      ],
+      "categories": [
+        "amazon-truckloads",
+        "electronics-truckload-liquidation",
+        "general-merchandise-truckload"
+      ],
+      "listed_on": [
+        "https://www.truckloadliquidations.com/truckload-specials",
+        "https://www.truckloadliquidations.com/truckload-deals"
+      ]
+    },
+    {
+      "id": "target-clothing",
+      "name": "Target Clothing Truckload",
+      "product_code": "TGTMCL9",
+      "source_url": "https://www.truckloadliquidations.com/target-clothing-truckload",
+      "specials_price": 32900,
+      "detail_price": 32900,
+      "price_mismatch": false,
+      "availability": "in_stock",
+      "description": "New tagged Target apparel for adults, children and babies, spanning mixed seasons, brands, styles and sizes. Possible contents include tops, trousers, dresses, sweaters and activewear. Overstock and shelf pulls are packed in Gaylord pallets, with approximately 1,000 garments per pallet, for volume clothing resale.",
+      "specials_load_size": "24 pallets",
+      "detail_load_size": "24 Gaylord pallets",
+      "estimated_original_retail": 150000,
+      "piece_count": {
+        "min": 24000,
+        "max": 24000,
+        "approximate": true
+      },
+      "condition": "New overstock with tags; also includes shelf pulls",
+      "ships_from": [
+        "NC",
+        "TX"
+      ],
+      "shipping_business_days": null,
+      "data_notes": [],
+      "categories": [
+        "target-liquidation-truckloads",
+        "wholesale-clothing-surplus-truckloads",
+        "bin-store-truckloads"
+      ],
+      "listed_on": [
+        "https://www.truckloadliquidations.com/truckload-specials",
+        "https://www.truckloadliquidations.com/truckload-deals"
+      ]
+    },
+    {
+      "id": "amazon-bulk-returns",
+      "name": "Amazon Bulk Returns Truckload",
+      "product_code": "AMZBK2",
+      "source_url": "https://www.truckloadliquidations.com/amazon-bulk-returns-truckload",
+      "specials_price": 4900,
+      "detail_price": 4900,
+      "price_mismatch": false,
+      "availability": "in_stock",
+      "description": "A lower-priced assortment of Amazon returns shipped from Tennessee. Inventory can include furniture, patio goods, appliances, housewares, electronics, toys and bedding. Contents may be returned, open box or damaged, making sorting and possible repair relevant to resale. The specification identifies a full 53-foot truck rather than an item count.",
+      "specials_load_size": "24 pallet spaces",
+      "detail_load_size": "24 pallet spaces; full 53-foot truckload",
+      "estimated_original_retail": null,
+      "piece_count": null,
+      "condition": "Customer returns, open box and some damaged goods",
+      "ships_from": [
+        "TN"
+      ],
+      "shipping_business_days": null,
+      "data_notes": [
+        "No numeric piece count is published in the specification table."
+      ],
+      "categories": [
+        "amazon-truckloads",
+        "general-merchandise-truckload"
+      ],
+      "listed_on": [
+        "https://www.truckloadliquidations.com/truckload-specials",
+        "https://www.truckloadliquidations.com/truckload-deals"
+      ]
+    },
+    {
+      "id": "baby-gear",
+      "name": "Baby Gear Truckload",
+      "product_code": "BGTIN2",
+      "source_url": "https://www.truckloadliquidations.com/baby-truckload",
+      "specials_price": 14900,
+      "detail_price": 13900,
+      "price_mismatch": true,
+      "availability": "in_stock",
+      "description": "Assorted baby equipment from a department-store distribution center in Indiana. Possible contents include car seats, strollers, high chairs, safety gates, play yards, activity centers and nursery accessories. The seller describes mostly overstock alongside shelf pulls and open box returns, aimed at baby retailers and other resellers.",
+      "specials_load_size": "26 pallets",
+      "detail_load_size": "26 pallets",
+      "estimated_original_retail": null,
+      "piece_count": {
+        "min": 600,
+        "max": 600,
+        "approximate": true
+      },
+      "condition": "Open box / overstock; also includes shelf pulls",
+      "ships_from": [
+        "IN"
+      ],
+      "shipping_business_days": {
+        "min": 5,
+        "max": 7,
+        "after": "payment",
+        "approximate": true
+      },
+      "data_notes": [
+        "The specials price is $1,000 above the detail-page price."
+      ],
+      "categories": [
+        "toys-truckload-liquidations"
+      ],
+      "listed_on": [
+        "https://www.truckloadliquidations.com/truckload-specials",
+        "https://www.truckloadliquidations.com/truckload-deals"
+      ]
+    },
+    {
+      "id": "drug-store",
+      "name": "Drug Store Truckload",
+      "product_code": "CVSTK1",
+      "source_url": "https://www.truckloadliquidations.com/cvs-hba-truckload",
+      "specials_price": 18900,
+      "detail_price": 17900,
+      "price_mismatch": true,
+      "availability": "in_stock",
+      "description": "Small everyday drug-store goods shipped from Pennsylvania, including cosmetics, hair care, grooming items, medicines, first aid supplies, baby essentials, supplements and oral care. Intended for bin stores and other volume resale channels. Inventory descriptions mention overstock, shelf pulls and returns, and the page gives conflicting item quantities.",
+      "specials_load_size": "24 pallets",
+      "detail_load_size": "24 pallets",
+      "estimated_original_retail": 65000,
+      "piece_count": {
+        "min": 8000,
+        "max": 10000,
+        "approximate": true
+      },
+      "condition": "Overstock / shelf pulls according to specification table; narrative also mentions returns",
+      "ships_from": [
+        "PA"
+      ],
+      "shipping_business_days": {
+        "min": 7,
+        "max": 10,
+        "after": "payment",
+        "approximate": true
+      },
+      "data_notes": [
+        "The specials price is $1,000 above the detail-page price.",
+        "The detail specification lists 8,000-10,000 items, but the narrative and breakdown state approximately 12,000."
+      ],
+      "categories": [
+        "health-and-beauty-truckloads",
+        "bin-store-truckloads"
+      ],
+      "listed_on": [
+        "https://www.truckloadliquidations.com/truckload-specials",
+        "https://www.truckloadliquidations.com/truckload-deals"
+      ]
+    },
+    {
+      "id": "home-depot",
+      "name": "Home Depot Truckload",
+      "product_code": "HDTURB3",
+      "source_url": "https://www.truckloadliquidations.com/home-depot-turbo-truckload",
+      "specials_price": 14900,
+      "detail_price": 14900,
+      "price_mismatch": false,
+      "availability": "in_stock",
+      "description": "Home Depot Turbo mixed home improvement goods shipped from Pennsylvania. Possible inventory includes garden equipment, lighting, patio items, plumbing accessories, blinds, shop vacuums and small appliances. The merchandise consists of returns and overstock across indoor and outdoor categories. Building materials are excluded according to the product breakdown.",
+      "specials_load_size": "Full truckload",
+      "detail_load_size": "23-24 pallets",
+      "estimated_original_retail": 35000,
+      "piece_count": {
+        "min": 600,
+        "max": 800,
+        "approximate": true
+      },
+      "condition": "Returns / overstock",
+      "ships_from": [
+        "PA"
+      ],
+      "shipping_business_days": {
+        "min": 7,
+        "max": 10,
+        "after": "payment",
+        "approximate": true
+      },
+      "data_notes": [],
+      "categories": [
+        "home-depot-truckloads"
+      ],
+      "listed_on": [
+        "https://www.truckloadliquidations.com/truckload-specials",
+        "https://www.truckloadliquidations.com/truckload-deals"
+      ]
+    },
+    {
+      "id": "amazon-clothing",
+      "name": "Amazon Clothing Truckload",
+      "product_code": "AMZCLFL1",
+      "source_url": "https://www.truckloadliquidations.com/amazon-clothing-truckload",
+      "specials_price": null,
+      "detail_price": 33500,
+      "price_mismatch": null,
+      "availability": "in_stock",
+      "description": "New Amazon apparel sealed in poly bags, with mixed brands, sizes and styles for adults and children. Designed for apparel shops and other volume resellers, with direct distribution-center shipment from Florida.",
+      "specials_load_size": null,
+      "detail_load_size": "24 PALLETS",
+      "estimated_original_retail": 150000,
+      "piece_count": {
+        "min": 24000,
+        "max": 24000,
+        "approximate": true
+      },
+      "condition": "BRAND NEW",
+      "ships_from": [
+        "FL"
+      ],
+      "shipping_business_days": {
+        "min": 10,
+        "max": 14,
+        "after": "payment",
+        "approximate": true
+      },
+      "categories": [
+        "amazon-truckloads"
+      ],
+      "listing_observations": [
+        {
+          "source_url": "https://www.truckloadliquidations.com/amazon-truckloads",
+          "price": 33900,
+          "price_type": "historical_was",
+          "current_price_requires_contact": true
+        }
+      ],
+      "data_notes": [],
+      "listed_on": [
+        "https://www.truckloadliquidations.com/truckload-deals",
+        "https://www.truckloadliquidations.com/amazon-truckloads"
+      ]
+    },
+    {
+      "id": "amazon-grocery",
+      "name": "Amazon Grocery Truckload",
+      "product_code": "AMZGR7",
+      "source_url": "https://www.truckloadliquidations.com/amazon-grocery-truckload",
+      "specials_price": null,
+      "detail_price": 10900,
+      "price_mismatch": null,
+      "availability": "in_stock",
+      "description": "Mixed packaged foods, snacks and beverages from an Amazon distribution center in Florida. Inventory can include shelf-stable groceries, snack bars, sweets and drinks. The seller explicitly includes in-date, short-dated and recently expired products.",
+      "specials_load_size": null,
+      "detail_load_size": "24 PALLETS",
+      "estimated_original_retail": 40000,
+      "piece_count": {
+        "min": 10000,
+        "max": null,
+        "approximate": true
+      },
+      "condition": "OVERSTOCK",
+      "ships_from": [
+        "FL"
+      ],
+      "shipping_business_days": {
+        "min": 5,
+        "max": 7,
+        "after": "payment",
+        "approximate": true
+      },
+      "categories": [
+        "amazon-truckloads"
+      ],
+      "listing_observations": [
+        {
+          "source_url": "https://www.truckloadliquidations.com/amazon-truckloads",
+          "price": 9900,
+          "price_type": "historical_was",
+          "current_price_requires_contact": true
+        }
+      ],
+      "data_notes": [],
+      "listed_on": [
+        "https://www.truckloadliquidations.com/truckload-deals",
+        "https://www.truckloadliquidations.com/amazon-truckloads"
+      ]
+    },
+    {
+      "id": "amazon-mystery-general-merchandise",
+      "name": "Amazon Bulk / Mystery / General Merchandise Truckload",
+      "product_code": "AMZGM1",
+      "source_url": "https://www.truckloadliquidations.com/amazon-truckload-liquidation",
+      "specials_price": null,
+      "detail_price": null,
+      "price_mismatch": null,
+      "availability": "in_stock",
+      "description": "Mixed small and medium Amazon goods for bin stores, including possible homewares, toys, electronics, bedding, tools and pet supplies. The detail page describes overstock, damaged packaging and open box returns shipped from New Jersey.",
+      "specials_load_size": null,
+      "detail_load_size": "24 LARGE PALLETS",
+      "estimated_original_retail": null,
+      "piece_count": null,
+      "condition": "RETURNS / OVERSTOCK",
+      "ships_from": [
+        "NJ"
+      ],
+      "shipping_business_days": {
+        "min": 5,
+        "max": 5,
+        "after": "payment",
+        "approximate": true
+      },
+      "categories": [
+        "amazon-truckloads"
+      ],
+      "listing_observations": [
+        {
+          "source_url": "https://www.truckloadliquidations.com/amazon-truckloads",
+          "price": 22900,
+          "price_type": "historical_was",
+          "current_price_requires_contact": true
+        }
+      ],
+      "data_notes": [
+        "Detail page shows a struck-through historical price of $9,900; current price requires contact.",
+        "The Amazon category calls this a mystery-box load with 480 boxes from Florida and a historical $22,900 price, but its link leads to a bulk general-merchandise page from New Jersey. Both refer to the same linked URL; the descriptions may represent different offers."
+      ],
+      "listed_on": [
+        "https://www.truckloadliquidations.com/truckload-deals",
+        "https://www.truckloadliquidations.com/amazon-truckloads"
+      ]
+    },
+    {
+      "id": "amazon-7-foot-high-piece",
+      "name": "Amazon 7-Foot High Piece Truckload",
+      "product_code": "AMZHP7",
+      "source_url": "https://www.truckloadliquidations.com/amazon-7-foot-high-piece-truckload",
+      "specials_price": null,
+      "detail_price": 19900,
+      "price_mismatch": null,
+      "availability": "in_stock",
+      "description": "Amazon overstock packed on seven-foot pallets for bin stores and discount retailers. Possible contents include home goods, toys, electronics, kitchen products, clothing and pet accessories. The seller describes unsorted loads shipped directly from Ohio and Pennsylvania.",
+      "specials_load_size": null,
+      "detail_load_size": "24 7' PALLETS",
+      "estimated_original_retail": 80000,
+      "piece_count": {
+        "min": 20000,
+        "max": null,
+        "approximate": true
+      },
+      "condition": "NEW OVERSTOCK",
+      "ships_from": [
+        "PA",
+        "OH"
+      ],
+      "shipping_business_days": {
+        "min": 5,
+        "max": 5,
+        "after": "payment",
+        "approximate": true
+      },
+      "categories": [
+        "amazon-truckloads"
+      ],
+      "listing_observations": [
+        {
+          "source_url": "https://www.truckloadliquidations.com/amazon-truckloads",
+          "price": 19900,
+          "price_type": "historical_was",
+          "current_price_requires_contact": true
+        }
+      ],
+      "data_notes": [
+        "The category listing says over 15,000 items and Ohio; the detail page specifies 20,000+ items and Pennsylvania / Ohio."
+      ],
+      "listed_on": [
+        "https://www.truckloadliquidations.com/truckload-deals",
+        "https://www.truckloadliquidations.com/amazon-truckloads"
+      ]
+    },
+    {
+      "id": "amazon-shoes",
+      "name": "Amazon Shoes Truckload",
+      "product_code": "AMZSH3",
+      "source_url": "https://www.truckloadliquidations.com/amazon-shoes-truckloads",
+      "specials_price": null,
+      "detail_price": 26900,
+      "price_mismatch": null,
+      "availability": "in_stock",
+      "description": "Mixed footwear for adults and children across brands, sizes and styles, including athletic shoes, sandals and boots. Most merchandise is described as new overstock in retail boxes, while the specification also allows open box inventory.",
+      "specials_load_size": null,
+      "detail_load_size": "24 PALLETS",
+      "estimated_original_retail": 100000,
+      "piece_count": {
+        "min": 7000,
+        "max": 8000,
+        "approximate": true
+      },
+      "condition": "OPEN BOX / OVERSTOCK",
+      "ships_from": [
+        "FL",
+        "CT",
+        "NC"
+      ],
+      "shipping_business_days": {
+        "min": 5,
+        "max": 7,
+        "after": "payment",
+        "approximate": true
+      },
+      "categories": [
+        "amazon-truckloads"
+      ],
+      "listing_observations": [
+        {
+          "source_url": "https://www.truckloadliquidations.com/amazon-truckloads",
+          "price": 22900,
+          "price_type": "historical_was",
+          "current_price_requires_contact": true
+        },
+        {
+          "source_url": "https://www.truckloadliquidations.com/wholesale-clothing-surplus-truckloads",
+          "price": 26900,
+          "price_type": "historical_was",
+          "current_price_requires_contact": true
+        }
+      ],
+      "data_notes": [
+        "The Amazon category lists Ohio and a historical $22,900 price; the clothing category lists Florida / Connecticut and historical $26,900. Detail specifications list Florida / Connecticut / North Carolina."
+      ],
+      "listed_on": [
+        "https://www.truckloadliquidations.com/truckload-deals",
+        "https://www.truckloadliquidations.com/amazon-truckloads"
+      ]
+    },
+    {
+      "id": "amazon-blue-wrap-premium",
+      "name": "Amazon Blue Wrap Premium General Merchandise Truckload",
+      "product_code": "AMZBLKY2",
+      "source_url": "https://www.truckloadliquidations.com/amazon-blue-wrap-premium-truckload",
+      "specials_price": null,
+      "detail_price": 15900,
+      "price_mismatch": null,
+      "availability": "in_stock",
+      "description": "Mid-size and large Amazon goods shipped from Kentucky with pallets sealed in blue shrink wrap. Assortments may include electronics, furniture, kitchen appliances, bedding, toys and outdoor products. Inventory combines overstock and open box goods.",
+      "specials_load_size": null,
+      "detail_load_size": "26 PALLETS",
+      "estimated_original_retail": 65000,
+      "piece_count": {
+        "min": 600,
+        "max": 800,
+        "approximate": true
+      },
+      "condition": "OPEN BOX / OVERSTOCK",
+      "ships_from": [
+        "KY"
+      ],
+      "shipping_business_days": {
+        "min": 5,
+        "max": 7,
+        "after": "payment",
+        "approximate": true
+      },
+      "categories": [
+        "amazon-truckloads"
+      ],
+      "listing_observations": [
+        {
+          "source_url": "https://www.truckloadliquidations.com/amazon-truckloads",
+          "price": 17900,
+          "price_type": "historical_was",
+          "current_price_requires_contact": true
+        }
+      ],
+      "data_notes": [
+        "The Amazon category lists 24 tall pallets; the detail page lists 26 pallets."
+      ],
+      "listed_on": [
+        "https://www.truckloadliquidations.com/truckload-deals",
+        "https://www.truckloadliquidations.com/amazon-truckloads"
+      ]
+    },
+    {
+      "id": "target-raw-general-merchandise",
+      "name": "Target Raw General Merchandise Truckload",
+      "product_code": "TGTRW1",
+      "source_url": "https://www.truckloadliquidations.com/target-general-merchandise-truckload",
+      "specials_price": null,
+      "detail_price": 16900,
+      "price_mismatch": null,
+      "availability": "in_stock",
+      "description": "Unprocessed Target goods shipped from Pennsylvania, with a changing mix across consumer categories. The seller describes these loads as unsorted inventory from the retail supply chain for bin stores, discount shops and other resale channels.",
+      "specials_load_size": null,
+      "detail_load_size": "24 PALLETS",
+      "estimated_original_retail": 60000,
+      "piece_count": {
+        "min": 3000,
+        "max": 5000,
+        "approximate": true
+      },
+      "condition": "OPEN BOX / OVERSTOCK",
+      "ships_from": [
+        "PA"
+      ],
+      "shipping_business_days": {
+        "min": 3,
+        "max": 5,
+        "after": "payment",
+        "approximate": true
+      },
+      "categories": [
+        "target-liquidation-truckloads"
+      ],
+      "listing_observations": [
+        {
+          "source_url": "https://www.truckloadliquidations.com/target-liquidation-truckloads",
+          "price": 16900,
+          "price_type": "historical_was",
+          "current_price_requires_contact": true
+        }
+      ],
+      "data_notes": [],
+      "listed_on": [
+        "https://www.truckloadliquidations.com/truckload-deals",
+        "https://www.truckloadliquidations.com/target-liquidation-truckloads"
+      ]
+    },
+    {
+      "id": "target-toys",
+      "name": "Target Toys Truckload",
+      "product_code": "TGTTOY",
+      "source_url": "https://www.truckloadliquidations.com/wholesale-toys-truckload",
+      "specials_price": null,
+      "detail_price": 17900,
+      "price_mismatch": null,
+      "availability": "in_stock",
+      "description": "Mixed Target toys for a range of ages, potentially including board games, puzzles, dolls, remote-control cars and craft activities. The assortment comes from Ohio distribution centers and includes overstock and shelf pulls; the specification also lists open box goods.",
+      "specials_load_size": null,
+      "detail_load_size": "24 PALLETS",
+      "estimated_original_retail": 50000,
+      "piece_count": {
+        "min": 1500,
+        "max": 2000,
+        "approximate": true
+      },
+      "condition": "OPEN BOX / OVERSTOCK",
+      "ships_from": [
+        "OH"
+      ],
+      "shipping_business_days": {
+        "min": 7,
+        "max": 10,
+        "after": "payment",
+        "approximate": true
+      },
+      "categories": [
+        "target-liquidation-truckloads"
+      ],
+      "listing_observations": [],
+      "data_notes": [
+        "An older services list on the Target category page mentions Kentucky and 2,000-2,500 items; the linked detail page lists Ohio and 1,500-2,000."
+      ],
+      "listed_on": [
+        "https://www.truckloadliquidations.com/truckload-deals",
+        "https://www.truckloadliquidations.com/target-liquidation-truckloads"
+      ]
+    },
+    {
+      "id": "target-bedding",
+      "name": "Target Bedding / Domestics Truckload",
+      "product_code": "TGTDOM2",
+      "source_url": "https://www.truckloadliquidations.com/target-bedding-truckload",
+      "specials_price": null,
+      "detail_price": 13900,
+      "price_mismatch": null,
+      "availability": "in_stock",
+      "description": "Target bedding and home textiles in mixed sizes, styles and colors. Inventory combines overstock and open box returns from distribution centers in North Carolina and Texas, suitable for home-goods retailers and other resellers.",
+      "specials_load_size": null,
+      "detail_load_size": "24 PALLETS",
+      "estimated_original_retail": null,
+      "piece_count": {
+        "min": 1000,
+        "max": 1500,
+        "approximate": true
+      },
+      "condition": "OPEN BOX / OVERSTOCK",
+      "ships_from": [
+        "NC",
+        "TX"
+      ],
+      "shipping_business_days": {
+        "min": 5,
+        "max": 7,
+        "after": "payment",
+        "approximate": true
+      },
+      "categories": [
+        "target-liquidation-truckloads"
+      ],
+      "listing_observations": [
+        {
+          "source_url": "https://www.truckloadliquidations.com/target-liquidation-truckloads",
+          "price": 9900,
+          "price_type": "historical_was",
+          "current_price_requires_contact": true
+        }
+      ],
+      "data_notes": [],
+      "listed_on": [
+        "https://www.truckloadliquidations.com/truckload-deals",
+        "https://www.truckloadliquidations.com/target-liquidation-truckloads"
+      ]
+    },
+    {
+      "id": "target-casepack-clothing",
+      "name": "Target Case Pack Clothing Truckload",
+      "product_code": "TGTCPCL2",
+      "source_url": "https://www.truckloadliquidations.com/target-casepack-clothing-truckload",
+      "specials_price": null,
+      "detail_price": 15900,
+      "price_mismatch": null,
+      "availability": "in_stock",
+      "description": "New Target apparel supplied in cases containing repeated styles in assorted sizes. Loads may include adult, child and baby clothing across seasons, with overstock and shelf pulls shipped from North Carolina.",
+      "specials_load_size": null,
+      "detail_load_size": "24 PALLETS",
+      "estimated_original_retail": 125000,
+      "piece_count": {
+        "min": 15000,
+        "max": 15000,
+        "approximate": true
+      },
+      "condition": "BRAND NEW OVERSTOCK",
+      "ships_from": [
+        "NC"
+      ],
+      "shipping_business_days": {
+        "min": 5,
+        "max": 7,
+        "after": "payment",
+        "approximate": true
+      },
+      "categories": [
+        "target-liquidation-truckloads"
+      ],
+      "listing_observations": [
+        {
+          "source_url": "https://www.truckloadliquidations.com/target-liquidation-truckloads",
+          "price": 15900,
+          "price_type": "historical_was",
+          "current_price_requires_contact": true
+        },
+        {
+          "source_url": "https://www.truckloadliquidations.com/wholesale-clothing-surplus-truckloads",
+          "price": 19900,
+          "price_type": "historical_was",
+          "current_price_requires_contact": true
+        }
+      ],
+      "data_notes": [
+        "The detail specification gives estimated original retail of $125,000; its breakdown gives $150,000.",
+        "The clothing category lists Connecticut, while the Target category and detail page list North Carolina."
+      ],
+      "listed_on": [
+        "https://www.truckloadliquidations.com/truckload-deals",
+        "https://www.truckloadliquidations.com/target-liquidation-truckloads"
+      ]
+    },
+    {
+      "id": "target-export-container",
+      "name": "Target Premium General Merchandise Export Container",
+      "product_code": "TGPGMEX",
+      "source_url": "https://www.truckloadliquidations.com/target-export-container",
+      "specials_price": null,
+      "detail_price": 22900,
+      "price_mismatch": null,
+      "availability": "in_stock",
+      "description": "A 40-foot high-cube container of Target goods sold for overseas export. Mixed categories may include electronics, clothing, homewares, toys, bedding and outdoor products. Pallets are stacked about eight feet high, with returns, open box goods and overstock sourced from Pennsylvania.",
+      "specials_load_size": null,
+      "detail_load_size": "20 (8 FT) PALLETS",
+      "estimated_original_retail": 85000,
+      "piece_count": {
+        "min": 6000,
+        "max": null,
+        "approximate": true
+      },
+      "condition": "CLEAN RETURNS / OVERSTOCK",
+      "ships_from": [
+        "PA"
+      ],
+      "shipping_business_days": {
+        "min": 2,
+        "max": 3,
+        "after": "payment",
+        "approximate": true
+      },
+      "categories": [
+        "target-liquidation-truckloads"
+      ],
+      "listing_observations": [
+        {
+          "source_url": "https://www.truckloadliquidations.com/target-liquidation-truckloads",
+          "price": 22900,
+          "price_type": "historical_was",
+          "current_price_requires_contact": true
+        }
+      ],
+      "data_notes": [],
+      "listed_on": [
+        "https://www.truckloadliquidations.com/truckload-deals",
+        "https://www.truckloadliquidations.com/target-liquidation-truckloads"
+      ]
+    },
+    {
+      "id": "dollar-general",
+      "name": "D. General Merchandise Truckload",
+      "product_code": "DGHPC2",
+      "source_url": "https://www.truckloadliquidations.com/dollar-general-truckload",
+      "specials_price": null,
+      "detail_price": 11900,
+      "price_mismatch": null,
+      "availability": "in_stock",
+      "description": "Unsorted new Dollar General overstock intended for bin stores and other volume resellers. Possible contents include kitchen items, toys, electronics accessories, paper goods, cleaning products, beauty supplies and small tools. Distribution origins listed in the specification are Oklahoma, Mississippi, Nebraska and Ohio.",
+      "specials_load_size": null,
+      "detail_load_size": "26 PALLETS",
+      "estimated_original_retail": 40000,
+      "piece_count": {
+        "min": 10000,
+        "max": null,
+        "approximate": true
+      },
+      "condition": "NEW OVERSTOCK",
+      "ships_from": [
+        "OK",
+        "MS",
+        "NE",
+        "OH"
+      ],
+      "shipping_business_days": {
+        "min": 5,
+        "max": 7,
+        "after": "payment",
+        "approximate": true
+      },
+      "categories": [
+        "bin-store-truckloads"
+      ],
+      "listing_observations": [
+        {
+          "source_url": "https://www.truckloadliquidations.com/bin-store-truckloads",
+          "price": 10900,
+          "price_type": "listed"
+        }
+      ],
+      "data_notes": [
+        "The bin-store listing gives $10,900 and origins OK / MS / GA / OH; detail specifications give $11,900 and OK / MS / NE / OH."
+      ],
+      "listed_on": [
+        "https://www.truckloadliquidations.com/truckload-deals",
+        "https://www.truckloadliquidations.com/bin-store-truckloads"
+      ]
+    },
+    {
+      "id": "harbor-freight-tools",
+      "name": "Harbor Freight Tools Truckload",
+      "product_code": "HFTLSC1",
+      "source_url": "https://www.truckloadliquidations.com/harbor-freight-tools",
+      "specials_price": null,
+      "detail_price": 29900,
+      "price_mismatch": null,
+      "availability": "in_stock",
+      "description": "Assorted power tools, hand tools and workshop equipment from Dillon, South Carolina. Possible contents include generators, compressors, drills, saws, tool storage, work benches and mechanic tools. The specification says new overstock, while the breakdown also mentions returns.",
+      "specials_load_size": null,
+      "detail_load_size": "25 HUGE PALLETS",
+      "estimated_original_retail": 90000,
+      "piece_count": {
+        "min": 700,
+        "max": 800,
+        "approximate": true
+      },
+      "condition": "NEW OVERSTOCK",
+      "ships_from": [
+        "SC"
+      ],
+      "shipping_business_days": {
+        "min": 2,
+        "max": 3,
+        "after": "payment",
+        "approximate": true
+      },
+      "categories": [
+        "tools-truckloads"
+      ],
+      "listing_observations": [],
+      "data_notes": [
+        "The specification labels the condition new overstock; the breakdown also mentions clean returns."
+      ],
+      "listed_on": [
+        "https://www.truckloadliquidations.com/truckload-deals",
+        "https://www.truckloadliquidations.com/tools-truckloads"
+      ]
+    },
+    {
+      "id": "wayfair-furniture",
+      "name": "Wayfair Furniture / Decor Truckload",
+      "product_code": "WFRT1",
+      "source_url": "https://www.truckloadliquidations.com/wayfair-surplus-merchandise-truckload",
+      "specials_price": null,
+      "detail_price": 9900,
+      "price_mismatch": null,
+      "availability": "in_stock",
+      "description": "Mixed Wayfair furniture and decorative home goods sourced from Kentucky. The assortment can span living rooms, bedrooms and accent pieces, combining overstock with customer returns. Intended for furniture outlets, auctions and other sellers of larger home products.",
+      "specials_load_size": null,
+      "detail_load_size": "15-20 PALLETS",
+      "estimated_original_retail": 40000,
+      "piece_count": {
+        "min": 150,
+        "max": 200,
+        "approximate": true
+      },
+      "condition": "OVERSTOCK / CLEAN RETURNS",
+      "ships_from": [
+        "KY"
+      ],
+      "shipping_business_days": {
+        "min": 4,
+        "max": 5,
+        "after": "payment",
+        "approximate": true
+      },
+      "categories": [
+        "furniture-truckloads"
+      ],
+      "listing_observations": [
+        {
+          "source_url": "https://www.truckloadliquidations.com/furniture-truckloads",
+          "price": 9000,
+          "price_type": "starting_at"
+        }
+      ],
+      "data_notes": [
+        "The furniture category lists 100-150 items and a starting price of $9,000; the detail specification lists 150-200 items at $9,900."
+      ],
+      "listed_on": [
+        "https://www.truckloadliquidations.com/truckload-deals",
+        "https://www.truckloadliquidations.com/furniture-truckloads"
+      ]
+    },
+    {
+      "id": "new-modern-furniture",
+      "name": "New Modern Furniture Truckload",
+      "product_code": "NEWFUR2",
+      "source_url": "https://www.truckloadliquidations.com/new-furniture-truckload-overstock",
+      "specials_price": null,
+      "detail_price": 19900,
+      "price_mismatch": null,
+      "availability": "in_stock",
+      "description": "Modern furniture shipped directly from manufacturers' distribution centers. The seller describes all goods as new and previously unsold, with varied designs for home furnishing retailers, warehouse outlets and export buyers. The listed shipping origin is New Jersey.",
+      "specials_load_size": null,
+      "detail_load_size": "24 PALLETS",
+      "estimated_original_retail": 75000,
+      "piece_count": {
+        "min": 120,
+        "max": 150,
+        "approximate": true
+      },
+      "condition": "BRAND NEW",
+      "ships_from": [
+        "NJ"
+      ],
+      "shipping_business_days": {
+        "min": 4,
+        "max": 5,
+        "after": "payment",
+        "approximate": true
+      },
+      "categories": [
+        "furniture-truckloads"
+      ],
+      "listing_observations": [
+        {
+          "source_url": "https://www.truckloadliquidations.com/furniture-truckloads",
+          "price": 18900,
+          "price_type": "starting_at"
+        }
+      ],
+      "data_notes": [
+        "The category starting price is $18,900; the detail page lists $19,900."
+      ],
+      "listed_on": [
+        "https://www.truckloadliquidations.com/truckload-deals",
+        "https://www.truckloadliquidations.com/furniture-truckloads"
+      ]
+    },
+    {
+      "id": "kohls-housewares-bedding",
+      "name": "Kohl's Housewares / Bedding Truckload",
+      "product_code": "KLHW1",
+      "source_url": "https://www.truckloadliquidations.com/kohls-housewares-truckload",
+      "specials_price": null,
+      "detail_price": 12900,
+      "price_mismatch": null,
+      "availability": "in_stock",
+      "description": "Mixed Kohl's household goods from Pennsylvania, potentially including kitchenware, cookware, bedding, appliances, decor, small furniture and storage products. Inventory consists of customer returns and shelf pulls, suited to discount shops and other home-goods resale channels.",
+      "specials_load_size": null,
+      "detail_load_size": "26-30 PALLETS",
+      "estimated_original_retail": 40000,
+      "piece_count": {
+        "min": 700,
+        "max": 800,
+        "approximate": true
+      },
+      "condition": "CLEAN RETURNS",
+      "ships_from": [
+        "PA"
+      ],
+      "shipping_business_days": {
+        "min": 4,
+        "max": 5,
+        "after": "payment",
+        "approximate": true
+      },
+      "categories": [
+        "bedding-domestics-truckloads"
+      ],
+      "listing_observations": [
+        {
+          "source_url": "https://www.truckloadliquidations.com/bedding-domestics-truckloads",
+          "price": 14900,
+          "price_type": "historical_was",
+          "current_price_requires_contact": true
+        }
+      ],
+      "data_notes": [],
+      "listed_on": [
+        "https://www.truckloadliquidations.com/truckload-deals",
+        "https://www.truckloadliquidations.com/bedding-domestics-truckloads"
+      ]
+    },
+    {
+      "id": "home-depot-general-merchandise",
+      "name": "Home Depot General Merchandise Truckload 1A",
+      "product_code": "HD1A",
+      "source_url": "https://www.truckloadliquidations.com/home-depot-general-merchandise-truckload",
+      "specials_price": null,
+      "detail_price": null,
+      "price_mismatch": null,
+      "availability": "in_stock",
+      "description": "Mixed Home Depot household and home improvement returns shipped from Indiana, Georgia or Arizona. Possible contents include lighting, faucets, fans, appliances, garden items and storage goods. The page excludes bathtubs, toilets, tools, paint, lumber and building materials.",
+      "specials_load_size": null,
+      "detail_load_size": "24 PALLETS",
+      "estimated_original_retail": 35000,
+      "piece_count": {
+        "min": 800,
+        "max": 1000,
+        "approximate": true
+      },
+      "condition": "CUSTOMER RETURNS",
+      "ships_from": [
+        "IN",
+        "GA",
+        "AZ"
+      ],
+      "shipping_business_days": {
+        "min": 3,
+        "max": 5,
+        "after": "payment",
+        "approximate": true
+      },
+      "categories": [
+        "home-depot-truckloads"
+      ],
+      "listing_observations": [],
+      "data_notes": [
+        "Detail page shows a struck-through historical price of $9,900; current price requires contact.",
+        "The retrieved detail page is an older indexed version, so its specifications and availability may be stale."
+      ],
+      "listed_on": [
+        "https://www.truckloadliquidations.com/truckload-deals",
+        "https://www.truckloadliquidations.com/home-depot-truckloads"
+      ]
+    },
+    {
+      "id": "home-depot-tools-hardware",
+      "name": "Home Depot Hardware Truckload 1B",
+      "product_code": "ELCTK1",
+      "source_url": "https://www.truckloadliquidations.com/home-depot-tools-hardware-truckload",
+      "specials_price": null,
+      "detail_price": 16900,
+      "price_mismatch": null,
+      "availability": "in_stock",
+      "description": "Assorted Home Depot tools and hardware from Indiana, Georgia or Arizona. Possible goods include drills, saws, garden tools, vacuums, measuring tools, door hardware and lighting. Inventory includes returns and shelf pulls, with paint, lumber and building materials excluded.",
+      "specials_load_size": null,
+      "detail_load_size": "22-24 PALLETS",
+      "estimated_original_retail": null,
+      "piece_count": {
+        "min": 600,
+        "max": 800,
+        "approximate": true
+      },
+      "condition": "OPEN BOX / RETURNS",
+      "ships_from": [
+        "IN",
+        "GA",
+        "AZ"
+      ],
+      "shipping_business_days": {
+        "min": 7,
+        "max": 10,
+        "after": "payment",
+        "approximate": true
+      },
+      "categories": [
+        "home-depot-truckloads"
+      ],
+      "listing_observations": [],
+      "data_notes": [
+        "The source reuses product code ELCTK1, which is also published on the unrelated Amazon electronics page. Records remain separate by URL and local id."
+      ],
+      "estimated_wholesale": 40000,
+      "listed_on": [
+        "https://www.truckloadliquidations.com/truckload-deals",
+        "https://www.truckloadliquidations.com/home-depot-truckloads"
+      ]
+    },
+    {
+      "id": "bp-sporting-goods",
+      "name": "BP Shops Sporting Goods Truckload",
+      "product_code": "BPSTK",
+      "source_url": "https://www.truckloadliquidations.com/sporting-goods-truckload-liquidation",
+      "specials_price": null,
+      "detail_price": 33900,
+      "price_mismatch": null,
+      "availability": "in_stock",
+      "description": "Mixed sporting and outdoor goods shipped from Texas, potentially including camping supplies, fishing equipment, outdoor clothing, footwear, boating accessories and exercise products. The seller describes open box returns and overstock across both large and small items.",
+      "specials_load_size": null,
+      "detail_load_size": "24 PALLETS",
+      "estimated_original_retail": 130000,
+      "piece_count": {
+        "min": 2000,
+        "max": 2500,
+        "approximate": true
+      },
+      "condition": "OPEN BOX / RETURNS",
+      "ships_from": [
+        "TX"
+      ],
+      "shipping_business_days": {
+        "min": 7,
+        "max": 7,
+        "after": "payment",
+        "approximate": true
+      },
+      "categories": [
+        "sporting-goods-truckload-liquidation"
+      ],
+      "listing_observations": [],
+      "data_notes": [
+        "The specification gives 24 pallets and $130,000 estimated original retail; the breakdown gives 23-24 pallets and $100,000+ MSRP."
+      ],
+      "listed_on": [
+        "https://www.truckloadliquidations.com/truckload-deals",
+        "https://www.truckloadliquidations.com/sporting-goods-truckload-liquidation"
+      ]
+    },
+    {
+      "id": "new-bedding",
+      "name": "New Bedding Truckload",
+      "product_code": null,
+      "source_url": "https://www.truckloadliquidations.com/new-bedding-truckload",
+      "specials_price": null,
+      "detail_price": null,
+      "price_mismatch": null,
+      "availability": "unknown",
+      "description": "A category-page listing for assorted new bedding items shipped from New York. The detail page could not be retrieved, so further product specifications and availability are unverified.",
+      "specials_load_size": null,
+      "detail_load_size": null,
+      "estimated_original_retail": null,
+      "piece_count": null,
+      "condition": "Brand new, according to category listing",
+      "ships_from": [
+        "NY"
+      ],
+      "shipping_business_days": null,
+      "categories": [
+        "bedding-domestics-truckloads"
+      ],
+      "listing_observations": [
+        {
+          "source_url": "https://www.truckloadliquidations.com/bedding-domestics-truckloads",
+          "price": 19900,
+          "price_type": "historical_was",
+          "load_size": "24 pallets",
+          "current_price_requires_contact": null
+        }
+      ],
+      "data_notes": [
+        "Detail page could not be retrieved; fields are based only on the category listing. A price marked WAS is preserved as historical."
+      ],
+      "listed_on": [
+        "https://www.truckloadliquidations.com/truckload-deals",
+        "https://www.truckloadliquidations.com/bedding-domestics-truckloads"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.truckloadliquidations.com/truckload-specials",
+    "https://www.truckloadliquidations.com/truckload-deals"
+  ],
+  "collection_coverage": {
+    "directory_url": "https://www.truckloadliquidations.com/truckload-deals",
+    "category_links_discovered": 18,
+    "category_pages_accessed": 17,
+    "unavailable_pages": [
+      {
+        "url": "https://www.truckloadliquidations.com/pet-products-truckloads",
+        "type": "category",
+        "reason": "Page retrieval failed; no product records inferred."
+      },
+      {
+        "url": "https://www.truckloadliquidations.com/new-bedding-truckload",
+        "type": "product",
+        "reason": "Page retrieval failed; category listing retained as a partial record."
+      }
+    ],
+    "scope": "Product cards and services-list product links in the linked categories, including the Home Depot subcategory. Repeated recommendations and editorial links are excluded.",
+    "new_products_added": 20
+  }
+}

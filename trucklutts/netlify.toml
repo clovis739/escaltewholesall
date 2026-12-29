@@ -1,0 +1,16 @@
+# The existing truckloadss project deploys clovis739/ngalle, branch main.
+# Netlify's native Git integration then builds and publishes each push to main.
+[build]
+  command = "npm run build:netlify"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "22"
+  # Full store uses the migrated Supabase database configured in Netlify.
+  CATALOG_PREVIEW = "0"
+  # Storefront identity, URLs and contact addresses intentionally appear in public output.
+  # Keep DATABASE_URL, AUTH_SECRET, RESEND_API_KEY and other credentials scanned.
+  SECRETS_SCAN_OMIT_KEYS = "STORE_NAME,WAREHOUSE_LOCATION,APP_URL,EMAIL_FROM,EMAIL_TO"
+
+# The Next.js adapter is installed automatically by Netlify.
+# Add DATABASE_URL and AUTH_SECRET in the dashboard, never in this file.

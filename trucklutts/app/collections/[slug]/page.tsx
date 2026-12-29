@@ -1,0 +1,126 @@
+/**
+ * @file Website page for /collections/[slug]. It brings together the data and screen sections used
+ * at this address; shared components handle the individual controls.
+ */
+
+import { prioritizedInventory } from "@/lib/prioritized-inventory";
+import { BROWSE_PAGE_SIZE } from "@/lib/browse-config";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { db } from "@/lib/db";
+import { COLLECTIONS, getCollection } from "@/lib/collections";
+import { LotCard } from "@/components/LotCard";
+import { Pager, pageCount, pageParam } from "@/components/ui/Pager";
+import { JsonLd, breadcrumbJsonLd, itemListJsonLd, pageMetadata } from "@/lib/seo";
+import { getI18n } from "@/i18n/server";
+
+type Params = Promise<{ slug: string }>;
+const PER_PAGE = BROWSE_PAGE_SIZE;
+
+/**
+ * Builds the page title and information used by search results and shared links. It returns
+ * metadata to the framework rather than adding visible page content.
+ */
+export async function generateMetadata({ params }: { params: Params }) {
+  const { slug } = await params;
+  const c = getCollection(slug);
+  const { t } = await getI18n();
+  if (!c) return { title: t("Collection not found"), robots: { index: false } };
+  return pageMetadata({
+    title: c.title,
+    description: `${t(c.tagline)} ${t("A curated collection of manifested liquidation lots, updated as new pallets are listed.")}`,
+    path: `/collections/${slug}`,
+  });
+}
+
+/**
+ * Builds the collection page from its current inputs and shared components. The returned screen is
+ * displayed at this file's route.
+ */
+export default async function CollectionPage({
+  params,
+  searchParams,
+}: {
+  params: Params;
+  searchParams: Promise<{ page?: string }>;
+}) {
+  const { slug } = await params;
+  const c = getCollection(slug);
+  if (!c) notFound();
+  const { t, lh } = await getI18n();
+  const where = { ...c.where, status: "ACTIVE" as const };
+  const total = await db.lot.count({ where });
+  const page = pageParam((await searchParams).page, pageCount(total, PER_PAGE));
+  const lots = await prioritizedInventory(
+    {
+      where,
+      orderBy: [c.orderBy ?? { createdAt: "desc" }, { id: "desc" }],
+      skip: (page - 1) * PER_PAGE,
+      take: PER_PAGE,
+    },
+    (ids) =>
+      db.lot.findMany({
+        where: { AND: [where, { id: { in: ids } }] },
+        include: { category: true, seller: true },
+      }),
+  );
+  const others = COLLECTIONS.filter((x) => x.slug !== c.slug).slice(0, 4);
+
+  return (
+    <>
+      <JsonLd
+        data={[
+          breadcrumbJsonLd([
+            { name: "Collections", path: "/collections" },
+            { name: c.title, path: `/collections/${c.slug}` },
+          ]),
+          itemListJsonLd(c.title, lots),
+        ]}
+      />
+      <section style={{ background: `hsl(${c.hue} 45% 92%)` }}>
+        <div className="container-pp py-12">
+          <nav className="mb-2 text-xs text-muted">
+            <Link href={lh("/collections")} className="hover:underline">
+              {t("Collections")}
+            </Link>{" "}
+            / {t(c.title)}
+          </nav>
+          <h1 className="font-display text-3xl sm:text-4xl font-bold">{t(c.title)}</h1>
+          <p className="mt-1 max-w-xl text-ink/70">{t(c.tagline)}</p>
+          <p className="mt-3 text-sm font-semibold">
+            {t(total === 1 ? "{n} lot" : "{n} lots", { n: total })}
+          </p>
+        </div>
+      </section>
+      <div className="container-pp py-10">
+        {lots.length ? (
+          <>
+            <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+              {lots.map((l) => (
+                <LotCard key={l.id} lot={l} />
+              ))}
+            </div>
+            <Pager base={`/collections/${c.slug}`} page={page} perPage={PER_PAGE} total={total} />
+          </>
+        ) : (
+          <p className="card p-6 sm:p-10 text-center text-muted">
+            {t("No lots in this collection right now.")}
+          </p>
+        )}
+        <h2 className="mb-4 mt-14 font-display text-xl font-bold">{t("More collections")}</h2>
+        <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
+          {others.map((o) => (
+            <Link
+              key={o.slug}
+              href={lh(`/collections/${o.slug}`)}
+              className="rounded-2xl p-4 font-display font-semibold hover:underline"
+              style={{ background: `hsl(${o.hue} 45% 92%)` }}
+            >
+              {t(o.title)}
+            </Link>
+          ))}
+        </div>
+      </div>
+    </>
+  );
+}

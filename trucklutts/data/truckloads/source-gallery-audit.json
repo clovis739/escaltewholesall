@@ -1,0 +1,2320 @@
+{
+  "audited_at": "2026-11-22T10:18:44.730427+00:00",
+  "product_count": 47,
+  "successful_pages": 47,
+  "source_image_count": 307,
+  "missing_image_count": 0,
+  "products": [
+    {
+      "product_id": "amazon-7-foot-high-piece",
+      "source_url": "https://www.truckloadliquidations.com/amazon-7-foot-high-piece-truckload",
+      "resolved_url": "https://www.truckloadliquidations.com/amazon-7-foot-high-piece-truckload",
+      "http_status": 200,
+      "checked_at": "2026-11-22T10:13:05.310542+00:00",
+      "source_gallery": [
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/AMZ72-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/AMZ-HPC-7FT-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/AMZ71-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/HPC-IL-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/AMZ-HPC-7FT2-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/AMZ-7FT1-1920w.jpg",
+          "source_alt": null
+        }
+      ],
+      "source_image_count": 6,
+      "saved_image_count": 6,
+      "missing_images": [],
+      "removed_images": [],
+      "specification_changes": {},
+      "live_specifications": {
+        "PRODUCT CODE": "AMZHP7 | IN STOCK",
+        "PRICE": "$19,900",
+        "PALLET COUNT": "24 7' PALLETS",
+        "EST. ORIG. RETAIL": "$80,000",
+        "PIECE COUNT": "20,000+ ITEMS",
+        "CONDITION": "NEW OVERSTOCK",
+        "SHIPS DIRECT FROM": "PA / OH"
+      }
+    },
+    {
+      "product_id": "amazon-blue-wrap-premium",
+      "source_url": "https://www.truckloadliquidations.com/amazon-blue-wrap-premium-truckload",
+      "resolved_url": "https://www.truckloadliquidations.com/amazon-blue-wrap-premium-truckload",
+      "http_status": 200,
+      "checked_at": "2026-11-22T10:13:04.455293+00:00",
+      "source_gallery": [
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/AMZBLUE1-1920w.png",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/AMZBL3-1920w.png",
+          "source_alt": null
+        }
+      ],
+      "source_image_count": 2,
+      "saved_image_count": 2,
+      "missing_images": [],
+      "removed_images": [],
+      "specification_changes": {},
+      "live_specifications": {
+        "PRODUCT CODE": "AMZBLKY2 | IN STOCK",
+        "PRICE": "$15,900",
+        "PALLET COUNT": "26 PALLETS",
+        "EST. ORIG. RETAIL": "$65,000",
+        "PIECE COUNT": "600-800 BIG TICKET ITEMS",
+        "CONDITION": "OPEN BOX / OVERSTOCK",
+        "SHIPS DIRECT FROM": "KENTUCKY"
+      }
+    },
+    {
+      "product_id": "amazon-bulk-returns",
+      "source_url": "https://www.truckloadliquidations.com/amazon-bulk-returns-truckload",
+      "resolved_url": "https://www.truckloadliquidations.com/amazon-bulk-returns-truckload",
+      "http_status": 200,
+      "checked_at": "2026-11-22T10:13:04.454286+00:00",
+      "source_gallery": [
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/JT2-371291a4-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/BULK2-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/JT22+-+Copy-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/JT21-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/JT2-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/JT4-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/JT1-1920w.jpg",
+          "source_alt": null
+        }
+      ],
+      "source_image_count": 7,
+      "saved_image_count": 7,
+      "missing_images": [],
+      "removed_images": [],
+      "specification_changes": {},
+      "live_specifications": {
+        "PRODUCT CODE": "AMZBK2 | IN STOCK",
+        "PRICE": "$4,900",
+        "PALLET COUNT": "24 PALLET SPACES",
+        "EST. ORIG. RETAIL": "N/A",
+        "PIECE COUNT": "(FULL 53' TRUCKLOAD)",
+        "CONDITION": "CUSTOMER RETURNS",
+        "SHIPS DIRECT FROM": "TENNESSEE"
+      }
+    },
+    {
+      "product_id": "amazon-clothing",
+      "source_url": "https://www.truckloadliquidations.com/amazon-clothing-truckload",
+      "resolved_url": "https://www.truckloadliquidations.com/amazon-clothing-truckload",
+      "http_status": 200,
+      "checked_at": "2026-11-22T10:13:04.401160+00:00",
+      "source_gallery": [
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/AMZCL5-9a36a37e-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/amzclothing-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/AMZCLNC2-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/Amzcl7-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/AMZCL3-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/amzclothing-1920w.png",
+          "source_alt": null
+        }
+      ],
+      "source_image_count": 6,
+      "saved_image_count": 6,
+      "missing_images": [],
+      "removed_images": [],
+      "specification_changes": {},
+      "live_specifications": {
+        "PRODUCT CODE": "AMZCLFL1 | IN STOCK",
+        "PRICE": "$33,500",
+        "PALLET COUNT": "24 PALLETS",
+        "EST. ORIG. RETAIL": "$150,000",
+        "PIECE COUNT": "24,000 ITEMS",
+        "CONDITION": "BRAND NEW",
+        "SHIPS DIRECT FROM": "FLORIDA"
+      }
+    },
+    {
+      "product_id": "amazon-grocery",
+      "source_url": "https://www.truckloadliquidations.com/amazon-grocery-truckload",
+      "resolved_url": "https://www.truckloadliquidations.com/amazon-grocery-truckload",
+      "http_status": 200,
+      "checked_at": "2026-11-22T10:13:05.349674+00:00",
+      "source_gallery": [
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/food2-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/AMZD3-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/food3-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/AMZD4-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/F1-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/F2-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/f5-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/AMZD1-1920w.jpg",
+          "source_alt": null
+        }
+      ],
+      "source_image_count": 8,
+      "saved_image_count": 8,
+      "missing_images": [],
+      "removed_images": [],
+      "specification_changes": {},
+      "live_specifications": {
+        "PRODUCT CODE": "AMZGR7 | IN STOCK",
+        "PRICE": "$10,900",
+        "PALLET COUNT": "24 PALLETS",
+        "EST. ORIG. RETAIL": "$40,000",
+        "PIECE COUNT": "10,000+ ITEMS",
+        "CONDITION": "OVERSTOCK",
+        "SHIPS DIRECT FROM": "FLORIDA"
+      }
+    },
+    {
+      "product_id": "amazon-high-piece",
+      "source_url": "https://www.truckloadliquidations.com/amazon-high-piece-bin-store-truckload",
+      "resolved_url": "https://www.truckloadliquidations.com/amazon-high-piece-bin-store-truckload",
+      "http_status": 200,
+      "checked_at": "2026-11-22T10:13:05.350878+00:00",
+      "source_gallery": [
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/HPC1-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/AMZSMALLS-1920w.png",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/amz-smalls1-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/amz-smalls-2-1920w.jpg",
+          "source_alt": null
+        }
+      ],
+      "source_image_count": 4,
+      "saved_image_count": 4,
+      "missing_images": [],
+      "removed_images": [],
+      "specification_changes": {},
+      "live_specifications": {
+        "PRODUCT CODE": "AMZHPC | IN STOCK",
+        "PRICE": "$16,900",
+        "PALLET COUNT": "24 PALLETS",
+        "EST. ORIG. RETAIL": "$55,000",
+        "PIECE COUNT": "9,000+ ITEMS",
+        "CONDITION": "MOSTLY OVERSTOCK",
+        "SHIPS DIRECT FROM": "FL & TX"
+      }
+    },
+    {
+      "product_id": "amazon-premium-mediums",
+      "source_url": "https://www.truckloadliquidations.com/amazon-medium-truckload",
+      "resolved_url": "https://www.truckloadliquidations.com/amazon-medium-truckload",
+      "http_status": 200,
+      "checked_at": "2026-11-22T10:13:05.226820+00:00",
+      "source_gallery": [
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/MED53-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/MED52-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/AMED1-1920w.png",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/MED51-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/med4-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/AMZAL-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/aoh2-ee8f2fc9-1920w.jpg",
+          "source_alt": null
+        }
+      ],
+      "source_image_count": 7,
+      "saved_image_count": 7,
+      "missing_images": [],
+      "removed_images": [],
+      "specification_changes": {},
+      "live_specifications": {
+        "PRODUCT CODE": "AMZMED2 | IN STOCK",
+        "PRICE": "$14,900",
+        "PALLET COUNT": "24 TALL PALLETS",
+        "EST. ORIG. RETAIL": "$45,000",
+        "PIECE COUNT": "800-1000 ITEMS",
+        "CONDITION": "OPEN BOX / OVERSTOCK",
+        "SHIPS DIRECT FROM": "AL / AR / TN"
+      }
+    },
+    {
+      "product_id": "amazon-mystery-general-merchandise",
+      "source_url": "https://www.truckloadliquidations.com/amazon-mystery-truckload-liquidation",
+      "resolved_url": "https://www.truckloadliquidations.com/amazon-mystery-truckload-liquidation",
+      "http_status": 200,
+      "checked_at": "2026-11-22T10:13:06.042678+00:00",
+      "source_gallery": [
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/COFFIN-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/MYSTERY-1920w.jpeg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/amz-myst2-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/amz-mystery1-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/amzmys3-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/mystery-1920w.jpg",
+          "source_alt": null
+        }
+      ],
+      "source_image_count": 6,
+      "saved_image_count": 6,
+      "missing_images": [],
+      "removed_images": [],
+      "specification_changes": {},
+      "live_specifications": {
+        "PRODUCT CODE": "AMZMYS1 | IN STOCK",
+        "PRICE": "$19,900",
+        "PALLET COUNT": "24 PALLETS",
+        "EST. ORIG. RETAIL": "$60,000",
+        "PIECE COUNT": "8,000-10,000 ITEMS",
+        "CONDITION": "NEW OVERSTOCK",
+        "SHIPS DIRECT FROM": "FLORIDA",
+        "BOX COUNT": "480"
+      }
+    },
+    {
+      "product_id": "amazon-shoes",
+      "source_url": "https://www.truckloadliquidations.com/amazon-shoes-truckloads",
+      "resolved_url": "https://www.truckloadliquidations.com/amazon-shoes-truckloads",
+      "http_status": 200,
+      "checked_at": "2026-11-22T10:13:06.043697+00:00",
+      "source_gallery": [
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/SH7-1920w.jpg",
+          "source_alt": null
+        }
+      ],
+      "source_image_count": 1,
+      "saved_image_count": 1,
+      "missing_images": [],
+      "removed_images": [],
+      "specification_changes": {},
+      "live_specifications": {
+        "PRODUCT CODE": "AMZSH3 | IN STOCK",
+        "PRICE": "$26,900",
+        "PALLET COUNT": "24 PALLETS",
+        "EST. ORIG. RETAIL": "$100,000",
+        "PIECE COUNT": "7000-8000 ITEMS",
+        "CONDITION": "OPEN BOX / OVERSTOCK",
+        "SHIPS DIRECT FROM": "FL / CT / NC"
+      }
+    },
+    {
+      "product_id": "baby-gear",
+      "source_url": "https://www.truckloadliquidations.com/baby-truckload",
+      "resolved_url": "https://www.truckloadliquidations.com/baby-truckload",
+      "http_status": 200,
+      "checked_at": "2026-11-22T10:13:06.434232+00:00",
+      "source_gallery": [
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/baby2+-+Copy-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/baby3-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/IMG_5161-4096bae2-1920w.jpeg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/IMG_5153-296fe910-1920w.jpeg",
+          "source_alt": null
+        }
+      ],
+      "source_image_count": 4,
+      "saved_image_count": 4,
+      "missing_images": [],
+      "removed_images": [],
+      "specification_changes": {},
+      "live_specifications": {
+        "PRODUCT CODE": "BGTIN2 | IN STOCK",
+        "PRICE": "$13,900",
+        "PALLET COUNT": "26 PALLETS",
+        "EST. ORIG. RETAIL": "N/A",
+        "PIECE COUNT": "600 BIG TICKET ITEMS",
+        "CONDITION": "OPEN BOX / OVERSTOCK",
+        "SHIPS DIRECT FROM": "INDIANA"
+      }
+    },
+    {
+      "product_id": "bed-bath-beyond-truckload",
+      "source_url": "https://www.truckloadliquidations.com/bed-bath-beyond-truckload",
+      "resolved_url": "https://www.truckloadliquidations.com/bed-bath-beyond-truckload",
+      "http_status": 200,
+      "checked_at": "2026-11-22T10:13:06.158458+00:00",
+      "source_gallery": [
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/BB4-b4e35148-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/BB5-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/BB3-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/BB2-1920w.jpg",
+          "source_alt": null
+        }
+      ],
+      "source_image_count": 4,
+      "saved_image_count": 4,
+      "missing_images": [],
+      "removed_images": [],
+      "specification_changes": {},
+      "live_specifications": {
+        "PRODUCT CODE": "BBBTK2 | IN STOCK",
+        "PRICE": "$16,500",
+        "PALLET COUNT": "24 PALLETS",
+        "EST. ORIG. RETAIL": "$45,000",
+        "PIECE COUNT": "800-1000 ITEMS",
+        "CONDITION": "OPEN BOX / OVERSTOCK",
+        "SHIPS DIRECT FROM": "INDIANA"
+      }
+    },
+    {
+      "product_id": "costco-general-merchandise-truckload",
+      "source_url": "https://www.truckloadliquidations.com/costco-general-merchandise-truckload",
+      "resolved_url": "https://www.truckloadliquidations.com/costco-general-merchandise-truckload",
+      "http_status": 200,
+      "checked_at": "2026-11-22T10:13:06.881186+00:00",
+      "source_gallery": [
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/1-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/6-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/3-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/5-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/2-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/4-1920w.jpg",
+          "source_alt": null
+        }
+      ],
+      "source_image_count": 6,
+      "saved_image_count": 6,
+      "missing_images": [],
+      "removed_images": [],
+      "specification_changes": {},
+      "live_specifications": {
+        "PRODUCT CODE": "ELCTK1 | IN STOCK",
+        "PRICE": "$14,900",
+        "PALLET COUNT": "24 PALLETS",
+        "EST. ORIG. RETAIL": "N/A",
+        "PIECE COUNT": "1000 ITEMS",
+        "CONDITION": "OPEN BOX / OVERSTOCK",
+        "SHIPS DIRECT FROM": "OHIO"
+      }
+    },
+    {
+      "product_id": "drug-store",
+      "source_url": "https://www.truckloadliquidations.com/cvs-hba-truckload",
+      "resolved_url": "https://www.truckloadliquidations.com/cvs-hba-truckload",
+      "http_status": 200,
+      "checked_at": "2026-11-22T10:13:06.903131+00:00",
+      "source_gallery": [
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/WhatsApp+Image+2023-11-14+at+4.32.05+PM+%281%29-1920w.jpeg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/hbalot1-800x800-1920w.png",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/WhatsApp+Image+2023-11-14+at+4.32.30+PM+%282%29-1920w.jpeg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/WhatsApp+Image+2023-11-14+at+4.32.24+PM+%281%29-1920w.jpeg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/CVS1-1920w.jpeg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/CVS4-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/cvs1-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/hbalot1-800x800-1920w.jpg",
+          "source_alt": null
+        }
+      ],
+      "source_image_count": 8,
+      "saved_image_count": 8,
+      "missing_images": [],
+      "removed_images": [],
+      "specification_changes": {},
+      "live_specifications": {
+        "PRODUCT CODE": "CVSTK1 | IN STOCK",
+        "PRICE": "$17,900",
+        "PALLET COUNT": "24 PALLETS",
+        "EST. ORIG. RETAIL": "$65,000",
+        "PIECE COUNT": "8000-10,000 ITEMS",
+        "CONDITION": "OVERSTOCK / SHELF PULLS",
+        "SHIPS DIRECT FROM": "PENNSYLVANIA"
+      }
+    },
+    {
+      "product_id": "designer-mens-clothing-overstock-pallet",
+      "source_url": "https://www.truckloadliquidations.com/designer-mens-clothing-overstock-pallet",
+      "resolved_url": "https://www.truckloadliquidations.com/designer-mens-clothing-overstock-pallet",
+      "http_status": 200,
+      "checked_at": "2026-11-22T10:13:06.901610+00:00",
+      "source_gallery": [
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/MC1_W1oSzJcT1yA6T9AE6TnE-1200x1467-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/mc8-312x382-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/mc4-312x382-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/mc3-312x382-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/mc2_Ev7SjMaeRX6WJ8qDFyrK-312x382-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/mc9-312x382-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/mc7-312x382-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/mc6-312x382-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/mc5-312x382-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/mc11-312x382-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/mc10-312x382-1920w.jpg",
+          "source_alt": null
+        }
+      ],
+      "source_image_count": 11,
+      "saved_image_count": 11,
+      "missing_images": [],
+      "removed_images": [],
+      "specification_changes": {},
+      "live_specifications": {
+        "PRODUCT CODE": "DBNM3 | IN STOCK",
+        "PRICE PER PIECE": "[struck] $11 [/struck]",
+        "MINIMUM ORDER": "500 PIECES",
+        "SIZES": "MIXED",
+        "CONDITION": "BRAND NEW",
+        "SHIPS FROM": "CA, CT, OH",
+        "SHIPPING CHARGE IN USA": "$250"
+      }
+    },
+    {
+      "product_id": "dollar-general",
+      "source_url": "https://www.truckloadliquidations.com/dollar-general-truckload",
+      "resolved_url": "https://www.truckloadliquidations.com/dollar-general-truckload",
+      "http_status": 200,
+      "checked_at": "2026-11-22T10:13:07.271611+00:00",
+      "source_gallery": [
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/dg2-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/DG55-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/dg3-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/DG22-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/DG33-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/dg-1920w.jpeg",
+          "source_alt": null
+        }
+      ],
+      "source_image_count": 6,
+      "saved_image_count": 6,
+      "missing_images": [],
+      "removed_images": [],
+      "specification_changes": {},
+      "live_specifications": {
+        "PRODUCT CODE": "DGHPC2 | IN STOCK",
+        "PRICE": "$11,900",
+        "PALLET COUNT": "26 PALLETS",
+        "EST. ORIG. RETAIL": "$40,000",
+        "PIECE COUNT": "10,000+ ITEMS",
+        "CONDITION": "NEW OVERSTOCK",
+        "SHIPS DIRECT FROM": "OK, MS, NE, OH"
+      }
+    },
+    {
+      "product_id": "amazon-electronics-small-appliances",
+      "source_url": "https://www.truckloadliquidations.com/electronics-truckload-liquidation",
+      "resolved_url": "https://www.truckloadliquidations.com/electronics-truckload-liquidation",
+      "http_status": 200,
+      "checked_at": "2026-11-22T10:13:08.547028+00:00",
+      "source_gallery": [
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/elec6-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/elec5-3fc6ffed-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/amzelec2-1920w.jpg",
+          "source_alt": null
+        }
+      ],
+      "source_image_count": 3,
+      "saved_image_count": 3,
+      "missing_images": [],
+      "removed_images": [],
+      "specification_changes": {},
+      "live_specifications": {
+        "PRODUCT CODE": "ELCTK1 | IN STOCK",
+        "PRICE": "$15,900",
+        "PALLET COUNT": "24 PALLETS",
+        "EST. ORIG. RETAIL": "N/A",
+        "PIECE COUNT": "5000-8000 ITEMS",
+        "CONDITION": "OPEN BOX / OVERSTOCK",
+        "SHIPS DIRECT FROM": "NEW JERSEY"
+      }
+    },
+    {
+      "product_id": "harbor-freight-tools",
+      "source_url": "https://www.truckloadliquidations.com/harbor-freight-tools",
+      "resolved_url": "https://www.truckloadliquidations.com/harbor-freight-tools",
+      "http_status": 200,
+      "checked_at": "2026-11-22T10:13:08.377839+00:00",
+      "source_gallery": [
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/hfpallet-1920w.png",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/hf6-1200x1200-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/HFTRUCK_l1ezLgY1Spm8Uq3pgTaC-807x556-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/HF2-1200x1200-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/HF4-1200x1200-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/HF1-1200x1200-1920w.jpg",
+          "source_alt": null
+        }
+      ],
+      "source_image_count": 6,
+      "saved_image_count": 6,
+      "missing_images": [],
+      "removed_images": [],
+      "specification_changes": {},
+      "live_specifications": {
+        "PRODUCT CODE": "HFTLSC1 | IN STOCK",
+        "PRICE": "$29,900",
+        "PALLET COUNT": "25 HUGE PALLETS",
+        "EST. ORIG. RETAIL": "$90,000",
+        "PIECE COUNT": "700-800 ITEMS",
+        "CONDITION": "NEW OVERSTOCK",
+        "SHIPS DIRECT FROM": "SC"
+      }
+    },
+    {
+      "product_id": "home-depot-general-merchandise",
+      "source_url": "https://www.truckloadliquidations.com/home-depot-general-merchandise-truckload",
+      "resolved_url": "https://www.truckloadliquidations.com/home-depot-general-merchandise-truckload",
+      "http_status": 200,
+      "checked_at": "2026-11-22T10:13:08.006937+00:00",
+      "source_gallery": [
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/hd1b3-1920w.jpeg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/HD1A_fhDqchrySAGrz0FgD0a8-1094x794-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/HD5-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/hd1b1-1920w.jpg",
+          "source_alt": null
+        }
+      ],
+      "source_image_count": 4,
+      "saved_image_count": 4,
+      "missing_images": [],
+      "removed_images": [],
+      "specification_changes": {},
+      "live_specifications": {
+        "PRODUCT CODE": "HD1A | IN STOCK",
+        "PRICE": "$11,900",
+        "PALLET COUNT": "22-24 PALLETS",
+        "EST. WHOLESALE": "$35,000",
+        "PIECE COUNT": "800-1000 ITEMS",
+        "CONDITION": "OPEN BOX / RETURNS",
+        "SHIPS DIRECT FROM": "IN / GA / AZ"
+      }
+    },
+    {
+      "product_id": "home-depot-tools-hardware",
+      "source_url": "https://www.truckloadliquidations.com/home-depot-tools-hardware-truckload",
+      "resolved_url": "https://www.truckloadliquidations.com/home-depot-tools-hardware-truckload",
+      "http_status": 200,
+      "checked_at": "2026-11-22T10:13:08.425660+00:00",
+      "source_gallery": [
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/hd1b4-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/HD.COM1-8043f5b2-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/HD1B-10-545x552-1920w.png",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/hd1b5-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/HD.COM2-7bb79f8b-1920w.jpg",
+          "source_alt": null
+        }
+      ],
+      "source_image_count": 5,
+      "saved_image_count": 5,
+      "missing_images": [],
+      "removed_images": [],
+      "specification_changes": {},
+      "live_specifications": {
+        "PRODUCT CODE": "ELCTK1 | IN STOCK",
+        "PRICE": "$16,900",
+        "PALLET COUNT": "22-24 PALLETS",
+        "EST. WHOLESALE": "$40,000",
+        "PIECE COUNT": "600-800 ITEMS",
+        "CONDITION": "OPEN BOX / RETURNS",
+        "SHIPS DIRECT FROM": "IN / GA / AZ"
+      }
+    },
+    {
+      "product_id": "home-depot",
+      "source_url": "https://www.truckloadliquidations.com/home-depot-turbo-truckload",
+      "resolved_url": "https://www.truckloadliquidations.com/home-depot-turbo-truckload",
+      "http_status": 200,
+      "checked_at": "2026-11-22T10:13:09.044847+00:00",
+      "source_gallery": [
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/home-depotturbo1-1920w.webp",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/Home-Depot-Truckloads2-1920w.webp",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/turbo4-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/turbo2-1920w.jpg",
+          "source_alt": null
+        }
+      ],
+      "source_image_count": 4,
+      "saved_image_count": 4,
+      "missing_images": [],
+      "removed_images": [],
+      "specification_changes": {},
+      "live_specifications": {
+        "PRODUCT CODE": "HDTURB3 | IN STOCK",
+        "PRICE": "$14,900",
+        "PALLET COUNT": "23-24 PALLETS",
+        "EST. ORIG. RETAIL": "$35,000",
+        "PIECE COUNT": "600-800 ITEMS",
+        "CONDITION": "RETURNS / OVERSTOCK",
+        "SHIPS DIRECT FROM": "PENNSYLVANIA"
+      }
+    },
+    {
+      "product_id": "kohls-housewares-bedding",
+      "source_url": "https://www.truckloadliquidations.com/kohls-housewares-truckload",
+      "resolved_url": "https://www.truckloadliquidations.com/kohls-housewares-truckload",
+      "http_status": 200,
+      "checked_at": "2026-11-22T10:13:09.301439+00:00",
+      "source_gallery": [
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/KLHW-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/KLDOM3-550x367-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/KLDOM4-448x336-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/klf-collage-1094x794-1920w.png",
+          "source_alt": null
+        }
+      ],
+      "source_image_count": 4,
+      "saved_image_count": 4,
+      "missing_images": [],
+      "removed_images": [],
+      "specification_changes": {},
+      "live_specifications": {
+        "PRODUCT CODE": "KLHW1 | IN STOCK",
+        "PRICE": "$12,900",
+        "PALLET COUNT": "26-30 PALLETS",
+        "EST. ORIG. RETAIL": "$40,000",
+        "PIECE COUNT": "700-800 ITEMS",
+        "CONDITION": "CLEAN RETURNS",
+        "SHIPS DIRECT FROM": "PENNSYLVANIA"
+      }
+    },
+    {
+      "product_id": "lowes-home-improvement",
+      "source_url": "https://www.truckloadliquidations.com/lowes-truckload",
+      "resolved_url": "https://www.truckloadliquidations.com/lowes-truckload",
+      "http_status": 200,
+      "checked_at": "2026-11-22T10:13:09.211357+00:00",
+      "source_gallery": [
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/lowes-home-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/lowes-1920w.png",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/low3-1920w.png",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/low6-1920w.png",
+          "source_alt": null
+        }
+      ],
+      "source_image_count": 4,
+      "saved_image_count": 4,
+      "missing_images": [],
+      "removed_images": [],
+      "specification_changes": {},
+      "live_specifications": {
+        "PRODUCT CODE": "LOWTK1 | IN STOCK",
+        "PRICE": "$9,900",
+        "PALLET COUNT": "24 PALLETS",
+        "EST. ORIG. RETAIL": "$30,000",
+        "PIECE COUNT": "700-800 ITEMS",
+        "CONDITION": "OPEN BOX / RETURNS",
+        "SHIPS DIRECT FROM": "NC / GA / FL / WY / CA"
+      }
+    },
+    {
+      "product_id": "new-bedding",
+      "source_url": "https://www.truckloadliquidations.com/new-bedding-truckload",
+      "resolved_url": "https://www.truckloadliquidations.com/new-bedding-truckload",
+      "http_status": 200,
+      "checked_at": "2026-11-22T10:13:09.300420+00:00",
+      "source_gallery": [
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/Z1-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/PLZ1-1224x1632-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/pexels-photo-763148-1920w.jpeg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/pexels-photo-7303688-1920w.jpeg",
+          "source_alt": null
+        }
+      ],
+      "source_image_count": 4,
+      "saved_image_count": 4,
+      "missing_images": [],
+      "removed_images": [],
+      "specification_changes": {},
+      "live_specifications": {
+        "PRODUCT CODE": "NEWBEDTK | IN STOCK",
+        "PRICE": "$16,900",
+        "PALLET COUNT": "24 PALLETS",
+        "EST. ORIG. RETAIL": "$40,000",
+        "PIECE COUNT": "864 ITEMS",
+        "CONDITION": "BRAND NEW",
+        "SHIPS DIRECT FROM": "NEW YORK"
+      }
+    },
+    {
+      "product_id": "new-modern-furniture",
+      "source_url": "https://www.truckloadliquidations.com/new-furniture-truckload-overstock",
+      "resolved_url": "https://www.truckloadliquidations.com/new-furniture-truckload-overstock",
+      "http_status": 200,
+      "checked_at": "2026-11-22T10:13:09.935030+00:00",
+      "source_gallery": [
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/3-5-23+-+Copy-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/1935-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/MERFURN1114-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/12197-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/1923-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/5098-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/12042-1920w.jpg",
+          "source_alt": null
+        }
+      ],
+      "source_image_count": 7,
+      "saved_image_count": 7,
+      "missing_images": [],
+      "removed_images": [],
+      "specification_changes": {},
+      "live_specifications": {
+        "PRODUCT CODE": "NEWFUR2 | IN STOCK",
+        "PRICE": "$19,900",
+        "PALLET COUNT": "24 PALLETS",
+        "EST. ORIG. RETAIL": "$75,000",
+        "PIECE COUNT": "120-150 FURNITURE ONLY",
+        "CONDITION": "BRAND NEW",
+        "SHIPS DIRECT FROM": "NEW JERSEY"
+      }
+    },
+    {
+      "product_id": "overstock-housewares-pallets",
+      "source_url": "https://www.truckloadliquidations.com/overstock-housewares-pallets",
+      "resolved_url": "https://www.truckloadliquidations.com/overstock-housewares-pallets",
+      "http_status": 200,
+      "checked_at": "2026-11-22T10:13:10.009776+00:00",
+      "source_gallery": [
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/product_309-SS-800x754-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/KG82BK-474x800-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/EW192-800x345-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/KG24-308x800-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/FGD43390-788x800-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/EW65018-799x800-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/FGD51114-759x800-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/EW65024-671x800-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/EW506-581x427-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/EW216-601x800-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/EW187-394x800-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/EW1710-BK-800x552-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/4022-800x663-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/EW544-800x533-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/EW2706-379x640-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/EW201BK-694x800-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/312GL-800x574-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/CL466-612x800-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/CL463-402x267-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/9828-666x800-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/492-800x636-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/406_yV2RfW9tR2W1SNfSlEja-800x543-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/2514-800x784-1920w.jpg",
+          "source_alt": null
+        }
+      ],
+      "source_image_count": 23,
+      "saved_image_count": 23,
+      "missing_images": [],
+      "removed_images": [],
+      "specification_changes": {},
+      "live_specifications": {
+        "PRODUCT CODE": "EWHW3 | IN STOCK",
+        "PRICE PER PALLET": "[struck] $1,300 [/struck]",
+        "MINIMUM ORDER": "3 PALLETS",
+        "PIECE COUNT": "500-700 ITEMS",
+        "CONDITION": "BRAND NEW",
+        "SHIPS FROM": "NEW YORK",
+        "SHIPPING CHARGE IN USA": "$700"
+      }
+    },
+    {
+      "product_id": "paper-products-diapers-truckload",
+      "source_url": "https://www.truckloadliquidations.com/paper-products-diapers-truckload",
+      "resolved_url": "https://www.truckloadliquidations.com/paper-products-diapers-truckload",
+      "http_status": 200,
+      "checked_at": "2026-11-22T10:13:10.187009+00:00",
+      "source_gallery": [
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/PAPERLOAD1-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/PAPERLOAD2-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/paper_products_02-1920w.jpg",
+          "source_alt": null
+        }
+      ],
+      "source_image_count": 3,
+      "saved_image_count": 3,
+      "missing_images": [],
+      "removed_images": [],
+      "specification_changes": {},
+      "live_specifications": {
+        "PRODUCT CODE": "PPDTK3 | IN STOCK",
+        "PRICE": "$22,900",
+        "PALLET COUNT": "24 PALLETS",
+        "EST. ORIG. RETAIL": "N/A",
+        "PIECE COUNT": "5000-8000 ITEMS",
+        "CONDITION": "NEW OVERSTOCK",
+        "SHIPS DIRECT FROM": "NORTH CAROLINA"
+      }
+    },
+    {
+      "product_id": "sams-club-truckload",
+      "source_url": "https://www.truckloadliquidations.com/sams-club-truckload",
+      "resolved_url": "https://www.truckloadliquidations.com/sams-club-truckload",
+      "http_status": 200,
+      "checked_at": "2026-11-22T10:13:10.231387+00:00",
+      "source_gallery": [
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/sam33-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/sam22-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/sam6-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/s7-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/sam5-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/SAMS1-1920w.png",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/s8-1920w.jpg",
+          "source_alt": null
+        }
+      ],
+      "source_image_count": 7,
+      "saved_image_count": 7,
+      "missing_images": [],
+      "removed_images": [],
+      "specification_changes": {},
+      "live_specifications": {
+        "PRODUCT CODE": "SAMGM6 | IN STOCK",
+        "PRICE": "$18,900",
+        "PALLET COUNT": "24 PALLETS",
+        "EST. ORIG. RETAIL": "$65,000",
+        "PIECE COUNT": "600-800 ITEMS",
+        "CONDITION": "OPEN BOX / OVERSTOCK",
+        "SHIPS DIRECT FROM": "NORTH CAROLINA"
+      }
+    },
+    {
+      "product_id": "bp-sporting-goods",
+      "source_url": "https://www.truckloadliquidations.com/sporting-goods-truckload-liquidation",
+      "resolved_url": "https://www.truckloadliquidations.com/sporting-goods-truckload-liquidation",
+      "http_status": 200,
+      "checked_at": "2026-11-22T10:13:10.960358+00:00",
+      "source_gallery": [
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/bp4-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/bp7-1920w.png",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/bp6-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/bp5-removebg-preview-1920w.png",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/bp8-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/processed-image+%2813%29-1920w.png",
+          "source_alt": null
+        }
+      ],
+      "source_image_count": 6,
+      "saved_image_count": 6,
+      "missing_images": [],
+      "removed_images": [],
+      "specification_changes": {},
+      "live_specifications": {
+        "PRODUCT CODE": "BPSTK | IN STOCK",
+        "PRICE": "$33,900",
+        "PALLET COUNT": "24 PALLETS",
+        "EST. ORIG. RETAIL": "$130,000",
+        "PIECE COUNT": "2000-2500 ITEMS",
+        "CONDITION": "OPEN BOX / RETURNS",
+        "SHIPS DIRECT FROM": "TEXAS"
+      }
+    },
+    {
+      "product_id": "target-bedding",
+      "source_url": "https://www.truckloadliquidations.com/target-bedding-truckload",
+      "resolved_url": "https://www.truckloadliquidations.com/target-bedding-truckload",
+      "http_status": 200,
+      "checked_at": "2026-11-22T10:13:11.013225+00:00",
+      "source_gallery": [
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/TGT-BEDDING-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/TGTBD1-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/TGT-BD4-1920w.jpg",
+          "source_alt": null
+        }
+      ],
+      "source_image_count": 3,
+      "saved_image_count": 3,
+      "missing_images": [],
+      "removed_images": [],
+      "specification_changes": {},
+      "live_specifications": {
+        "PRODUCT CODE": "TGTDOM2 | IN STOCK",
+        "PRICE": "$13,900",
+        "PALLET COUNT": "24 PALLETS",
+        "EST. ORIG. RETAIL": "N/A",
+        "PIECE COUNT": "1000-1500 ITEMS",
+        "CONDITION": "OPEN BOX / OVERSTOCK",
+        "SHIPS DIRECT FROM": "NC & TX"
+      }
+    },
+    {
+      "product_id": "target-high-piece",
+      "source_url": "https://www.truckloadliquidations.com/target-bin-store-truckload",
+      "resolved_url": "https://www.truckloadliquidations.com/target-bin-store-truckload",
+      "http_status": 200,
+      "checked_at": "2026-11-22T10:13:11.012167+00:00",
+      "source_gallery": [
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/TH1-9b728317-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/thpc1-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/thpc6-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/thpc5-1920w.jpg",
+          "source_alt": null
+        }
+      ],
+      "source_image_count": 4,
+      "saved_image_count": 4,
+      "missing_images": [],
+      "removed_images": [],
+      "specification_changes": {},
+      "live_specifications": {
+        "PRODUCT CODE": "TGTHPC | IN STOCK",
+        "PRICE": "$15,900",
+        "PALLET COUNT": "24 PALLETS",
+        "EST. ORIG. RETAIL": "$60,000",
+        "PIECE COUNT": "3000-4000 ITEMS",
+        "CONDITION": "MOSTLY OVERSTOCK",
+        "SHIPS DIRECT FROM": "NC & TX"
+      }
+    },
+    {
+      "product_id": "target-overstock-case-pack",
+      "source_url": "https://www.truckloadliquidations.com/target-case-pack-truckload",
+      "resolved_url": "https://www.truckloadliquidations.com/target-case-pack-truckload",
+      "http_status": 200,
+      "checked_at": "2026-11-22T10:13:11.011466+00:00",
+      "source_gallery": [
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/tgtcp-62201ce0-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/tgtcp2-1920w.jpg",
+          "source_alt": null
+        }
+      ],
+      "source_image_count": 2,
+      "saved_image_count": 2,
+      "missing_images": [],
+      "removed_images": [],
+      "specification_changes": {},
+      "live_specifications": {
+        "PRODUCT CODE": "TGTCP1 | IN STOCK",
+        "PRICE": "$14,900",
+        "PALLET COUNT": "24 LARGE PALLETS",
+        "EST. ORIG. RETAIL": "$60,000",
+        "PIECE COUNT": "5000-8000 ITEMS",
+        "CONDITION": "NEW OVERSTOCK",
+        "SHIPS DIRECT FROM": "NC & TX"
+      }
+    },
+    {
+      "product_id": "target-casepack-clothing",
+      "source_url": "https://www.truckloadliquidations.com/target-casepack-clothing-truckload",
+      "resolved_url": "https://www.truckloadliquidations.com/target-casepack-clothing-truckload",
+      "http_status": 200,
+      "checked_at": "2026-11-22T10:13:11.846829+00:00",
+      "source_gallery": [
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/tgtcl4-48cdd78b-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/tgtcl3-d9e8539a-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/TGTCPC1-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/tgtclothing-c46c2574-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/tgtcl5-b89bff00-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/tgtclo2-1920w.jpg",
+          "source_alt": null
+        }
+      ],
+      "source_image_count": 6,
+      "saved_image_count": 6,
+      "missing_images": [],
+      "removed_images": [],
+      "specification_changes": {},
+      "live_specifications": {
+        "PRODUCT CODE": "TGTCPCL2 | IN STOCK",
+        "PRICE": "$15,900",
+        "PALLET COUNT": "24 PALLETS",
+        "EST. ORIG. RETAIL": "$125,000",
+        "PIECE COUNT": "15,000 ITEMS",
+        "CONDITION": "BRAND NEW OVERSTOCK",
+        "SHIPS DIRECT FROM": "NORTH CAROLINA"
+      }
+    },
+    {
+      "product_id": "target-clothing",
+      "source_url": "https://www.truckloadliquidations.com/target-clothing-truckload",
+      "resolved_url": "https://www.truckloadliquidations.com/target-clothing-truckload",
+      "http_status": 200,
+      "checked_at": "2026-11-22T10:13:11.924237+00:00",
+      "source_gallery": [
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/TC6-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/TC4-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/TC2-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/TC1-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/TC3-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/TC5-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/WMTCL2-1920w.jpg",
+          "source_alt": null
+        }
+      ],
+      "source_image_count": 7,
+      "saved_image_count": 7,
+      "missing_images": [],
+      "removed_images": [],
+      "specification_changes": {},
+      "live_specifications": {
+        "PRODUCT CODE": "TGTMCL9 | IN STOCK",
+        "PRICE": "$32,900",
+        "PALLET COUNT": "24 PALLETS",
+        "EST. ORIG. RETAIL": "$150,000",
+        "PIECE COUNT": "24,000 ITEMS",
+        "CONDITION": "NEW OVERSTOCK",
+        "SHIPS DIRECT FROM": "NC & TX"
+      }
+    },
+    {
+      "product_id": "target-export-container",
+      "source_url": "https://www.truckloadliquidations.com/target-export-container",
+      "resolved_url": "https://www.truckloadliquidations.com/target-export-container",
+      "http_status": 200,
+      "checked_at": "2026-11-22T10:13:11.847343+00:00",
+      "source_gallery": [
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/tgex2-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/tgex1-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/tgex3-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/tgex4-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/tgex5-1920w.jpg",
+          "source_alt": null
+        }
+      ],
+      "source_image_count": 5,
+      "saved_image_count": 5,
+      "missing_images": [],
+      "removed_images": [],
+      "specification_changes": {},
+      "live_specifications": {
+        "PRODUCT CODE": "TGPGMEX | IN STOCK",
+        "PRICE": "$22,900",
+        "PALLET COUNT": "20 (8 FT) PALLETS",
+        "EST. ORIG. RETAIL": "$85,000",
+        "PIECE COUNT": "6000+ ITEMS",
+        "CONDITION": "CLEAN RETURNS / OVERSTOCK",
+        "SHIPS DIRECT FROM": "PENNSYLVANIA",
+        "40' CONTAINER": "EXPORT ONLY"
+      }
+    },
+    {
+      "product_id": "target-raw-general-merchandise",
+      "source_url": "https://www.truckloadliquidations.com/target-general-merchandise-truckload",
+      "resolved_url": "https://www.truckloadliquidations.com/target-general-merchandise-truckload",
+      "http_status": 200,
+      "checked_at": "2026-11-22T10:13:11.925327+00:00",
+      "source_gallery": [
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/TGT871-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/TGTPA-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/TGT7-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/TGT6-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/TGT4-1b7b96ee-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/TGT9-412x576-1920w.JPG",
+          "source_alt": null
+        }
+      ],
+      "source_image_count": 6,
+      "saved_image_count": 6,
+      "missing_images": [],
+      "removed_images": [],
+      "specification_changes": {},
+      "live_specifications": {
+        "PRODUCT CODE": "TGTRW1 | IN STOCK",
+        "PRICE": "$16,900",
+        "PALLET COUNT": "24 PALLETS",
+        "EST. ORIG. RETAIL": "$60,000",
+        "PIECE COUNT": "3000-5000 ITEMS",
+        "CONDITION": "OPEN BOX / OVERSTOCK",
+        "SHIPS DIRECT FROM": "PENNSYLVANIA"
+      }
+    },
+    {
+      "product_id": "target-premium-mediums",
+      "source_url": "https://www.truckloadliquidations.com/target-mediums-truckload",
+      "resolved_url": "https://www.truckloadliquidations.com/target-mediums-truckload",
+      "http_status": 200,
+      "checked_at": "2026-11-22T10:13:12.964743+00:00",
+      "source_gallery": [
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/TGTM1-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/TGTM8-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/TGTM7-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/TGTM6-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/TGTM5-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/TGTM3-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/TGTM2-1920w.jpg",
+          "source_alt": null
+        }
+      ],
+      "source_image_count": 7,
+      "saved_image_count": 7,
+      "missing_images": [],
+      "removed_images": [],
+      "specification_changes": {},
+      "live_specifications": {
+        "PRODUCT CODE": "TGTPMED1 | IN STOCK",
+        "PRICE": "$16,900",
+        "PALLET COUNT": "24 TALL PALLETS",
+        "EST. ORIG. RETAIL": "$66,000",
+        "PIECE COUNT": "800 BIG TICKET ITEMS",
+        "CONDITION": "MOSTLY OVERSTOCK",
+        "SHIPS DIRECT FROM": "NC & TX"
+      }
+    },
+    {
+      "product_id": "walmart-general-merchandise-truckload",
+      "source_url": "https://www.truckloadliquidations.com/walmart-general-merchandise-truckload",
+      "resolved_url": "https://www.truckloadliquidations.com/walmart-general-merchandise-truckload",
+      "http_status": 200,
+      "checked_at": "2026-11-22T10:13:13.227333+00:00",
+      "source_gallery": [
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/wmt-1-1024x768-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/WM4-1920w.jpeg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/WM3-1920w.jpeg",
+          "source_alt": null
+        }
+      ],
+      "source_image_count": 3,
+      "saved_image_count": 3,
+      "missing_images": [],
+      "removed_images": [],
+      "specification_changes": {},
+      "live_specifications": {
+        "PRODUCT CODE": "WMTGM1 | IN STOCK",
+        "PRICE": "$16,900",
+        "PALLET COUNT": "24 PALLETS",
+        "EST. ORIG. RETAIL": "N/A",
+        "PIECE COUNT": "+1000 ITEMS",
+        "CONDITION": "OPEN BOX / OVERSTOCK",
+        "SHIPS DIRECT FROM": "KENTUCKY"
+      }
+    },
+    {
+      "product_id": "wayfair-furniture",
+      "source_url": "https://www.truckloadliquidations.com/wayfair-surplus-merchandise-truckload",
+      "resolved_url": "https://www.truckloadliquidations.com/wayfair-surplus-merchandise-truckload",
+      "http_status": 200,
+      "checked_at": "2026-11-22T10:13:13.226334+00:00",
+      "source_gallery": [
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/WFR44-1920w.png",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/WFR1-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/wfr7-1920w.png",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/WFR2-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/wfr2-1920w.png",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/WFRAZ-1920w.png",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/wfr10-1920w.png",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/wfr9-1920w.png",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/wfr8-1920w.png",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/wfr3-1920w.png",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/wfr5-1920w.png",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/wfr6-1920w.png",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/wfr-1920w.png",
+          "source_alt": null
+        }
+      ],
+      "source_image_count": 13,
+      "saved_image_count": 13,
+      "missing_images": [],
+      "removed_images": [],
+      "specification_changes": {},
+      "live_specifications": {
+        "PRODUCT CODE": "WFRT1 | IN STOCK",
+        "PRICE": "$9,900",
+        "PALLET COUNT": "15-20 PALLETS",
+        "EST. ORIG. RETAIL": "$40,000",
+        "PIECE COUNT": "150-200 ITEMS",
+        "CONDITION": "OVERSTOCK / CLEAN RETURNS",
+        "SHIPS DIRECT FROM": "KENTUCKY"
+      }
+    },
+    {
+      "product_id": "wholesale-bed-in-bags-supplier",
+      "source_url": "https://www.truckloadliquidations.com/wholesale-bed-in-bags-supplier",
+      "resolved_url": "https://www.truckloadliquidations.com/wholesale-bed-in-bags-supplier",
+      "http_status": 200,
+      "checked_at": "2026-11-22T10:13:13.182436+00:00",
+      "source_gallery": [
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/MONTANA-800x539-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/PLZ7-4724x3987-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/PLZ6-4724x3987-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/ORET-800x539-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/NAVY-548x362-1920w.png",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/ADAM-800x539-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/MADISON-800x539-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/LIFESTYLE%20SHOT%20CHOCOLATE-600x424-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/LIFESTYLE%20SHOT%20BURGUNDY-600x425-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/LIFE%20STYLE%20SHOT%20WHITE-600x600-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/HAWAII-800x539-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/GREY-600x432-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/AMAZON-800x539-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/8%20Piece%20Sage%20Comforter-460x460-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/LIFESTYLE%20SHOT%20BLUE-600x423-1920w.jpg",
+          "source_alt": null
+        }
+      ],
+      "source_image_count": 15,
+      "saved_image_count": 15,
+      "missing_images": [],
+      "removed_images": [],
+      "specification_changes": {},
+      "live_specifications": {
+        "PRODUCT CODE": "8PCB3 | IN STOCK",
+        "PRICE PER SET": "[struck] $49 [/struck]",
+        "MINIMUM ORDER": "120 SETS",
+        "SIZES": "FULL / QUEEN / KING",
+        "CONDITION": "BRAND NEW",
+        "SHIPS FROM": "NEW YORK",
+        "SHIPPING CHARGE IN USA": "$450"
+      }
+    },
+    {
+      "product_id": "wholesale-bedding-pallets",
+      "source_url": "https://www.truckloadliquidations.com/wholesale-bedding-pallets",
+      "resolved_url": "https://www.truckloadliquidations.com/wholesale-bedding-pallets",
+      "http_status": 200,
+      "checked_at": "2026-11-22T10:13:14.097386+00:00",
+      "source_gallery": [
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/PLZ7-4724x3987-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/PLZ4-4032x1885-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/PLZ6-4724x3987-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/PLZ3-2156x2025-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/PLZ8-3068x2175-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/PLZ5-1504x2016-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/PLZ1-1224x1632-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/PLZ9-557x400-1920w.jpeg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/PLZ2-360x360-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/PLZ12-859x499-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/PLZ11-500x500-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/PLZ10-160x225-1920w.jpg",
+          "source_alt": null
+        }
+      ],
+      "source_image_count": 12,
+      "saved_image_count": 12,
+      "missing_images": [],
+      "removed_images": [],
+      "specification_changes": {},
+      "live_specifications": {
+        "PRODUCT CODE": "PLZ2PL1 | IN STOCK",
+        "PRICE PER LOT": "$4,500",
+        "MINIMUM ORDER": "1 LOT (2 PALLETS)",
+        "PIECE COUNT": "N/A (7FOOT PALLETS)",
+        "CONDITION": "BRAND NEW",
+        "SHIPS FROM": "NEW YORK",
+        "SHIPPING CHARGE IN USA": "$800"
+      }
+    },
+    {
+      "product_id": "wholesale-mens-dress-shirts",
+      "source_url": "https://www.truckloadliquidations.com/wholesale-mens-dress-shirts",
+      "resolved_url": "https://www.truckloadliquidations.com/wholesale-mens-dress-shirts",
+      "http_status": 200,
+      "checked_at": "2026-11-22T10:13:14.038368+00:00",
+      "source_gallery": [
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/ds1-500x500-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/ds3-500x500-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/ds7-500x500-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/ds6-500x500-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/ds5-400x489-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/ds4-500x500-1920w.jpg",
+          "source_alt": null
+        }
+      ],
+      "source_image_count": 6,
+      "saved_image_count": 6,
+      "missing_images": [],
+      "removed_images": [],
+      "specification_changes": {},
+      "live_specifications": {
+        "PRODUCT CODE": "MDS3 | IN STOCK",
+        "PRICE PER PIECE": "[struck] $9 [/struck]",
+        "MINIMUM ORDER": "300 PIECES",
+        "SIZES": "M-2XL",
+        "CONDITION": "BRAND NEW",
+        "SHIPS FROM": "NEW JERSEY",
+        "SHIPPING CHARGE IN USA": "$150"
+      }
+    },
+    {
+      "product_id": "wholesale-mens-jeans-supplier",
+      "source_url": "https://www.truckloadliquidations.com/wholesale-mens-jeans-supplier",
+      "resolved_url": "https://www.truckloadliquidations.com/wholesale-mens-jeans-supplier",
+      "http_status": 200,
+      "checked_at": "2026-11-22T10:13:14.144654+00:00",
+      "source_gallery": [
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/jns1-700x700-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/jns8-500x500-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/jns7-500x500-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/jns6-500x500-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/jns5-500x500-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/jns4-500x500-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/jns2-1024x1024-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/jns3-500x500-1920w.jpg",
+          "source_alt": null
+        }
+      ],
+      "source_image_count": 8,
+      "saved_image_count": 8,
+      "missing_images": [],
+      "removed_images": [],
+      "specification_changes": {},
+      "live_specifications": {
+        "PRODUCT CODE": "MJN3 | IN STOCK",
+        "PRICE PER PIECE": "$13",
+        "MINIMUM ORDER": "360 JEANS",
+        "SIZES": "30-42W",
+        "CONDITION": "BRAND NEW",
+        "SHIPS FROM": "NEW JERSEY",
+        "SHIPPING CHARGE IN USA": "$150"
+      }
+    },
+    {
+      "product_id": "wholesale-mens-polo-shirts-bulk",
+      "source_url": "https://www.truckloadliquidations.com/wholesale-mens-polo-shirts-bulk",
+      "resolved_url": "https://www.truckloadliquidations.com/wholesale-mens-polo-shirts-bulk",
+      "http_status": 200,
+      "checked_at": "2026-11-22T10:13:14.183709+00:00",
+      "source_gallery": [
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/heatherp-485x545-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/goldp-485x545-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/burgundyp-485x545-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/blackp-485x545-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/orangep-485x545-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/khakip-485x545-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/hunterp-485x545-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/grapep-485x545-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/yellowp-485x545-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/whitep-485x545-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/royalp-485x545-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/redp-485x545-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/navyp-485x545-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/lightbluep-485x545-1920w.jpg",
+          "source_alt": null
+        }
+      ],
+      "source_image_count": 14,
+      "saved_image_count": 14,
+      "missing_images": [],
+      "removed_images": [],
+      "specification_changes": {},
+      "live_specifications": {
+        "PRODUCT CODE": "MPOL3 | IN STOCK",
+        "PRICE PER PIECE": "[struck] $9 [/struck]",
+        "MINIMUM ORDER": "500 PIECES",
+        "SIZES": "M-2XL",
+        "CONDITION": "BRAND NEW",
+        "SHIPS FROM": "NEW JERSEY",
+        "SHIPPING CHARGE IN USA": "$250"
+      }
+    },
+    {
+      "product_id": "wholesale-mens-suits-overstock-bulk",
+      "source_url": "https://www.truckloadliquidations.com/wholesale-mens-suits-overstock-bulk",
+      "resolved_url": "https://www.truckloadliquidations.com/wholesale-mens-suits-overstock-bulk",
+      "http_status": 200,
+      "checked_at": "2026-11-22T10:13:14.864296+00:00",
+      "source_gallery": [
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/suits1-440x554-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/suits5-387x484-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/suits4-437x553-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/suits3-437x550-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/suits2-433x555-1920w.jpg",
+          "source_alt": null
+        }
+      ],
+      "source_image_count": 5,
+      "saved_image_count": 5,
+      "missing_images": [],
+      "removed_images": [],
+      "specification_changes": {},
+      "live_specifications": {
+        "PRODUCT CODE": "MST3 | IN STOCK",
+        "PRICE PER SUIT": "[struck] $54 [/struck]",
+        "MINIMUM ORDER": "100 SUITS",
+        "SIZES": "38S-48R",
+        "CONDITION": "BRAND NEW",
+        "SHIPS FROM": "NEW JERSEY",
+        "SHIPPING CHARGE IN USA": "$150"
+      }
+    },
+    {
+      "product_id": "wholesale-new-toys-overstock",
+      "source_url": "https://www.truckloadliquidations.com/wholesale-new-toys-overstock",
+      "resolved_url": "https://www.truckloadliquidations.com/wholesale-new-toys-overstock",
+      "http_status": 200,
+      "checked_at": "2026-11-22T10:13:15.468511+00:00",
+      "source_gallery": [
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/NT6-3000x3000-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/NT2-3000x3000-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/NT11-1071x1280-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/NT13-674x898-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/NT4-3000x3000-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/NT3-953x1500-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/NT1-500x500-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/NT9-500x500-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/NT8-500x500-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/NT7-780x780-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/NT5-249x659-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/NT12-500x500-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/NT10-800x800-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/NT14-1000x1000-1920w.jpg",
+          "source_alt": null
+        }
+      ],
+      "source_image_count": 14,
+      "saved_image_count": 14,
+      "missing_images": [],
+      "removed_images": [],
+      "specification_changes": {},
+      "live_specifications": {
+        "PRODUCT CODE": "TOYLT1 | IN STOCK",
+        "PRICE PER LOT": "[struck] $2,900 [/struck]",
+        "MINIMUM ORDER": "1 LOT",
+        "PIECE COUNT": "400-500 TOYS",
+        "CONDITION": "BRAND NEW",
+        "SHIPS FROM": "NEW YORK",
+        "SHIPPING CHARGE IN USA": "$450"
+      }
+    },
+    {
+      "product_id": "wholesale-sheet-sets-bulk",
+      "source_url": "https://www.truckloadliquidations.com/wholesale-sheet-sets-bulk",
+      "resolved_url": "https://www.truckloadliquidations.com/wholesale-sheet-sets-bulk",
+      "http_status": 200,
+      "checked_at": "2026-11-22T10:13:15.547667+00:00",
+      "source_gallery": [
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/PLZ5-1504x2016-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/PLZ10-160x225-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/grpdom8-696x427-1920w.png",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/grpdom1-700x420-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com//6da098fb/dms3rep/multi/opt/tgtdom1-360x360-1920w.jpg",
+          "source_alt": null
+        }
+      ],
+      "source_image_count": 5,
+      "saved_image_count": 5,
+      "missing_images": [],
+      "removed_images": [],
+      "specification_changes": {},
+      "live_specifications": {
+        "PRODUCT CODE": "SHTS3 | IN STOCK",
+        "PRICE PER SET": "[struck] $18 [/struck]",
+        "MINIMUM ORDER": "240 SETS",
+        "SIZES": "TWIN / FULL / QUEEN / KING",
+        "CONDITION": "BRAND NEW",
+        "SHIPS FROM": "NEW YORK",
+        "SHIPPING CHARGE IN USA": "$250"
+      }
+    },
+    {
+      "product_id": "target-toys",
+      "source_url": "https://www.truckloadliquidations.com/wholesale-toys-truckload",
+      "resolved_url": "https://www.truckloadliquidations.com/wholesale-toys-truckload",
+      "http_status": 200,
+      "checked_at": "2026-11-22T10:13:15.584423+00:00",
+      "source_gallery": [
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/TOYS2-888500a6-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/toy2-1000x1333-1920w.JPG",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/TOYS3-1920w.jpg",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/toy4-1000x750-1920w.JPG",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/toy3-1000x750-1920w.JPG",
+          "source_alt": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/6da098fb/dms3rep/multi/opt/toy1-1024x768-1920w.JPG",
+          "source_alt": null
+        }
+      ],
+      "source_image_count": 6,
+      "saved_image_count": 6,
+      "missing_images": [],
+      "removed_images": [],
+      "specification_changes": {},
+      "live_specifications": {
+        "PRODUCT CODE": "TGTTOY | IN STOCK",
+        "PRICE": "$17,900",
+        "PALLET COUNT": "24 PALLETS",
+        "EST. ORIG. RETAIL": "$50,000",
+        "PIECE COUNT": "1500-2000 ITEMS",
+        "CONDITION": "OPEN BOX / OVERSTOCK",
+        "SHIPS DIRECT FROM": "OHIO"
+      }
+    }
+  ]
+}

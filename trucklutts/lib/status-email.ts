@@ -1,0 +1,191 @@
+import { receiptAddress } from "./guest";
+/**
+ * @file Shared helpers for status email. Pages and server operations reuse this module to keep the
+ * corresponding behavior in one place.
+ */
+
+import { resolvePaymentMethod } from "@/lib/payment-methods";
+import "server-only";
+import { db } from "@/lib/db";
+import { emailConfigured, sendEmail, validEmail } from "@/lib/email";
+import { getUserLocale } from "@/lib/user-locale";
+import { getTFor } from "@/i18n/server";
+import type { Locale } from "@/i18n/config";
+import {
+  certificateEmail,
+  orderCancelledEmail,
+  orderDeliveredEmail,
+  orderShippedEmail,
+  orderApprovedEmail,
+  welcomeEmail,
+  type Built,
+  type StatusOrder,
+} from "@/lib/email-templates";
+import { getSetting } from "@/lib/settings";
+
+/**
+ * Lifecycle emails. Every function here swallows its own errors: a mail problem must never undo or
+ * block the admin action or signup that triggered it (the change is already saved when these run).
+ */
+
+async function deliver(to: string, mail: Built, idempotencyKey: string, replyTo?: string) {
+  if (!emailConfigured() || !validEmail(to)) return;
+  await sendEmail({
+    to,
+    subject: mail.subject,
+    text: mail.text,
+    html: mail.html,
+    idempotencyKey,
+    ...(replyTo ? { replyTo } : {}),
+  });
+}
+
+/**
+ * The customer's language and its translator.
+ */
+async function customerLang(): Promise<{ lang: Locale; t: Awaited<ReturnType<typeof getTFor>> }> {
+  const lang = await getUserLocale();
+  return { lang, t: await getTFor(lang) };
+}
+
+/**
+ * Retrieves order for status email. Callers use the returned information to prepare the next
+ * screen or operation. Its database work reads saved order records.
+ */
+async function loadOrder(orderId: string): Promise<(StatusOrder & { userId: string }) | null> {
+  return db.order.findUnique({
+    where: { id: orderId },
+    select: {
+      id: true,
+      userId: true,
+      number: true,
+      totalCents: true,
+      deliveryMethod: true,
+      paymentMethod: true,
+      trackingNo: true,
+      carrier: true,
+      paidAt: true,
+      amountPaidCents: true,
+      shipName: true,
+      shipAddress: true,
+      shipCity: true,
+      shipRegion: true,
+      shipPostal: true,
+      user: { select: { name: true, email: true } },
+      items: { select: { title: true, quantity: true, priceCents: true } },
+    },
+  });
+}
+
+export type OrderEvent =
+  "approved" | "shipped" | "tracking" | "delivered" | "cancelled" | "buyer-cancelled";
+
+/**
+ * Provides the notify order event step used by status email.
+ */
+export async function notifyOrderEvent(orderId: string, event: OrderEvent) {
+  try {
+    const o = await loadOrder(orderId);
+    if (!o) return;
+    o.user.email = receiptAddress(o.user.email);
+    try {
+      const method = (await getSetting("checkout")).paymentMethods.find(
+        (m) => m.id === o.paymentMethod,
+      );
+      if (method) {
+        o.paymentName = method.name;
+        o.paymentLogo = method.logo;
+      }
+    } catch {
+      /* Built-in marks remain available if settings cannot be read. */
+    }
+    const { lang, t } = await customerLang();
+    const jobs: Promise<unknown>[] = [];
+    if (event === "approved") {
+      const method = (await getSetting("checkout")).paymentMethods.find(
+        (m) => m.id === o.paymentMethod,
+      );
+      jobs.push(
+        deliver(
+          o.user.email,
+          orderApprovedEmail(o, method ? resolvePaymentMethod(method).instructions : "", t, lang),
+          `order-approved/${o.id}`,
+        ),
+      );
+    } else if (event === "shipped" || event === "tracking") {
+      jobs.push(
+        deliver(
+          o.user.email,
+          orderShippedEmail(o, event === "tracking", t, lang),
+          `order-shipped/${o.id}/${o.trackingNo ?? ""}`,
+        ),
+      );
+    } else if (event === "delivered") {
+      jobs.push(deliver(o.user.email, orderDeliveredEmail(o, t, lang), `order-delivered/${o.id}`));
+    } else {
+      const byBuyer = event === "buyer-cancelled";
+      jobs.push(
+        deliver(
+          o.user.email,
+          orderCancelledEmail(o, { byBuyer }, t, lang),
+          `order-cancelled/${o.id}`,
+        ),
+      );
+      const team = process.env.EMAIL_TO?.trim();
+      if (byBuyer && team)
+        jobs.push(
+          deliver(
+            team,
+            orderCancelledEmail(o, { byBuyer, audience: "team" }),
+            `order-cancelled-team/${o.id}`,
+            o.user.email,
+          ),
+        );
+    }
+    await Promise.all(
+      jobs.map((j) =>
+        j.catch(() => console.warn(`Order ${o.number}: the ${event} email could not be sent.`)),
+      ),
+    );
+  } catch {
+    console.warn(`The ${event} email could not be prepared.`);
+  }
+}
+
+/**
+ * Provides the send welcome email step used by status email.
+ */
+export async function sendWelcomeEmail(user: {
+  id: string;
+  name: string;
+  email: string;
+  businessName?: string | null;
+}) {
+  try {
+    const { lang, t } = await customerLang();
+    await deliver(user.email, welcomeEmail(user, t, lang), `welcome/${user.id}`);
+  } catch {
+    console.warn("The welcome email could not be sent.");
+  }
+}
+
+/**
+ * Provides the send certificate email step used by status email.
+ */
+export async function sendCertificateEmail(
+  user: { id: string; name: string; email: string },
+  status: string,
+  note?: string | null,
+) {
+  if (status !== "APPROVED" && status !== "REJECTED") return;
+  try {
+    const { lang, t } = await customerLang();
+    await deliver(
+      user.email,
+      certificateEmail(user, status, note, t, lang),
+      `certificate/${user.id}/${status}/${Date.now()}`,
+    );
+  } catch {
+    console.warn("The certificate email could not be sent.");
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "id": "owner-nfl-nba-mlb-sportswear-250-units",
+  "slug": "nfl-nba-mlb-sportswear-250-units",
+  "title": "NFL, NBA, MLB & College Sportswear - 250 Units, New in Bags",
+  "brand": "Fanatics",
+  "category_slug": "clothing",
+  "condition": "NEW",
+  "condition_detail": "New in bags with tags",
+  "units": 250,
+  "minimum_order_units": 250,
+  "total_available_units": null,
+  "unit_price_cents": 500,
+  "price_cents": 125000,
+  "currency": "USD",
+  "price_basis": "Minimum order of 250 pieces",
+  "unit_counting": "One unit is one garment.",
+  "available_lots": 1,
+  "status": "ACTIVE",
+  "gallery_status": "ready",
+  "lot_size": "CASE",
+  "pallet_count": 0,
+  "sizes": "Mostly big and tall, 1X to 5XLT",
+  "description": "A wholesale lot of 250 pieces of licensed team sportswear from Fanatics, Majestic and NFL Team Apparel, new in their bags with tags. The mix covers NFL, NBA, MLB and college teams in tees, hoodies and fan wear.\n\nThe photos show Las Vegas Raiders and New England Patriots hoodies, Patriots, Houston Texans and Philadelphia Eagles tees, Miami Heat and Cleveland Cavaliers James #23 tees, St. Louis Cardinals and San Francisco Giants tees, and Wisconsin Badgers lace-up tees. Many pieces are big and tall sizes from 1X to 5XLT, and some carry retail tags up to $72.\n\nAt $5 a piece, this lot gives strong resale margin to sports and fan shops, big and tall stores, flea market and swap meet vendors, online marketplace sellers and TikTok live sellers.\n\nThe exact mix of teams, styles and sizes varies by shipment. Ask our team for the current breakdown before you order.",
+  "spanish_title": "Ropa deportiva NFL, NBA, MLB y universitaria - 250 unidades, nuevas en bolsa",
+  "spanish_description": "Lote mayorista de 250 piezas de ropa deportiva con licencia de Fanatics, Majestic y NFL Team Apparel, nuevas en sus bolsas con etiqueta. La mezcla incluye equipos de la NFL, NBA, MLB y universidades en playeras, sudaderas y ropa para aficionados.\n\nLas fotos muestran sudaderas de Las Vegas Raiders y New England Patriots, playeras de Patriots, Houston Texans y Philadelphia Eagles, playeras de Miami Heat y Cleveland Cavaliers James #23, playeras de St. Louis Cardinals y San Francisco Giants, y playeras de Wisconsin Badgers con agujeta. Muchas piezas son tallas grandes de 1X a 5XLT, y algunas tienen etiquetas de hasta 72 USD.\n\nA 5 USD por pieza, este lote deja un buen margen de reventa a tiendas deportivas y de aficionados, tiendas de tallas grandes, vendedores de tianguis y swap meets, vendedores en marketplaces en línea y en vivos de TikTok.\n\nLa combinación exacta de equipos, estilos y tallas varía según el envío. Pide a nuestro equipo el desglose actual antes de hacer tu pedido.",
+  "source_photo_directory": "nfl-nba-mlb-sportswear-250-units",
+  "photo_directory": "/images/products/nfl-nba-mlb-sportswear-250-units/",
+  "photos": [
+    {
+      "filename": "01-fanatics-raiders-hoodie-72-tag.jpg",
+      "url": "/images/products/nfl-nba-mlb-sportswear-250-units/01-fanatics-raiders-hoodie-72-tag.jpg",
+      "alt": "Fanatics Las Vegas Raiders hoodie bagged with $72 tag",
+      "description": "Black Fanatics Las Vegas Raiders hoodie, new in its bag with a $72.00 retail tag (size 1X).",
+      "sha256": "b661b9efa381f592a880580fd1a183f02473b23ee9839bfd0fb99593aaf5daa1",
+      "width": 960,
+      "height": 1280,
+      "byte_size": 141516,
+      "gallery_order": 1
+    },
+    {
+      "filename": "02-fanatics-patriots-grey-hoodie.jpg",
+      "url": "/images/products/nfl-nba-mlb-sportswear-250-units/02-fanatics-patriots-grey-hoodie.jpg",
+      "alt": "Grey Fanatics New England Patriots hoodie with tags",
+      "description": "Grey Fanatics New England Patriots hoodie with NFL and Fanatics tags, new in its bag.",
+      "sha256": "f71774bed0c12568bc2073be87963fa4f7ef4b7ccb938a7b309f239d0f59e329",
+      "width": 960,
+      "height": 1280,
+      "byte_size": 137461,
+      "gallery_order": 2
+    },
+    {
+      "filename": "03-nfl-patriots-navy-tee-5xlt.jpg",
+      "url": "/images/products/nfl-nba-mlb-sportswear-250-units/03-nfl-patriots-navy-tee-5xlt.jpg",
+      "alt": "Navy New England Patriots tee bagged, size 5XLT",
+      "description": "Navy New England Patriots Heart & Soul tee, new in its bag (size 5XLT).",
+      "sha256": "bde4cb800df920d9269585835bb057c50f030384b784f22e68757bebfcc28170",
+      "width": 960,
+      "height": 1280,
+      "byte_size": 167908,
+      "gallery_order": 3
+    },
+    {
+      "filename": "04-nfl-houston-texans-tee-2xt.jpg",
+      "url": "/images/products/nfl-nba-mlb-sportswear-250-units/04-nfl-houston-texans-tee-2xt.jpg",
+      "alt": "NFL Team Apparel Houston Texans tee bagged, size 2XT",
+      "description": "Black NFL Team Apparel Houston Texans reflective tee, new in its bag (size 2XT).",
+      "sha256": "d6b316fe56287922ee8ddc5161ac327c011f02de500d2c423cae44e536964399",
+      "width": 960,
+      "height": 1280,
+      "byte_size": 105735,
+      "gallery_order": 4
+    },
+    {
+      "filename": "05-majestic-eagles-tee-3x.jpg",
+      "url": "/images/products/nfl-nba-mlb-sportswear-250-units/05-majestic-eagles-tee-3x.jpg",
+      "alt": "Majestic Big & Tall Philadelphia Eagles tee with tag",
+      "description": "Green Majestic Big & Tall Philadelphia Eagles tee with its tag, new in its bag (size 3X).",
+      "sha256": "f1c49185bc642f0bb0c5f8c444cb8f3d2c23b59f288c4307bc245101bae92f08",
+      "width": 960,
+      "height": 1280,
+      "byte_size": 193674,
+      "gallery_order": 5
+    },
+    {
+      "filename": "06-majestic-miami-heat-tee-4x.jpg",
+      "url": "/images/products/nfl-nba-mlb-sportswear-250-units/06-majestic-miami-heat-tee-4x.jpg",
+      "alt": "Majestic Miami Heat basketball tee bagged, size 4X",
+      "description": "Black Majestic Miami Heat basketball crew tee, new in its bag (size 4X).",
+      "sha256": "f0edd821849117f92792e686057a6dd2844c0ce7974e632b72776e2b56104994",
+      "width": 960,
+      "height": 1280,
+      "byte_size": 169312,
+      "gallery_order": 6
+    },
+    {
+      "filename": "07-cavaliers-james-23-tee-2xlt.jpg",
+      "url": "/images/products/nfl-nba-mlb-sportswear-250-units/07-cavaliers-james-23-tee-2xlt.jpg",
+      "alt": "Gold Cleveland Cavaliers James #23 tee bagged, size 2XLT",
+      "description": "Gold Cleveland Cavaliers James #23 tee, new in its bag (size 2XLT).",
+      "sha256": "22870c16da0685ef0c66d4bd5a83f26b803410a565b400927ca5f4976c1b88fc",
+      "width": 960,
+      "height": 1280,
+      "byte_size": 157116,
+      "gallery_order": 7
+    },
+    {
+      "filename": "08-mlb-cardinals-piscotty-tees-box.jpg",
+      "url": "/images/products/nfl-nba-mlb-sportswear-250-units/08-mlb-cardinals-piscotty-tees-box.jpg",
+      "alt": "Box of bagged St. Louis Cardinals Piscotty #55 tees",
+      "description": "Box of red St. Louis Cardinals Piscotty #55 name-and-number tees, new in their bags (size 2X).",
+      "sha256": "af0a0781eeaa091e1dd7316e541c73e85bae99651a91d7b9edf94682f1ec84f5",
+      "width": 960,
+      "height": 1280,
+      "byte_size": 157383,
+      "gallery_order": 8
+    },
+    {
+      "filename": "09-fanatics-wisconsin-badgers-tees-bins.jpg",
+      "url": "/images/products/nfl-nba-mlb-sportswear-250-units/09-fanatics-wisconsin-badgers-tees-bins.jpg",
+      "alt": "Bins of bagged Fanatics Wisconsin Badgers tees",
+      "description": "Bins of red Fanatics Wisconsin Badgers lace-up vee tees, new in their bags.",
+      "sha256": "04c4ae5300d4d9c11c0ad9e4fda91b94ab1d8d2a76c82a3abdc7a5d6fdbb18c1",
+      "width": 960,
+      "height": 1280,
+      "byte_size": 131321,
+      "gallery_order": 9
+    },
+    {
+      "filename": "10-fanatics-wisconsin-badgers-tee-4x.jpg",
+      "url": "/images/products/nfl-nba-mlb-sportswear-250-units/10-fanatics-wisconsin-badgers-tee-4x.jpg",
+      "alt": "Fanatics Wisconsin Badgers lace-up tee bagged, size 4X",
+      "description": "Red Fanatics Wisconsin Badgers notch vee tee with lace-up collar and tag, new in its bag (size 4X).",
+      "sha256": "84dfeec70e7dca5c97a2c7a8a0597ff546383b3a10e6c2affbce36b161c3a438",
+      "width": 960,
+      "height": 1280,
+      "byte_size": 173337,
+      "gallery_order": 10
+    },
+    {
+      "filename": "11-majestic-sf-giants-tees-box.jpg",
+      "url": "/images/products/nfl-nba-mlb-sportswear-250-units/11-majestic-sf-giants-tees-box.jpg",
+      "alt": "Box of bagged Majestic San Francisco Giants tees",
+      "description": "Box of black Majestic San Francisco Giants tees, new in their bags.",
+      "sha256": "6e579c36a0344342456a99bf630edf687f96bf99261c04f6e310667ce96e7781",
+      "width": 1280,
+      "height": 960,
+      "byte_size": 209022,
+      "gallery_order": 11
+    },
+    {
+      "filename": "12-sportswear-warehouse-pallets.jpg",
+      "url": "/images/products/nfl-nba-mlb-sportswear-250-units/12-sportswear-warehouse-pallets.jpg",
+      "alt": "Warehouse pallets of boxed sportswear stock",
+      "description": "Wrapped warehouse pallets of boxed sportswear stock ready to ship.",
+      "sha256": "9c1d59b817ddabf712a8c93b8fe025634c7e2e0c965e59312f6e7fb088714e84",
+      "width": 1280,
+      "height": 774,
+      "byte_size": 182970,
+      "gallery_order": 12
+    }
+  ],
+  "review_notes": [
+    "Owner message: Sportwear deal, $5, 250 units MOQ.",
+    "Left out: Simone Perele lingerie photo (not sportswear) and a blurry Dallas Cowboys photo."
+  ],
+  "specifications": {
+    "Brands": "Fanatics, Majestic, NFL Team Apparel",
+    "Leagues": "NFL, NBA, MLB and college",
+    "Garment types": "Tees, hoodies and fan wear"
+  },
+  "provided_by": "Store owner",
+  "provided_on": "2026-12-21"
+}

@@ -1,0 +1,105 @@
+{
+  "id": "owner-skims-clothing-200-units-new-with-tags",
+  "slug": "skims-clothing-200-units-new-with-tags",
+  "title": "SKIMS Clothing - 200 Units, New With Tags",
+  "brand": "SKIMS",
+  "category_slug": "clothing",
+  "condition": "NEW",
+  "condition_detail": "New with tags",
+  "units": 200,
+  "minimum_order_units": 200,
+  "total_available_units": null,
+  "unit_price_cents": 800,
+  "price_cents": 160000,
+  "currency": "USD",
+  "price_basis": "One order of 200 pieces",
+  "unit_counting": "One unit is one garment.",
+  "available_lots": 1,
+  "status": "ACTIVE",
+  "gallery_status": "ready",
+  "lot_size": "CASE",
+  "pallet_count": 0,
+  "sizes": "Assorted sizes",
+  "description": "A wholesale lot of 200 SKIMS pieces, all new with tags, in assorted designs: tees, tanks, hoodies, leggings, lounge fleece and more. SKIMS is one of the most in-demand shapewear, loungewear and basics brands, with strong resale demand.\n\nThe photos show pieces sealed in SKIMS compostable bags and boxes, with hang tags showing a heather grey cotton top, a bone mesh tee and an ochre tank. Sizes run from S to 2X in the pictured tags.\n\nAt $8 a piece, this lot gives strong resale margin to clothing boutiques, online marketplace sellers and TikTok live sellers.\n\nThe exact mix of styles, colours and sizes varies by shipment. Ask our team for the current breakdown before you order.",
+  "spanish_title": "Ropa SKIMS - 200 unidades, nuevas con etiqueta",
+  "spanish_description": "Lote mayorista de 200 piezas SKIMS, todas nuevas con etiqueta, en diseños surtidos: playeras, camisetas sin mangas, sudaderas con capucha, leggings, prendas de felpa para descanso y más. SKIMS es una de las marcas de shapewear, ropa de descanso y básicos más buscadas, con gran demanda de reventa.\n\nLas fotos muestran piezas selladas en bolsas compostables y cajas SKIMS, con etiquetas de un top de algodón gris jaspeado, una playera de malla color hueso y una camiseta sin mangas ocre. Las tallas de las etiquetas fotografiadas van de S a 2X.\n\nA 8 USD por pieza, este lote deja un buen margen de reventa a boutiques de ropa, vendedores en marketplaces en línea y en vivos de TikTok.\n\nLa combinación exacta de estilos, colores y tallas varía según el envío. Pide a nuestro equipo el desglose actual antes de hacer tu pedido.",
+  "source_photo_directory": "skims-clothing-200-units-new-with-tags",
+  "photo_directory": "/images/products/skims-clothing-200-units-new-with-tags/",
+  "photos": [
+    {
+      "filename": "01-skims-box-bagged-lounge-pieces.jpg",
+      "url": "/images/products/skims-clothing-200-units-new-with-tags/01-skims-box-bagged-lounge-pieces.jpg",
+      "alt": "SKIMS box with bagged lounge pieces",
+      "description": "SKIMS shipping box with lounge pieces sealed in SKIMS bags, including a light heather grey fleece item with its tag.",
+      "sha256": "0199677d451384f5c778b4cd38a9f320da989286c4bfebe38bb7bae7694941c9",
+      "width": 1080,
+      "height": 1080,
+      "byte_size": 113310,
+      "gallery_order": 1
+    },
+    {
+      "filename": "02-skims-box-compostable-bags.jpg",
+      "url": "/images/products/skims-clothing-200-units-new-with-tags/02-skims-box-compostable-bags.jpg",
+      "alt": "Open SKIMS box with pieces in compostable SKIMS bags",
+      "description": "Open SKIMS box packed with pieces in SKIMS compostable bags.",
+      "sha256": "f04917e45e9164fc8a7a7e397612dd39cf397a8207f956f244d57805c4d16fbd",
+      "width": 1024,
+      "height": 1280,
+      "byte_size": 115863,
+      "gallery_order": 2
+    },
+    {
+      "filename": "03-skims-bagged-assorted-pieces.jpg",
+      "url": "/images/products/skims-clothing-200-units-new-with-tags/03-skims-bagged-assorted-pieces.jpg",
+      "alt": "Assorted SKIMS pieces in their bags with tags",
+      "description": "Assorted SKIMS pieces in black, pink and other colours, each sealed in its SKIMS bag with a hang tag.",
+      "sha256": "cfabada075c6d2d87e3e4e693980f3d6728ad6a9dd0dbe250876e7557a09ffb1",
+      "width": 720,
+      "height": 900,
+      "byte_size": 96021,
+      "gallery_order": 3
+    },
+    {
+      "filename": "04-skims-heather-gray-tee-tag.jpg",
+      "url": "/images/products/skims-clothing-200-units-new-with-tags/04-skims-heather-gray-tee-tag.jpg",
+      "alt": "SKIMS heather grey cotton top with hang tag, size S",
+      "description": "Heather grey SKIMS cotton-blend top with its care label and hang tag (style AP-CNT-0338, size S).",
+      "sha256": "fef39e6a9e098f37f2d7274986e53df30fda34f1925c38952da12db51f69d1cc",
+      "width": 1280,
+      "height": 1280,
+      "byte_size": 376196,
+      "gallery_order": 4
+    },
+    {
+      "filename": "05-skims-bone-mesh-tee-tag.jpg",
+      "url": "/images/products/skims-clothing-200-units-new-with-tags/05-skims-bone-mesh-tee-tag.jpg",
+      "alt": "SKIMS bone mesh tee with hang tag, size 2X",
+      "description": "SKIMS mesh tee in Bone with its care label and hang tag (style BS-TSH-0666, size 2X).",
+      "sha256": "f2bcf7f8dd1cb659be6f585980c4ae96b6fa69d87b90a09db3267794d86704e3",
+      "width": 1210,
+      "height": 1210,
+      "byte_size": 169535,
+      "gallery_order": 5
+    },
+    {
+      "filename": "06-skims-ochre-tank-tag.jpg",
+      "url": "/images/products/skims-clothing-200-units-new-with-tags/06-skims-ochre-tank-tag.jpg",
+      "alt": "SKIMS ochre tank with hang tag, size XL",
+      "description": "SKIMS tank in Ochre with its care label and hang tag (style BS-TNK-0801, size XL).",
+      "sha256": "a175f4ed584a33927c798e18c637cf0b7e934a6ae3a5655f86687ee41afb3dd7",
+      "width": 600,
+      "height": 600,
+      "byte_size": 85106,
+      "gallery_order": 6
+    }
+  ],
+  "review_notes": [
+    "Owner message: Skims clothes, new with tags, assorted designs, tees, hoodies, leggings etc, $1600, 200 lots. Read as $1,600 for 200 pieces ($8 each)."
+  ],
+  "specifications": {
+    "Garment types": "Tees, tanks, hoodies, leggings, lounge fleece and more",
+    "Packaging": "Individually bagged in SKIMS bags with hang tags"
+  },
+  "provided_by": "Store owner",
+  "provided_on": "2026-12-21"
+}

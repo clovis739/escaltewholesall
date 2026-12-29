@@ -1,0 +1,151 @@
+{
+  "id": "owner-new-era-travis-mathew-mixed-hats-300-units",
+  "slug": "new-era-travis-mathew-mixed-hats-300-units",
+  "title": "New Era, Travis Mathew & Branded Hats - 300 Units, Mixed Styles",
+  "brand": "New Era",
+  "category_slug": "clothing",
+  "condition": "NEW",
+  "condition_detail": "All new; some New Era hats have names embroidered on the side",
+  "units": 300,
+  "minimum_order_units": 300,
+  "total_available_units": null,
+  "unit_price_cents": 500,
+  "price_cents": 150000,
+  "currency": "USD",
+  "price_basis": "One order of 300 hats",
+  "unit_counting": "One unit is one hat.",
+  "available_lots": 1,
+  "status": "ACTIVE",
+  "gallery_status": "ready",
+  "lot_size": "CASE",
+  "pallet_count": 0,
+  "sizes": "Fitted, snapback and adjustable",
+  "description": "A wholesale lot of 300 new hats, mainly New Era and Travis Mathew, plus other brands such as Nike, Von Dutch, Adidas and more. Fitted, snapback and adjustable styles are included, among them New Era 59FIFTY, 9FORTY and 9TWENTY.\n\nThe photos show New Era team caps for the New York Yankees, Houston Astros, Texas Rangers, Los Angeles Dodgers, Atlanta Hawks, Oklahoma City Thunder and Kansas City Chiefs, plus Fanatics Authentic Pro Chicago Blackhawks and St. Louis Blues caps, Chicago Cubs hats and Blackhawks knit beanies. Some caps still carry $29.99 retail tags.\n\nAt $5 a hat, this lot is priced to move, with strong resale margin for hat and sports shops, flea market and swap meet vendors, online marketplace sellers and TikTok live sellers.\n\nSome New Era hats have names embroidered on the side. The exact mix of brands, teams and styles varies by shipment. Ask our team for the current breakdown before you order.",
+  "spanish_title": "Gorras New Era, Travis Mathew y de marca - 300 unidades, estilos mixtos",
+  "spanish_description": "Lote mayorista de 300 gorras nuevas, principalmente New Era y Travis Mathew, además de otras marcas como Nike, Von Dutch, Adidas y más. Incluye estilos cerrados, snapback y ajustables, entre ellos New Era 59FIFTY, 9FORTY y 9TWENTY.\n\nLas fotos muestran gorras New Era de equipos como New York Yankees, Houston Astros, Texas Rangers, Los Angeles Dodgers, Atlanta Hawks, Oklahoma City Thunder y Kansas City Chiefs, además de gorras Fanatics Authentic Pro de Chicago Blackhawks y St. Louis Blues, gorras de Chicago Cubs y gorros tejidos de Blackhawks. Algunas gorras aún tienen etiquetas de 29.99 USD.\n\nA 5 USD por gorra, este lote tiene precio para vender rápido, con buen margen de reventa para tiendas de gorras y deportes, vendedores de tianguis y swap meets, vendedores en marketplaces en línea y en vivos de TikTok.\n\nAlgunas gorras New Era tienen nombres bordados en el costado. La combinación exacta de marcas, equipos y estilos varía según el envío. Pide a nuestro equipo el desglose actual antes de hacer tu pedido.",
+  "source_photo_directory": "new-era-travis-mathew-mixed-hats-300-units",
+  "photo_directory": "/images/products/new-era-travis-mathew-mixed-hats-300-units/",
+  "photos": [
+    {
+      "filename": "01-new-era-yankees-9forty-cream-black.jpg",
+      "url": "/images/products/new-era-travis-mathew-mixed-hats-300-units/01-new-era-yankees-9forty-cream-black.jpg",
+      "alt": "New Era New York Yankees 9FORTY A-frame cap in cream and black",
+      "description": "New Era 9FORTY A-frame adjustable cap with the New York Yankees logo in cream and black, with a side patch and its sticker.",
+      "sha256": "f2f62eab951c0d31024a1b73b803351341f2be117cada9f94477cec87c963dfe",
+      "width": 960,
+      "height": 1280,
+      "byte_size": 141647,
+      "gallery_order": 1
+    },
+    {
+      "filename": "02-new-era-astros-hawks-9forty.jpg",
+      "url": "/images/products/new-era-travis-mathew-mixed-hats-300-units/02-new-era-astros-hawks-9forty.jpg",
+      "alt": "New Era Houston Astros and Atlanta Hawks 9FORTY caps",
+      "description": "New Era 9FORTY caps: a denim Houston Astros snapback with floral star and side patch, and a red and black Atlanta Hawks trucker.",
+      "sha256": "8486719dd85ba8faa665c5734b2521752881ee2f03eb1bc1a685477cdde70dd5",
+      "width": 960,
+      "height": 1280,
+      "byte_size": 215356,
+      "gallery_order": 2
+    },
+    {
+      "filename": "03-new-era-chiefs-okc-thunder.jpg",
+      "url": "/images/products/new-era-travis-mathew-mixed-hats-300-units/03-new-era-chiefs-okc-thunder.jpg",
+      "alt": "New Era Kansas City Chiefs and OKC Thunder caps",
+      "description": "Red New Era Kansas City Chiefs snapback and a blue New Era 9FORTY Oklahoma City Thunder trucker with its stickers.",
+      "sha256": "b0c122c0070174566f701700b94bb79c73c0ae8eb0200fd6a694815b6cc58daa",
+      "width": 720,
+      "height": 1280,
+      "byte_size": 164418,
+      "gallery_order": 3
+    },
+    {
+      "filename": "04-new-era-texas-rangers-dodgers.jpg",
+      "url": "/images/products/new-era-travis-mathew-mixed-hats-300-units/04-new-era-texas-rangers-dodgers.jpg",
+      "alt": "New Era Texas Rangers 9FORTY and LA Dodgers caps",
+      "description": "Grey and black New Era 9FORTY Texas Rangers cap with side patch, beside a royal blue New Era Los Angeles Dodgers cap.",
+      "sha256": "e6383b7a8619d9fe4eaf367428d25e0a1d06cd85371bb066e0abaf21a8b0586e",
+      "width": 960,
+      "height": 1280,
+      "byte_size": 193639,
+      "gallery_order": 4
+    },
+    {
+      "filename": "05-new-era-hats-stacked-box.jpg",
+      "url": "/images/products/new-era-travis-mathew-mixed-hats-300-units/05-new-era-hats-stacked-box.jpg",
+      "alt": "Box of stacked New Era caps in red, blue, navy and grey",
+      "description": "A box of new New Era caps stacked by colour: royal blue, red, navy, black, cream and grey.",
+      "sha256": "d9dc4875e5235ecd3a61d536738274a5207c21a5ab9b5a2f4c09ec83331dabda",
+      "width": 960,
+      "height": 1280,
+      "byte_size": 231248,
+      "gallery_order": 5
+    },
+    {
+      "filename": "06-fanatics-blues-vs-blackhawks-cap-beanie.jpg",
+      "url": "/images/products/new-era-travis-mathew-mixed-hats-300-units/06-fanatics-blues-vs-blackhawks-cap-beanie.jpg",
+      "alt": "Fanatics Blues vs Blackhawks cap with Chicago Blackhawks beanie",
+      "description": "Fanatics Authentic Pro St. Louis Blues vs Chicago Blackhawks adjustable cap, with Chicago Blackhawks knit beanies and red caps.",
+      "sha256": "9682c7d1bd870b0c892c3a0612b2ba0d073ce7d299190e66f68bb0945dbfede8",
+      "width": 960,
+      "height": 1280,
+      "byte_size": 254114,
+      "gallery_order": 6
+    },
+    {
+      "filename": "07-fanatics-blues-vs-blackhawks-bagged.jpg",
+      "url": "/images/products/new-era-travis-mathew-mixed-hats-300-units/07-fanatics-blues-vs-blackhawks-bagged.jpg",
+      "alt": "Bagged Fanatics Blues vs Blackhawks Authentic Pro cap",
+      "description": "Fanatics Authentic Pro Blues vs Blackhawks cap, new in its bag.",
+      "sha256": "c3e284927208c59f4f4ee36484f315ad2db61478972c301238bd107142d7424d",
+      "width": 960,
+      "height": 1280,
+      "byte_size": 182695,
+      "gallery_order": 7
+    },
+    {
+      "filename": "08-bagged-cubs-blackhawks-hats-box.jpg",
+      "url": "/images/products/new-era-travis-mathew-mixed-hats-300-units/08-bagged-cubs-blackhawks-hats-box.jpg",
+      "alt": "Box of bagged Chicago Cubs and Blackhawks hats",
+      "description": "A box of Chicago Cubs and Blackhawks hats, new in their bags.",
+      "sha256": "549cc937ad936c7601d99dc4f4c7589e879ba7948419a64fe6b7912ca837ee28",
+      "width": 960,
+      "height": 1280,
+      "byte_size": 216322,
+      "gallery_order": 8
+    },
+    {
+      "filename": "09-blackhawks-cap-back-chicago-tag.jpg",
+      "url": "/images/products/new-era-travis-mathew-mixed-hats-300-units/09-blackhawks-cap-back-chicago-tag.jpg",
+      "alt": "Back of a black Blackhawks cap with Chicago, IL stitching and price tag",
+      "description": "Back of a black Chicago Blackhawks cap with Chicago, IL stitching and its $29.99 retail tag.",
+      "sha256": "c895db2df6e8601f768b53581fc1c463ffb10342617482edc32aa888057dd671",
+      "width": 960,
+      "height": 1280,
+      "byte_size": 216223,
+      "gallery_order": 9
+    },
+    {
+      "filename": "10-blackhawks-winter-classic-red-cap-tag.jpg",
+      "url": "/images/products/new-era-travis-mathew-mixed-hats-300-units/10-blackhawks-winter-classic-red-cap-tag.jpg",
+      "alt": "Red Blackhawks Winter Classic cap with $29.99 tag",
+      "description": "Back of a red Chicago Blackhawks NHL Winter Classic cap with its patch, strap and $29.99 retail tag.",
+      "sha256": "8566df5849f2c36670862689899d07925bb630acd58cf419f3308d40ef00ec85",
+      "width": 960,
+      "height": 1280,
+      "byte_size": 192042,
+      "gallery_order": 10
+    }
+  ],
+  "review_notes": [
+    "Owner message: New Era & Travis Mathew mixed hats, all new, other brands Nike, Von Dutch, Adidas & more, fitted/snapback/adjustable, some New Era hats have names embroidered on the side, 300 units, $5 per unit.",
+    "Travis Mathew, Nike, Von Dutch and Adidas hats are owner reported; the photos show New Era and Fanatics.",
+    "Six Milwaukee pallet photos sent with this message were left out."
+  ],
+  "specifications": {
+    "Brands": "New Era, Travis Mathew, Nike, Von Dutch, Adidas and more (owner reported)",
+    "Styles": "59FIFTY, 9FORTY, 9TWENTY and more"
+  },
+  "provided_by": "Store owner",
+  "provided_on": "2026-12-21"
+}

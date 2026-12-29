@@ -1,0 +1,677 @@
+[
+  {
+    "slug": "truckloads-vs-pallet-lots",
+    "title": "Truckloads vs. Pallet Lots: What to Compare",
+    "excerpt": "Compare lot size, condition, quantities and shipping origin before choosing a truckload or pallet program for your resale business.",
+    "category": "Buying guides",
+    "tags": ["Truckloads", "Pallet lots", "Getting started"],
+    "author": "team",
+    "meta": {
+      "date": "2026-11-22",
+      "updated": "2026-11-22",
+      "cover": "/images/products/target-premium-mediums/target-premium-mediums-01.jpg",
+      "coverAlt": "Tall mixed-goods pallet with boxed appliances and soft furnishings stacked at the top.",
+      "seoTitle": "Truckloads vs. Pallet Lots: What to Compare",
+      "seoDescription": "Compare lot size, condition, quantities and shipping origin before choosing a truckload or pallet program for your resale business.",
+      "featured": true
+    },
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "A truckload and a pallet lot describe different order sizes, not guaranteed quality grades. Start with the quantity you can receive and process, then compare the specific contents, condition and price basis. A larger load is useful only when its assortment and handling requirements fit your business.",
+        "id": "truckloads-vs-pallet-lots-1"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Read the configuration before the headline",
+        "id": "truckloads-vs-pallet-lots-2"
+      },
+      {
+        "type": "paragraph",
+        "text": "The supplier catalogs contain full truckloads, multi-pallet minimum orders, bulk cartons and an export container. These are different buying units. A headline that mentions pallets does not always mean one pallet is the minimum, and a trailer-space count is not an item count. Escalate keeps these fields separate so you can compare the actual program.",
+        "id": "truckloads-vs-pallet-lots-3"
+      },
+      {
+        "type": "paragraph",
+        "text": "For example, the original housewares-pallet program has a three-pallet minimum, while the Target premium-mediums program is offered by the truckload. Both have product photographs, but their receiving and sorting requirements differ. Review the [housewares category](/lots?category=housewares) alongside the [truckload catalog](/truckloads) instead of comparing headline prices alone.",
+        "id": "truckloads-vs-pallet-lots-4"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Compare the same five facts",
+        "id": "truckloads-vs-pallet-lots-5"
+      },
+      {
+        "type": "table",
+        "head": ["Fact", "What to establish"],
+        "rows": [
+          ["Order size", "Is the price for a piece, pallet, minimum order or full load?"],
+          ["Condition", "Is the merchandise new, overstock, shelf-pulled or returned?"],
+          ["Quantity", "Is the stated count exact, estimated, a range or a lower bound?"],
+          ["Contents", "Is there a shipment-specific manifest or only a program description?"],
+          ["Origin", "Which location applies to the configuration you selected?"]
+        ],
+        "id": "truckloads-vs-pallet-lots-6"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Choose a size your operation can absorb",
+        "id": "truckloads-vs-pallet-lots-7"
+      },
+      {
+        "type": "paragraph",
+        "text": "Make a receiving plan before choosing a large assortment. Estimate where the unopened pallets will stand, where items will be sorted, and how goods will enter your sales channels. A familiar category in a manageable lot can be easier to evaluate than a large mixed program with unclear counts. This is an operational comparison, not a promise about sales or resale margins.",
+        "id": "truckloads-vs-pallet-lots-8"
+      },
+      {
+        "type": "paragraph",
+        "text": "Keep your labor and delivery estimates beside the merchandise total. Two equally priced lots may require different unpacking, testing or storage work. If a source leaves a count blank, treat it as unknown rather than filling it from a photograph. The [buying instructions](/how-to-buy) explain how fixed-price and variable-price listings behave on Escalate.",
+        "id": "truckloads-vs-pallet-lots-9"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Keep program information separate from shipment details",
+        "id": "truckloads-vs-pallet-lots-10"
+      },
+      {
+        "type": "paragraph",
+        "text": "A recurring retailer program may ship repeatedly while the actual assortment changes. Save the lot reference, published quantities and date of the information you reviewed. Ask about the selected shipment when the program does not provide an item-level manifest.",
+        "id": "truckloads-vs-pallet-lots-11"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "Does a full truckload guarantee a specific number of items?",
+            "a": "No. Use the published count on that listing and retain any range or approximate qualifier. Pallet count alone does not establish the item count."
+          }
+        ],
+        "id": "truckloads-vs-pallet-lots-12"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Editorial notes",
+        "id": "truckloads-vs-pallet-lots-13"
+      },
+      {
+        "type": "paragraph",
+        "text": "Prepared by the Escalate Wholesale Editorial Team from public supplier specifications reviewed on November 22, 2026. Product programs and prices can change. Product images illustrate the named source program and do not establish the contents of a particular shipment.",
+        "id": "truckloads-vs-pallet-lots-14"
+      }
+    ]
+  },
+  {
+    "slug": "understand-truckload-unit-pricing",
+    "title": "Per-Piece vs. Full-Load Pricing Explained",
+    "excerpt": "Learn to distinguish per-piece, per-pallet and full-load prices, with worked examples from the published inventory programs.",
+    "category": "Pricing & quantities",
+    "tags": ["Pricing", "Minimum orders", "Clothing"],
+    "author": "team",
+    "meta": {
+      "date": "2026-11-22",
+      "updated": "2026-11-22",
+      "cover": "/images/products/ssw-target-fc-clothing/ssw-target-fc-clothing-01.jpg",
+      "coverAlt": "Open cardboard pallet container filled with separately bagged clothing in assorted colors.",
+      "seoTitle": "Per-Piece vs. Full-Load Pricing Explained",
+      "seoDescription": "Learn to distinguish per-piece, per-pallet and full-load prices, with worked examples from the published inventory programs.",
+      "featured": true
+    },
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "A small advertised number can be a unit price rather than a truckload total. Read the price basis and the minimum order together. Multiply only when the published order quantity is exact; a range or an open-ended count does not produce a reliable final total.",
+        "id": "understand-truckload-unit-pricing-1"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Three price bases, three different calculations",
+        "id": "understand-truckload-unit-pricing-2"
+      },
+      {
+        "type": "table",
+        "head": ["Published basis", "Required quantity", "Merchandise calculation"],
+        "rows": [
+          ["$0.89 per piece", "15,000-piece Target FC minimum", "$13,350 for that minimum order"],
+          [
+            "$13 per piece",
+            "360-pair original jeans pallet",
+            "$4,680 for that published configuration"
+          ],
+          [
+            "$2,283 per pallet",
+            "24-pallet Target undergarment minimum",
+            "$54,792 for the minimum load"
+          ]
+        ],
+        "id": "understand-truckload-unit-pricing-3"
+      },
+      {
+        "type": "paragraph",
+        "text": "These examples use the published programs reviewed on November 22, 2026. They describe merchandise calculations, not delivered totals. Freight or other agreed transaction charges need their own line items. The [Target FC clothing listing](/lots/ssw-target-fc-clothing) retains both the unit amount and its minimum-order total.",
+        "id": "understand-truckload-unit-pricing-4"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "An open-ended count is not an exact order",
+        "id": "understand-truckload-unit-pricing-5"
+      },
+      {
+        "type": "paragraph",
+        "text": "The Amazon apparel program advertises $1.30 per piece and at least 23,000 pieces. Multiplying the lower bound gives an illustration, but it does not establish the actual charge for a shipment containing more pieces. Similarly, a footwear program may publish a per-pair amount while supplying the exact pair count only when a load is selected.",
+        "id": "understand-truckload-unit-pricing-6"
+      },
+      {
+        "type": "paragraph",
+        "text": "Escalate shows these unit amounts with their basis and keeps direct cart purchasing disabled when no exact full-order total is available. A missing total is not zero, and a low unit price should never appear as the price of an entire trailer.",
+        "id": "understand-truckload-unit-pricing-7"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Location and manifest prices need context",
+        "id": "understand-truckload-unit-pricing-8"
+      },
+      {
+        "type": "paragraph",
+        "text": "Some programs list different prices for different shipping origins, quantities or manifests. The Smart Source mystery-box program, for example, publishes separate Texas and Rhode Island amounts. Its headline is one observation, not a universal price for every origin. Use the program notes to identify which option applies.",
+        "id": "understand-truckload-unit-pricing-9"
+      },
+      {
+        "type": "paragraph",
+        "text": "Older struck-through amounts are a separate category of information. Escalate retains historical observations for traceability but does not promote them to current selling prices. Listings without a current amount show no numeric selling price.",
+        "id": "understand-truckload-unit-pricing-10"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "A practical price review",
+        "id": "understand-truckload-unit-pricing-11"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Write down the currency and unit basis.",
+          "Identify the exact minimum order, including any range or plus sign.",
+          "Keep freight separate from merchandise.",
+          "Match location-dependent prices to the chosen origin.",
+          "Check the current listing again before placing an order."
+        ],
+        "id": "understand-truckload-unit-pricing-12"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "Why can I see a unit price without an Add to cart button?",
+            "a": "The supplier has published an amount, but the final order quantity or configuration is not fixed. The product details explain the price basis rather than inventing a full-load total."
+          }
+        ],
+        "id": "understand-truckload-unit-pricing-13"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Editorial notes",
+        "id": "understand-truckload-unit-pricing-14"
+      },
+      {
+        "type": "paragraph",
+        "text": "Prepared by the Escalate Wholesale Editorial Team from public supplier specifications reviewed on November 22, 2026. Product programs and prices can change. Product images illustrate the named source program and do not establish the contents of a particular shipment.",
+        "id": "understand-truckload-unit-pricing-15"
+      }
+    ]
+  },
+  {
+    "slug": "compare-amazon-liquidation-programs",
+    "title": "How to Compare Amazon Inventory Programs",
+    "excerpt": "Compare Amazon FC, LPN, mystery-box and medium-item programs using the actual condition, quantity and configuration on each listing.",
+    "category": "Retailer programs",
+    "tags": ["Amazon", "FC", "LPN", "Bin stores"],
+    "author": "team",
+    "meta": {
+      "date": "2026-11-22",
+      "updated": "2026-11-22",
+      "cover": "/images/products/amazon-high-piece/amazon-high-piece-01.jpg",
+      "coverAlt": "Warehouse rows of open bins filled with small mixed retail products.",
+      "seoTitle": "How to Compare Amazon Inventory Programs",
+      "seoDescription": "Compare Amazon FC, LPN, mystery-box and medium-item programs using the actual condition, quantity and configuration on each listing.",
+      "featured": true
+    },
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Amazon program names are a starting point, not a shared specification. FC, LPN, mystery-box and medium-item listings can have different assortments, quantities, price bases and origins. Compare each source program independently instead of assuming that two similarly named listings describe the same load.",
+        "id": "compare-amazon-liquidation-programs-1"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Look past the label",
+        "id": "compare-amazon-liquidation-programs-2"
+      },
+      {
+        "type": "paragraph",
+        "text": "The Smart Source Amazon FC listing from North Carolina explicitly describes new merchandise rather than returns. Other Amazon listings describe raw mixed inventory, bulk returns, boxed merchandise or apparel. A program label by itself does not establish testing status, completeness or the condition of every item.",
+        "id": "compare-amazon-liquidation-programs-3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Escalate preserves source-specific identities. An Amazon program imported from Smart Source remains separate from an Amazon program imported from Truckload Liquidations, even when their names overlap. That keeps their prices, photographs and shipping origins from being mixed.",
+        "id": "compare-amazon-liquidation-programs-4"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Piece count and food content can change the program",
+        "id": "compare-amazon-liquidation-programs-5"
+      },
+      {
+        "type": "paragraph",
+        "text": "The Smart Source seven-foot raw FC program publishes multiple quantity tiers. Its lowest listed tier combines a lower piece count with a larger stated food proportion than the highest tier. This is useful evidence that the mix can change with the selected configuration; it is not a reason to treat every seven-foot pallet as interchangeable.",
+        "id": "compare-amazon-liquidation-programs-6"
+      },
+      {
+        "type": "paragraph",
+        "text": "Before choosing inventory, identify whether your sales channels handle groceries, larger boxed goods, apparel or mixed small items. Compare that requirement with the actual description, then check whether excluded categories are stated. Some FC descriptions exclude food and clothing while other programs include food in their tiers.",
+        "id": "compare-amazon-liquidation-programs-7"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Mystery boxes and bulk returns are different formats",
+        "id": "compare-amazon-liquidation-programs-8"
+      },
+      {
+        "type": "paragraph",
+        "text": "The mystery-box programs describe boxed assortments with published box or pallet configurations. Bulk-return programs may show open pallet containers and larger household items. A product image helps illustrate the format, but it cannot establish how many saleable items a particular shipment contains.",
+        "id": "compare-amazon-liquidation-programs-9"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Compare the published condition and any explicit exclusions.",
+          "Keep boxes, pallets and pieces as separate measurements.",
+          "Check the origin that applies to your selected option.",
+          "Read every product caption, especially if the image is a product example.",
+          "Confirm whether a shipment-specific manifest is available."
+        ],
+        "id": "compare-amazon-liquidation-programs-10"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Use the program details as a comparison record",
+        "id": "compare-amazon-liquidation-programs-11"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the [Amazon inventory search](/search?q=Amazon) and save the references of the programs that meet your category and handling needs. Review the [pricing guide](/blog/understand-truckload-unit-pricing) when a program has location-dependent amounts or a unit price. Price alone does not establish which assortment suits your operation.",
+        "id": "compare-amazon-liquidation-programs-12"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "Are all Amazon FC programs new merchandise?",
+            "a": "Do not assume that. One source program explicitly describes new goods, but the condition must be checked on each individual listing."
+          }
+        ],
+        "id": "compare-amazon-liquidation-programs-13"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Editorial notes",
+        "id": "compare-amazon-liquidation-programs-14"
+      },
+      {
+        "type": "paragraph",
+        "text": "Prepared by the Escalate Wholesale Editorial Team from public supplier specifications reviewed on November 22, 2026. Product programs and prices can change. Product images illustrate the named source program and do not establish the contents of a particular shipment.",
+        "id": "compare-amazon-liquidation-programs-15"
+      }
+    ]
+  },
+  {
+    "slug": "target-casepack-raw-and-apparel",
+    "title": "Target Casepack, Raw & Apparel Programs",
+    "excerpt": "Understand the differences between Target casepack, raw general merchandise and apparel programs before comparing their prices.",
+    "category": "Retailer programs",
+    "tags": ["Target", "Casepack", "Apparel"],
+    "author": "team",
+    "meta": {
+      "date": "2026-11-22",
+      "updated": "2026-11-22",
+      "cover": "/images/products/target-overstock-case-pack/target-overstock-case-pack-01.jpg",
+      "coverAlt": "Two-photo collage showing shrink-wrapped pallets of sealed case-pack cartons.",
+      "seoTitle": "Target Casepack, Raw & Apparel Programs",
+      "seoDescription": "Understand the differences between Target casepack, raw general merchandise and apparel programs before comparing their prices.",
+      "featured": false
+    },
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Target casepack, raw general merchandise and apparel programs describe different inventory formats. Compare the merchandise category, packaging, condition and minimum order first. Their prices become meaningful only after the buying unit and selected configuration are clear.",
+        "id": "target-casepack-raw-and-apparel-1"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Casepack describes packaging, not every selling detail",
+        "id": "target-casepack-raw-and-apparel-2"
+      },
+      {
+        "type": "paragraph",
+        "text": "The Smart Source Target casepack program describes new goods in original packaging and offers 24-, 26- or 28-pallet loads at a published per-pallet amount. The original supplier also offers a Target case-pack truckload program. Keep those records separate: their source pages, configurations and prices are not interchangeable.",
+        "id": "target-casepack-raw-and-apparel-3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Repeated cartons may suit an operation that can list and handle repeated SKUs, but the program title alone does not establish exact item quantities. Look for a shipment-specific manifest when you need individual product details.",
+        "id": "target-casepack-raw-and-apparel-4"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Raw general merchandise has its own assortment",
+        "id": "target-casepack-raw-and-apparel-5"
+      },
+      {
+        "type": "paragraph",
+        "text": "The raw Target programs describe mixed general merchandise, including different item sizes or a combination of high-piece and general-merchandise stock. Review the photographs as examples of the packing format, then use the written condition and contents description for your comparison.",
+        "id": "target-casepack-raw-and-apparel-6"
+      },
+      {
+        "type": "paragraph",
+        "text": "The source catalogs also include medium-item, high-piece and export programs. These are distinct listings. An export-only restriction should remain attached to its own program instead of being inferred from the retailer name.",
+        "id": "target-casepack-raw-and-apparel-7"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Apparel requires another price calculation",
+        "id": "target-casepack-raw-and-apparel-8"
+      },
+      {
+        "type": "paragraph",
+        "text": "A clothing headline may represent a per-piece amount, a pallet price or an advertised load price. The Target FC apparel program publishes a 15,000-piece minimum at $0.89 each, while the mixed-apparel program uses a different per-piece amount without a fixed full-load piece count. These should not share one generic truckload price.",
+        "id": "target-casepack-raw-and-apparel-9"
+      },
+      {
+        "type": "paragraph",
+        "text": "For footwear or undergarments, check whether the source measures individual pieces, pairs or pallets. Escalate keeps the basis visible and calculates a minimum-order total only when the quantity is exact.",
+        "id": "target-casepack-raw-and-apparel-10"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Build a like-for-like shortlist",
+        "id": "target-casepack-raw-and-apparel-11"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Start in the [clothing category](/lots?category=clothing) for apparel or the [general-merchandise category](/lots?category=general-merchandise) for mixed goods.",
+          "Compare one condition and packing format at a time.",
+          "Read the minimum order and count qualifiers.",
+          "Match each amount to its shipping origin and configuration.",
+          "Review product-image captions before making assumptions about specific products."
+        ],
+        "id": "target-casepack-raw-and-apparel-12"
+      },
+      {
+        "type": "paragraph",
+        "text": "This approach helps you compare documented facts rather than the familiarity of a retailer logo. Use the supplier reference and the latest product details whenever you ask about a selected shipment.",
+        "id": "target-casepack-raw-and-apparel-13"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "Does a Target casepack load have the same contents every time?",
+            "a": "The program description does not establish an identical assortment for every shipment. Use a shipment-specific manifest or current load details when exact contents matter."
+          }
+        ],
+        "id": "target-casepack-raw-and-apparel-14"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Editorial notes",
+        "id": "target-casepack-raw-and-apparel-15"
+      },
+      {
+        "type": "paragraph",
+        "text": "Prepared by the Escalate Wholesale Editorial Team from public supplier specifications reviewed on November 22, 2026. Product programs and prices can change. Product images illustrate the named source program and do not establish the contents of a particular shipment.",
+        "id": "target-casepack-raw-and-apparel-16"
+      }
+    ]
+  },
+  {
+    "slug": "product-photos-vs-shipment-manifests",
+    "title": "Product Photos Are Not a Shipment Manifest",
+    "excerpt": "Learn what product galleries can tell you, what they cannot prove, and which details to confirm for a selected wholesale shipment.",
+    "category": "Buying guides",
+    "tags": ["Product photos", "Manifests", "Condition"],
+    "author": "team",
+    "meta": {
+      "date": "2026-11-22",
+      "updated": "2026-11-22",
+      "cover": "/images/products/ssw-amazon-casepack/ssw-amazon-casepack-01.jpg",
+      "coverAlt": "Boxed kitchen knife set showing knives and a storage block.",
+      "seoTitle": "Product Photos Are Not a Shipment Manifest",
+      "seoDescription": "Learn what product galleries can tell you, what they cannot prove, and which details to confirm for a selected wholesale shipment.",
+      "featured": false
+    },
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "A product photo illustrates a program; a shipment manifest describes a particular set of goods. Use galleries to understand packaging and assortment format, but do not turn a visible product, brand or color into a promise about what your order will contain.",
+        "id": "product-photos-vs-shipment-manifests-1"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What a gallery can show",
+        "id": "product-photos-vs-shipment-manifests-2"
+      },
+      {
+        "type": "paragraph",
+        "text": "The supplier galleries include wrapped pallets, open cardboard bins, original retail boxes, close-up product examples and styled lifestyle images. These have different uses. A warehouse photograph can show a packing format, while a close-up package can illustrate the sort of item a program may contain. A styled bedroom is an illustration, not a photograph of a packed furniture shipment.",
+        "id": "product-photos-vs-shipment-manifests-3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Escalate displays the full source-associated gallery with descriptions and image-type labels. Covers prefer approved product photographs. Identical photographs may appear on several source programs; their reuse does not make those programs the same inventory.",
+        "id": "product-photos-vs-shipment-manifests-4"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What a photograph cannot establish",
+        "id": "product-photos-vs-shipment-manifests-5"
+      },
+      {
+        "type": "list",
+        "items": [
+          "An exact item count, unless separately supplied as a specification.",
+          "Whether an electronic item works or includes every accessory.",
+          "The final brands, sizes or colors in a selected shipment.",
+          "The order price or its unit basis.",
+          "The current location or availability of the photographed goods."
+        ],
+        "id": "product-photos-vs-shipment-manifests-6"
+      },
+      {
+        "type": "paragraph",
+        "text": "Those points need written shipment information. Even when a box appears sealed, the photo does not replace the stated condition or inspection arrangement. Keep questions specific: identify the lot reference and ask which details apply to the shipment being offered.",
+        "id": "product-photos-vs-shipment-manifests-7"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Read the source table alongside the image",
+        "id": "product-photos-vs-shipment-manifests-8"
+      },
+      {
+        "type": "paragraph",
+        "text": "A gallery may show several pallets while the order minimum is larger, or an individual example while the program is priced by the truckload. Treat the published pallet, piece and box counts as separate fields. Retain any approximation, range or plus sign instead of converting it into an exact quantity.",
+        "id": "product-photos-vs-shipment-manifests-9"
+      },
+      {
+        "type": "paragraph",
+        "text": "The [product details](/lots) place the gallery beside those fields so you can check both. The [pricing guide](/blog/understand-truckload-unit-pricing) explains why a visible small unit amount cannot be interpreted as the charge for every item in the picture.",
+        "id": "product-photos-vs-shipment-manifests-10"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Ask for the right next document",
+        "id": "product-photos-vs-shipment-manifests-11"
+      },
+      {
+        "type": "paragraph",
+        "text": "If you need SKU-level information, ask whether an itemized manifest is available for the selected load. If a program is sold unmanifested, record that limitation in your comparison. Request current condition, packing and quantity details rather than asking whether the shipment will match a product image exactly.",
+        "id": "product-photos-vs-shipment-manifests-12"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "Why does Escalate label some images as illustrations or lifestyle examples?",
+            "a": "The source gallery contains more than shipment photographs. Labels help buyers distinguish product packing photos from product examples and styled reference scenes."
+          }
+        ],
+        "id": "product-photos-vs-shipment-manifests-13"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Editorial notes",
+        "id": "product-photos-vs-shipment-manifests-14"
+      },
+      {
+        "type": "paragraph",
+        "text": "Prepared by the Escalate Wholesale Editorial Team from public supplier specifications reviewed on November 22, 2026. Product programs and prices can change. Product images illustrate the named source program and do not establish the contents of a particular shipment.",
+        "id": "product-photos-vs-shipment-manifests-15"
+      }
+    ]
+  },
+  {
+    "slug": "prepare-for-pallet-truckload-delivery",
+    "title": "Prepare for Pallet & Truckload Delivery",
+    "excerpt": "A practical checklist for matching shipping origin, receiving facilities and order quantities before arranging wholesale delivery.",
+    "category": "Shipping & operations",
+    "tags": ["Shipping", "Receiving", "Operations"],
+    "author": "team",
+    "meta": {
+      "date": "2026-11-22",
+      "updated": "2026-11-22",
+      "cover": "/images/products/ssw-home-depot-turbo/ssw-home-depot-turbo-01.jpeg",
+      "coverAlt": "Warehouse pallets holding boxed tools and home-improvement merchandise under clear stretch wrap.",
+      "seoTitle": "Prepare for Pallet & Truckload Delivery",
+      "seoDescription": "A practical checklist for matching shipping origin, receiving facilities and order quantities before arranging wholesale delivery.",
+      "featured": false
+    },
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Start delivery planning with the selected load and its actual shipping origin. Programs may ship from several distribution locations, and different configurations can have different merchandise prices. A program-wide origin list is not a confirmed pickup appointment or a freight charge.",
+        "id": "prepare-for-pallet-truckload-delivery-1"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Match the origin to the order",
+        "id": "prepare-for-pallet-truckload-delivery-2"
+      },
+      {
+        "type": "paragraph",
+        "text": "Both supplier catalogs list multiple U.S. shipping origins. Some Smart Source programs explicitly vary their prices by origin, while the original supplier records state-specific distribution options. Keep the location associated with the price and quantity you selected; do not substitute a nearby origin without checking the program details.",
+        "id": "prepare-for-pallet-truckload-delivery-3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Escalate publishes the source origin on each listing. It does not use that information as evidence that the goods are in a Escalate-owned warehouse, and it does not establish a public pickup address for the business.",
+        "id": "prepare-for-pallet-truckload-delivery-4"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Describe the receiving site clearly",
+        "id": "prepare-for-pallet-truckload-delivery-5"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Destination address and delivery postcode.",
+          "Business receiving hours and appointment restrictions.",
+          "Whether the site has a loading dock or suitable unloading equipment.",
+          "Vehicle-access restrictions and any limits on where a truck can stop.",
+          "The number and approximate dimensions of pallets in the selected configuration.",
+          "Who will receive, check and record the shipment."
+        ],
+        "id": "prepare-for-pallet-truckload-delivery-6"
+      },
+      {
+        "type": "paragraph",
+        "text": "This is information to collect before freight arrangements are finalized, not a statement that every load requires the same services. Ask which equipment and access arrangements apply to the selected shipment rather than assuming that a standard pallet service covers a full trailer.",
+        "id": "prepare-for-pallet-truckload-delivery-7"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Keep dispatch estimates separate from transit",
+        "id": "prepare-for-pallet-truckload-delivery-8"
+      },
+      {
+        "type": "paragraph",
+        "text": "Some original supplier pages publish business-day estimates after payment. Those estimates describe dispatch timing for the program, not a guaranteed delivery date. A shipment can also require collection scheduling and destination appointments. Keep each stage separate when making your receiving plan.",
+        "id": "prepare-for-pallet-truckload-delivery-9"
+      },
+      {
+        "type": "paragraph",
+        "text": "Do not infer a guaranteed freight charge from a merchandise headline or add an unconfirmed universal shipping amount to a supplier price. The [shipping information page](/shipping) and the individual lot notes provide the current catalog context. Ask through [contact](/contact) when a program leaves delivery facts unspecified.",
+        "id": "prepare-for-pallet-truckload-delivery-10"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Prepare a receiving record",
+        "id": "prepare-for-pallet-truckload-delivery-11"
+      },
+      {
+        "type": "paragraph",
+        "text": "Save the lot reference, selected configuration, expected pallet or box count and the current written shipment details. Decide where to note shortages or visible packaging concerns when the goods arrive. A clear record helps keep order facts separate from earlier product photography.",
+        "id": "prepare-for-pallet-truckload-delivery-12"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "Does the published shipping origin mean pickup is already arranged?",
+            "a": "No. The origin describes where a program ships from. Collection permission, scheduling and receiving requirements need to be established for the selected shipment."
+          }
+        ],
+        "id": "prepare-for-pallet-truckload-delivery-13"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Editorial notes",
+        "id": "prepare-for-pallet-truckload-delivery-14"
+      },
+      {
+        "type": "paragraph",
+        "text": "Prepared by the Escalate Wholesale Editorial Team from public supplier specifications reviewed on November 22, 2026. Product programs and prices can change. Product images illustrate the named source program and do not establish the contents of a particular shipment.",
+        "id": "prepare-for-pallet-truckload-delivery-15"
+      }
+    ]
+  }
+]

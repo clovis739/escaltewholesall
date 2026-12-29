@@ -1,0 +1,161 @@
+{
+  "id": "owner-fila-mens-shoes-50-pairs-new-in-box",
+  "slug": "fila-mens-shoes-50-pairs-new-in-box",
+  "title": "Fila Men's Shoes - 50 Pairs, New in Box",
+  "brand": "Fila",
+  "category_slug": "footwear",
+  "condition": "NEW",
+  "condition_detail": "New in original boxes, authentic (owner reported)",
+  "units": 50,
+  "minimum_order_units": 50,
+  "total_available_units": null,
+  "unit_price_cents": 1000,
+  "price_cents": 50000,
+  "currency": "USD",
+  "price_basis": "One order of 50 pairs",
+  "unit_counting": "One unit is one pair of shoes.",
+  "available_lots": 1,
+  "status": "ACTIVE",
+  "gallery_status": "ready",
+  "lot_size": "CASE",
+  "pallet_count": 0,
+  "sizes": "Assorted men's sizes",
+  "description": "A wholesale lot of 50 pairs of authentic Fila men's shoes, all new in their original boxes, in assorted sizes and designs. Fila is a well-known sportswear brand whose sneakers sell steadily at full retail.\n\nThe photos show high-top sneakers in navy and white, red, teal and a blue-to-red fade, white and black court sneakers in lace-up and mule versions, a retro runner with a neon stacked sole, Memory Foam running shoes, a Fila Outdoor hiking shoe and tie-dye chunky platform sneakers.\n\nAt $10 a pair, this lot gives strong resale margin to shoe stores, discount and bin stores, online marketplace sellers and TikTok live sellers.\n\nThe exact mix of styles, colours and sizes varies by shipment. Ask our team for the current breakdown before you order.",
+  "spanish_title": "Zapatos Fila para hombre - 50 pares, nuevos en caja",
+  "spanish_description": "Lote mayorista de 50 pares de zapatos Fila para hombre auténticos, todos nuevos en sus cajas originales, en tallas y diseños surtidos. Fila es una marca deportiva muy conocida cuyos tenis se venden de forma constante a precio completo.\n\nLas fotos muestran tenis de bota en azul marino y blanco, rojo, verde azulado y degradado de azul a rojo, tenis estilo cancha blancos y negros en versión con agujetas y mule, un retro runner con suela apilada neón, tenis para correr Memory Foam, un tenis de montaña Fila Outdoor y tenis de plataforma tie-dye.\n\nA 10 USD el par, este lote deja un buen margen de reventa a zapaterías, tiendas de descuento y bin stores, vendedores en marketplaces en línea y en vivos de TikTok.\n\nLa combinación exacta de estilos, colores y tallas varía según el envío. Pide a nuestro equipo el desglose actual antes de hacer tu pedido.",
+  "source_photo_directory": "fila-mens-shoes-50-pairs-new-in-box",
+  "photo_directory": "/images/products/fila-mens-shoes-50-pairs-new-in-box/",
+  "photos": [
+    {
+      "filename": "01-fila-navy-white-high-top.jpg",
+      "url": "/images/products/fila-mens-shoes-50-pairs-new-in-box/01-fila-navy-white-high-top.jpg",
+      "alt": "Navy and white Fila high-top sneakers on their box",
+      "description": "Navy and white Fila high-top basketball-style sneakers with pebbled overlays, new on their box.",
+      "sha256": "ab66dd4f4a9e310381d53b7e586c482c625461e1e62838740596b5415a3d660a",
+      "width": 1280,
+      "height": 960,
+      "byte_size": 247328,
+      "gallery_order": 1
+    },
+    {
+      "filename": "02-fila-red-high-top.jpg",
+      "url": "/images/products/fila-mens-shoes-50-pairs-new-in-box/02-fila-red-high-top.jpg",
+      "alt": "Red Fila high-top sneaker with embossed logo on its box",
+      "description": "Red pebbled Fila high-top sneaker with an embossed Fila logo on the collar and a cream sole, new on its box.",
+      "sha256": "acde3e8263a1bb2b20c4974d1b1366a8b6dccc3cbec3e56276a058ead1f33ba2",
+      "width": 1280,
+      "height": 960,
+      "byte_size": 218144,
+      "gallery_order": 2
+    },
+    {
+      "filename": "03-fila-blue-red-fade-high-top.jpg",
+      "url": "/images/products/fila-mens-shoes-50-pairs-new-in-box/03-fila-blue-red-fade-high-top.jpg",
+      "alt": "Blue and red fade Fila high-top in its box",
+      "description": "Fila high-top sneaker with a blue-to-red fade and white laces, new in its box with Fila tissue paper.",
+      "sha256": "5fb758de50eff3483a400d2544294e21ef26dfa3b05204ae168a0abc1d1fe634",
+      "width": 1280,
+      "height": 960,
+      "byte_size": 245241,
+      "gallery_order": 3
+    },
+    {
+      "filename": "04-fila-teal-high-top.jpg",
+      "url": "/images/products/fila-mens-shoes-50-pairs-new-in-box/04-fila-teal-high-top.jpg",
+      "alt": "Teal Fila high-top sneaker on a Lifestyle box",
+      "description": "Teal Fila high-top sneaker with a black logo and white platform sole, new on its Lifestyle box.",
+      "sha256": "8bb57c665da885bfbd14a7057d21e891367f53a27a096e4954bbf543c618c220",
+      "width": 1280,
+      "height": 960,
+      "byte_size": 191758,
+      "gallery_order": 4
+    },
+    {
+      "filename": "05-fila-white-court-sneaker-mule.jpg",
+      "url": "/images/products/fila-mens-shoes-50-pairs-new-in-box/05-fila-white-court-sneaker-mule.jpg",
+      "alt": "White Fila court sneakers and mules on Lifestyle boxes",
+      "description": "White Fila court sneakers in lace-up and backless mule versions with navy and red logo details.",
+      "sha256": "86e694bd34df7fd800563778a2bd427166d896c76a500d44f0001eec24eea675",
+      "width": 1280,
+      "height": 960,
+      "byte_size": 200321,
+      "gallery_order": 5
+    },
+    {
+      "filename": "06-fila-black-court-sneaker-mule.jpg",
+      "url": "/images/products/fila-mens-shoes-50-pairs-new-in-box/06-fila-black-court-sneaker-mule.jpg",
+      "alt": "Black Fila court sneakers and mules on their boxes",
+      "description": "Black Fila court sneakers in lace-up and backless mule versions with white soles, new on their boxes.",
+      "sha256": "baa8b6d233ed4dac2a1d141e9d1f96d80e87acec978e7d40e87be158308024b3",
+      "width": 1280,
+      "height": 960,
+      "byte_size": 173353,
+      "gallery_order": 6
+    },
+    {
+      "filename": "07-fila-black-runner-neon-sole.jpg",
+      "url": "/images/products/fila-mens-shoes-50-pairs-new-in-box/07-fila-black-runner-neon-sole.jpg",
+      "alt": "Black Fila runner with blue logo and neon sole",
+      "description": "Black Fila retro runner with a blue Fila flag, orange and neon-yellow stacked sole, new on its box.",
+      "sha256": "aafa42ee3249c0dd9d0a7331ab3a7712d212a50e96aa90bc9e642ee66e088b6b",
+      "width": 1280,
+      "height": 960,
+      "byte_size": 235468,
+      "gallery_order": 7
+    },
+    {
+      "filename": "08-fila-black-memory-foam-runner.jpg",
+      "url": "/images/products/fila-mens-shoes-50-pairs-new-in-box/08-fila-black-memory-foam-runner.jpg",
+      "alt": "Black Fila Memory Foam running shoe with tag on its box",
+      "description": "All-black Fila Memory Foam running shoe with its hang tag, new on its Memory Foam box.",
+      "sha256": "98b83a867081d62ef1730d21d1f0350957d3ec825a7929f48487582d2f47cb50",
+      "width": 1280,
+      "height": 960,
+      "byte_size": 225980,
+      "gallery_order": 8
+    },
+    {
+      "filename": "09-fila-memory-primeforce-grey-running.jpg",
+      "url": "/images/products/fila-mens-shoes-50-pairs-new-in-box/09-fila-memory-primeforce-grey-running.jpg",
+      "alt": "Grey Fila Memory Primeforce running shoe on boxed stock",
+      "description": "Heather-grey Fila Memory Primeforce running shoe with mint accents, on a carton of boxed Fila running shoes.",
+      "sha256": "e8bd180736aedc4b9c764564e99d3d48486214f4c95133ca805140d2c4d122f6",
+      "width": 1280,
+      "height": 960,
+      "byte_size": 246370,
+      "gallery_order": 9
+    },
+    {
+      "filename": "10-fila-outdoor-grey-hiker.jpg",
+      "url": "/images/products/fila-mens-shoes-50-pairs-new-in-box/10-fila-outdoor-grey-hiker.jpg",
+      "alt": "Grey and black Fila Outdoor hiking shoe on its box",
+      "description": "Grey and black Fila Outdoor mid hiking shoe with a speckled lug sole, new on its Outdoor box.",
+      "sha256": "605be89003b55abce24f5929753418920f22632219f4598938df07d3f92a100f",
+      "width": 1280,
+      "height": 960,
+      "byte_size": 322192,
+      "gallery_order": 10
+    },
+    {
+      "filename": "11-fila-tie-dye-chunky-sneaker.jpg",
+      "url": "/images/products/fila-mens-shoes-50-pairs-new-in-box/11-fila-tie-dye-chunky-sneaker.jpg",
+      "alt": "Tie-dye Fila chunky sneakers with pink laces",
+      "description": "Fila chunky platform sneakers in a rainbow tie-dye print with pink laces and a pink Fila heel logo.",
+      "sha256": "394e4ef227e50a3d1a56b2c9b27b87afce6d9b098c4785d4ce60215d2fe10f97",
+      "width": 1280,
+      "height": 960,
+      "byte_size": 251171,
+      "gallery_order": 11
+    }
+  ],
+  "review_notes": [
+    "Owner message: Fila mens shoes, $10, 50 pair lots, all new in box, authentic, assorted sizes and designs."
+  ],
+  "specifications": {
+    "Styles pictured": "High-tops, court sneakers and mules, runners, Memory Foam running shoes, Outdoor hikers",
+    "Packaging": "Original Fila boxes",
+    "Authenticity": "Authentic (owner reported)"
+  },
+  "provided_by": "Store owner",
+  "provided_on": "2026-12-21"
+}

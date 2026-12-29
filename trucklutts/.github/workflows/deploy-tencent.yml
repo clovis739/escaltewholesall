@@ -1,0 +1,69 @@
+# Deploy every push to main to the Tencent Lighthouse server that serves escalatewholesale.com.
+# Netlify keeps building its own test copy from the same pushes; this workflow does not touch it.
+name: Deploy to Tencent
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: tencent-production
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+env:
+  SERVER_IP: 43.173.110.51
+  # Host key of the Lighthouse server, so the connection fails if the server is impersonated.
+  SERVER_HOST_KEY: ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAID/8nd4iv85xaZDoczePmBOCky0O2/vJy8YdoOl349y2
+  SITE_URL: https://escalatewholesale.com
+
+jobs:
+  # Type-check on GitHub's runner, which has room for it; the server build skips this step.
+  typecheck:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: npx prisma generate
+      - run: npx tsc --noEmit
+
+  deploy:
+    needs: typecheck
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Configure SSH
+        env:
+          TENCENT_SSH_KEY: ${{ secrets.TENCENT_SSH_KEY }}
+        run: |
+          test -n "$TENCENT_SSH_KEY" || { echo "Add the TENCENT_SSH_KEY repository secret."; exit 1; }
+          install -d -m 700 ~/.ssh
+          printf '%s\n' "$TENCENT_SSH_KEY" > ~/.ssh/tencent_deploy
+          chmod 600 ~/.ssh/tencent_deploy
+          printf '%s %s\n' "$SERVER_IP" "$SERVER_HOST_KEY" > ~/.ssh/known_hosts
+
+      - name: Upload, build and switch release on the server
+        run: |
+          git archive --format=tar.gz HEAD | ssh -i ~/.ssh/tencent_deploy \
+            -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes \
+            -o ServerAliveInterval=30 -o ServerAliveCountMax=20 \
+            "root@$SERVER_IP" "deploy $GITHUB_SHA"
+
+      - name: Check the live site
+        run: |
+          curl --fail --silent --show-error --retry 5 --retry-delay 5 --max-time 20 \
+            -o /dev/null -w 'Live site HTTP %{http_code}\n' "$SITE_URL/"
+
+      - name: Remove SSH key
+        if: always()
+        run: rm -f ~/.ssh/tencent_deploy

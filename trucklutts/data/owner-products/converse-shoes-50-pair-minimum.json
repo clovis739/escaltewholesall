@@ -1,0 +1,137 @@
+{
+  "id": "owner-converse-shoes-50-pair-minimum",
+  "slug": "converse-shoes-50-pair-minimum",
+  "title": "Converse Shoes - 50-Pair Assortment",
+  "brand": "Converse",
+  "category_slug": "footwear",
+  "condition": "MIXED",
+  "condition_detail": "Condition to be confirmed",
+  "units": 50,
+  "minimum_order_units": 50,
+  "total_available_units": null,
+  "unit_price_cents": 800,
+  "price_cents": 40000,
+  "currency": "USD",
+  "price_basis": "One order of 50 pairs",
+  "unit_counting": "One unit is one pair of shoes.",
+  "available_lots": 1,
+  "status": "ACTIVE",
+  "gallery_status": "ready",
+  "lot_size": "CASE",
+  "pallet_count": 0,
+  "sizes": null,
+  "description": "A 50-pair assortment of Converse footwear in mixed designs and sizes. Photos show high-top and low-top styles, with white, black, purple, pink and bright blue colourways, plus multicolour printed designs. Several pairs are photographed on branded boxes. The assortment offers varied casual footwear for resale. Size distribution, condition and box inclusion for the shipment are to be confirmed. Price: $8.00 per pair; 50 units per order, $400.00 merchandise total.",
+  "spanish_title": "Calzado Converse - Surtido de 50 pares",
+  "spanish_description": "Surtido de 50 pares de calzado Converse en modelos y tallas variados. Las fotos muestran dise�os de ca�a alta y baja en blanco, negro, morado, rosa y azul intenso, adem�s de estampados multicolores. Varios pares aparecen sobre cajas de la marca. Surtido de calzado informal para reventa. La distribuci�n de tallas, las condiciones y la inclusi�n de cajas est�n por confirmar. Precio: 8.00 USD por unidad; 50 unidades por pedido, 400.00 USD de mercanc�a.",
+  "source_photo_directory": "ConverseShoes",
+  "photo_directory": "/images/products/ConverseShoes/",
+  "photos": [
+    {
+      "filename": "photo_2_2026-11-30_08-55-53.jpg",
+      "url": "/images/products/ConverseShoes/photo_2_2026-11-30_08-55-53.jpg",
+      "alt": "Footwear assortment � Converse Shoes - 50-Pair Assortment, view 2",
+      "description": "Footwear assortment from the owner's Converse Shoes - 50-Pair Assortment gallery, view 2.",
+      "sha256": "79b8e5ed2ec6ac4165f7025420754f5913b6f0e158475c384daf382b0c017bde",
+      "width": 768,
+      "height": 1024,
+      "byte_size": 97917,
+      "gallery_order": 1
+    },
+    {
+      "filename": "photo_1_2026-11-30_08-55-53.jpg",
+      "url": "/images/products/ConverseShoes/photo_1_2026-11-30_08-55-53.jpg",
+      "alt": "Footwear assortment � Converse Shoes - 50-Pair Assortment, view 1",
+      "description": "Footwear assortment from the owner's Converse Shoes - 50-Pair Assortment gallery, view 1.",
+      "sha256": "6f64dff0ae1ea895211bf20790b589d099dd7ad70f49a88ad04cd869ddb52384",
+      "width": 768,
+      "height": 1024,
+      "byte_size": 92109,
+      "gallery_order": 2
+    },
+    {
+      "filename": "photo_3_2026-11-30_08-55-53.jpg",
+      "url": "/images/products/ConverseShoes/photo_3_2026-11-30_08-55-53.jpg",
+      "alt": "Footwear assortment � Converse Shoes - 50-Pair Assortment, view 3",
+      "description": "Footwear assortment from the owner's Converse Shoes - 50-Pair Assortment gallery, view 3.",
+      "sha256": "8ebc2477191ea36cd4f7bf9290cee25bd729ee7bbf923d1866e95c32404d3a2a",
+      "width": 768,
+      "height": 1024,
+      "byte_size": 102234,
+      "gallery_order": 3
+    },
+    {
+      "filename": "photo_4_2026-11-30_08-55-53.jpg",
+      "url": "/images/products/ConverseShoes/photo_4_2026-11-30_08-55-53.jpg",
+      "alt": "Footwear assortment � Converse Shoes - 50-Pair Assortment, view 4",
+      "description": "Footwear assortment from the owner's Converse Shoes - 50-Pair Assortment gallery, view 4.",
+      "sha256": "0f4cbdc290ea885d5ebbb0bc2085c2ca619cfde95d7a934e6ed2e55d46ce3f22",
+      "width": 768,
+      "height": 1024,
+      "byte_size": 94287,
+      "gallery_order": 4
+    },
+    {
+      "filename": "photo_5_2026-11-30_08-55-53.jpg",
+      "url": "/images/products/ConverseShoes/photo_5_2026-11-30_08-55-53.jpg",
+      "alt": "Footwear assortment � Converse Shoes - 50-Pair Assortment, view 5",
+      "description": "Footwear assortment from the owner's Converse Shoes - 50-Pair Assortment gallery, view 5.",
+      "sha256": "9ef2159a66da64d002041f060d2d745100549e4e28a745379af9c2d3c712b337",
+      "width": 768,
+      "height": 1024,
+      "byte_size": 104465,
+      "gallery_order": 5
+    },
+    {
+      "filename": "photo_6_2026-11-30_08-55-53.jpg",
+      "url": "/images/products/ConverseShoes/photo_6_2026-11-30_08-55-53.jpg",
+      "alt": "Footwear assortment � Converse Shoes - 50-Pair Assortment, view 6",
+      "description": "Footwear assortment from the owner's Converse Shoes - 50-Pair Assortment gallery, view 6.",
+      "sha256": "2d2a24fd03dbb261849c6f7b5bf5946dde9b160e153d06308e1f5cafbd059e9b",
+      "width": 768,
+      "height": 1024,
+      "byte_size": 145629,
+      "gallery_order": 6
+    },
+    {
+      "filename": "photo_7_2026-11-30_08-55-53.jpg",
+      "url": "/images/products/ConverseShoes/photo_7_2026-11-30_08-55-53.jpg",
+      "alt": "Footwear assortment � Converse Shoes - 50-Pair Assortment, view 7",
+      "description": "Footwear assortment from the owner's Converse Shoes - 50-Pair Assortment gallery, view 7.",
+      "sha256": "faca551dcd1ab436134aa1df4f12a28007983facfd5384cea2ae0aeb3be6c277",
+      "width": 768,
+      "height": 1024,
+      "byte_size": 94607,
+      "gallery_order": 7
+    },
+    {
+      "filename": "photo_8_2026-11-30_08-55-53.jpg",
+      "url": "/images/products/ConverseShoes/photo_8_2026-11-30_08-55-53.jpg",
+      "alt": "Footwear assortment � Converse Shoes - 50-Pair Assortment, view 8",
+      "description": "Footwear assortment from the owner's Converse Shoes - 50-Pair Assortment gallery, view 8.",
+      "sha256": "7608b5fffc34ec84e5769eef584e4700ca51f10bfd709064cf985c0f97e61110",
+      "width": 768,
+      "height": 1024,
+      "byte_size": 88750,
+      "gallery_order": 8
+    },
+    {
+      "filename": "photo_9_2026-11-30_08-55-53.jpg",
+      "url": "/images/products/ConverseShoes/photo_9_2026-11-30_08-55-53.jpg",
+      "alt": "Footwear assortment � Converse Shoes - 50-Pair Assortment, view 9",
+      "description": "Footwear assortment from the owner's Converse Shoes - 50-Pair Assortment gallery, view 9.",
+      "sha256": "5aed27d7f8f5386a6042312594a507b1d1505efe9cc85d57c931e5fe765dfecc",
+      "width": 727,
+      "height": 828,
+      "byte_size": 42482,
+      "gallery_order": 9
+    }
+  ],
+  "review_notes": [
+    "Owner pricing interpreted as $8 per pair, minimum 50 pairs."
+  ],
+  "specifications": {
+    "Unit counting": "One unit is one pair of shoes."
+  },
+  "provided_by": "Store owner",
+  "provided_on": "2026-11-30"
+}

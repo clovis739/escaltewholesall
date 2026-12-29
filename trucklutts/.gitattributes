@@ -1,0 +1,6 @@
+# Keep source files consistent on Windows and in deployment builds.
+* text=auto eol=lf
+
+# Windows command scripts require their native line endings.
+*.bat text eol=crlf
+*.cmd text eol=crlf
