@@ -1,0 +1,883 @@
+{
+  "amazon-7-foot-high-piece": {
+    "topic": "Amazon bin store overstock",
+    "photo": "Rows of open bulk bins show individually packaged goods packed together. The trailer view gives a sense of the seven-foot load height. The assortment is designed to be broken down into smaller batches for a rotating bin sale."
+  },
+  "amazon-blue-wrap-premium": {
+    "topic": "Amazon Blue Wrap pallets",
+    "photo": "Blue stretch film covers stacks of cartons in different sizes. This is a mixed general merchandise program with both overstock and open-box goods. The wrapping obscures individual package labels, so ask for a closer look if you need a particular department."
+  },
+  "amazon-bulk-returns": {
+    "topic": "Amazon customer returns",
+    "photo": "The sample pallets have large flat cartons under smaller packages, with visible creases and uneven edges. Allow room to unpack and check larger items for missing pieces. Some returns may need repair or may only be useful for parts."
+  },
+  "amazon-clothing": {
+    "topic": "New Amazon clothing",
+    "photo": "Clear garment bags reveal a mix of dark basics, soft pastels and brighter pink pieces. Open bins show folded apparel packed together rather than separated into complete size runs. A useful option for building several small collections from one delivery."
+  },
+  "amazon-grocery": {
+    "topic": "Amazon wholesale grocery",
+    "photo": "The photos range from mixed cartons of packaged groceries to stacked beverage cases. Small snack packs and large cases take up very different amounts of shelf space. Check the current case list and date codes before planning a grocery promotion."
+  },
+  "amazon-high-piece": {
+    "topic": "High-count Amazon bin merchandise",
+    "photo": "Wide warehouse views show rows of open containers with small boxes and packets of different shapes. This format suits stores that replenish tables throughout the day and can sort loose merchandise by department."
+  },
+  "amazon-premium-mediums": {
+    "topic": "Amazon medium merchandise",
+    "photo": "The open containers hold boxed goods that extend above the rim, alongside larger rectangular cartons on pallets. These medium-format items suit individually priced shelves where buyers can inspect packaging and compare features."
+  },
+  "amazon-mystery-general-merchandise": {
+    "topic": "Amazon mystery boxes",
+    "photo": "The gallery shows groups of closed Amazon cartons, some stacked together under clear wrap. The carton format is visible, while the contents of individual boxes remain a surprise. Ask how many sellable boxes are in the current shipment."
+  },
+  "amazon-shoes": {
+    "topic": "Amazon footwear in bulk",
+    "photo": "The open shipping carton contains a mix of smaller shoe boxes in different colors and sizes. It gives a view of the packing format but little detail about individual pairs. Request a current size breakdown and photos of the shoes themselves."
+  },
+  "baby-gear": {
+    "topic": "Baby gear liquidation",
+    "photo": "Large retail cartons sit side by side with smaller boxed goods. The photos show how bulky baby equipment can be packed for transport. Check model numbers and the presence of all components before accepting items for resale."
+  },
+  "bed-bath-beyond-truckload": {
+    "topic": "Bed Bath & Beyond home goods",
+    "photo": "The example pallets combine large rectangular retail boxes with smaller packs and bagged textiles. This mix can supply both soft furnishings and individually priced home goods, with the exact balance determined by the load."
+  },
+  "costco-general-merchandise-truckload": {
+    "topic": "Costco mixed merchandise",
+    "photo": "Long, flat packages share pallet space with colorful retail boxes in a range of sizes. Clear stretch wrap holds the mixed stacks together. Plan for both shelf merchandise and larger pieces that need floor space."
+  },
+  "drug-store": {
+    "topic": "Drugstore liquidation stock",
+    "photo": "Open cartons show bottles, tubs, spray containers and boxed personal care products side by side. Packaging and fill sizes vary across the examples. Check seals and product dates before grouping similar items for a health and beauty display."
+  },
+  "designer-mens-clothing-overstock-pallet": {
+    "topic": "Designer menswear assortment",
+    "photo": "The style examples pair dark denim and tan trousers with a pale blue button-front shirt and a navy polo. They illustrate the range from casual separates to office clothing. Brand, color and size allocations vary with the pallet."
+  },
+  "dollar-general": {
+    "topic": "Discount general merchandise",
+    "photo": "Open cartons show colorful small goods, packaged accessories and seasonal designs. Other photos show how full cases stack for delivery. The mix can fill impulse tables as well as conventional shelves."
+  },
+  "amazon-electronics-small-appliances": {
+    "topic": "Amazon electronics and small appliances",
+    "photo": "The gallery shows wrapped pallets with large appliance-sized cartons alongside smaller retail packages. Model numbers and accessories are difficult to verify through the wrap. Ask which items have been tested and whether cables and attachments are present."
+  },
+  "harbor-freight-tools": {
+    "topic": "Harbor Freight tools",
+    "photo": "A compact air compressor and a circular saw illustrate the types of tools in this program. Warehouse photos show boxed items mixed together. Check power requirements, included blades and accessory sets against each individual model."
+  },
+  "home-depot-general-merchandise": {
+    "topic": "Home Depot 1A general merchandise",
+    "photo": "The open containers show a mix of project supplies in small retail packs and longer boxed pieces. The illustrated range includes lighting and home fixtures. This program covers several home improvement departments in a single load."
+  },
+  "home-depot-tools-hardware": {
+    "topic": "Home Depot 1B tools and hardware",
+    "photo": "The photographs show wrapped tool cartons, while the examples include portable power tools and accessories. This is the hardware-focused option for buyers who want to sort equipment by function, battery platform or project."
+  },
+  "home-depot": {
+    "topic": "Home Depot Turbo inventory",
+    "photo": "Warehouse rows show large appliance and equipment cartons, with smaller packages filling gaps on the pallets. The mix of carton heights makes unloading access and space for inspection important when planning a Turbo delivery."
+  },
+  "kohls-housewares-bedding": {
+    "topic": "Kohl's housewares and bedding",
+    "photo": "Bedding packs, folded textiles and a boxed bench appear in the selection. These examples show how smaller decorative pieces can accompany larger home goods. Verify dimensions before choosing items for a coordinated room display."
+  },
+  "lowes-home-improvement": {
+    "topic": "Lowe's home improvement stock",
+    "photo": "A lawn mower appears alongside stacked cartons of supplies and larger boxed equipment. For a project-based retail floor, separate tools and outdoor equipment from the small hardware that can be sold alongside them."
+  },
+  "new-bedding": {
+    "topic": "New bedding inventory",
+    "photo": "Pink printed bedding, pale blue linens and rolled blankets illustrate the color and texture range. The bulk photos show both individually packaged goods and open containers of textiles. Match each pack to its size label before building a coordinated set."
+  },
+  "new-modern-furniture": {
+    "topic": "Modern furniture in bulk",
+    "photo": "The illustrated room pieces include an upholstered bed with a tall headboard and a dark sofa with slim arms. Warehouse views show flat cartons stacked on pallets. Confirm assembly requirements and the number of boxes per piece."
+  },
+  "overstock-housewares-pallets": {
+    "topic": "Non-electric housewares",
+    "photo": "The examples include a dish rack, knife block, stovetop kettle and cutlery sets. These are useful for a kitchen starter section, where shoppers can compare individual utensils with complete sets and see package contents at a glance."
+  },
+  "paper-products-diapers-truckload": {
+    "topic": "Paper goods and diapers",
+    "photo": "Paper towel packs, bath tissue and other household paper products illustrate the format. Wrapped shipping pallets show the space these lightweight but bulky goods occupy. Ask for pack sizes and the diaper size distribution for the current truck."
+  },
+  "sams-club-truckload": {
+    "topic": "Sam's Club liquidation",
+    "photo": "The sample pallets show broad rectangular boxes, colorful retail cartons and larger packaged goods. A club-store assortment may have several units grouped in a retail pack. Confirm whether the stated count refers to packs or individual pieces."
+  },
+  "bp-sporting-goods": {
+    "topic": "Sporting goods liquidation",
+    "photo": "Open bins show boxed accessories alongside soft goods and long narrow packages. This mix suits an outdoor department with room for both individually priced equipment and smaller accessories arranged by activity."
+  },
+  "target-bedding": {
+    "topic": "Target bedding and domestics",
+    "photo": "Large open bins hold folded and bagged soft goods in white, gray and darker tones. The sample includes bulky bedding packs that need more shelf depth than smaller linens. Check dimensions on each label when sorting."
+  },
+  "target-high-piece": {
+    "topic": "Target high-count bin stock",
+    "photo": "Brightly boxed games, small accessories and packaged household goods fill open cartons. The compact formats in the photos suit a bin table where shoppers can browse several departments at once."
+  },
+  "target-overstock-case-pack": {
+    "topic": "Target case pack overstock",
+    "photo": "Closed shipping cases are stacked in layers on wrapped pallets. This format is aimed at buyers who want to replenish the same products over time. Ask for unit counts per case and a list of repeated items."
+  },
+  "target-casepack-clothing": {
+    "topic": "Target case pack clothing",
+    "photo": "Photos show apparel grouped in compartments and larger open containers, including dark basics and printed fabrics. Ask which cases contain repeat styles and which include assorted pieces before planning a size run."
+  },
+  "target-clothing": {
+    "topic": "Mixed Target apparel",
+    "photo": "Floral prints, bright pinks, solid reds, muted neutrals and darker garments appear together in the open bins. The variety works for a fashion rail organized by color, season or department."
+  },
+  "target-export-container": {
+    "topic": "Target export container",
+    "photo": "The container views show wrapped pallets fitted side by side inside a freight container. This is an export-only order. Check destination eligibility, unloading requirements and the current packing list before arranging transport."
+  },
+  "target-raw-general-merchandise": {
+    "topic": "Raw Target merchandise",
+    "photo": "The warehouse aisle shows mixed-height pallets containing both large boxes and small retail packs. The raw format calls for sorting and inspection at receiving. It suits buyers with room to separate items by condition before sale."
+  },
+  "target-premium-mediums": {
+    "topic": "Target medium merchandise",
+    "photo": "Colorful retail cartons and smaller boxed goods are visible through the stretch wrap. The sample shows a mix of sizes that can work on shelving or display tables once each item has been checked."
+  },
+  "walmart-general-merchandise-truckload": {
+    "topic": "Walmart mixed merchandise",
+    "photo": "Wrapped pallets show upright retail boxes and wider flat cartons, including packages with product illustrations. Set aside a work area for inspecting larger goods and checking that boxed sets include their accessories."
+  },
+  "wayfair-furniture": {
+    "topic": "Wayfair furniture and decor",
+    "photo": "The gallery combines a staged sofa and coffee table with photos of tall shipping cartons and wrapped furniture sections. Measure doorways and storage bays against the packaged dimensions, especially for pieces shipped in several parts."
+  },
+  "wholesale-bed-in-bags-supplier": {
+    "topic": "Eight-piece bedding sets",
+    "photo": "The room examples show solid navy, floral prints, turquoise patterns and soft blue bedding. Each look illustrates how a coordinated set dresses a bed. Check the component list for the offered bed size before describing each piece."
+  },
+  "wholesale-bedding-pallets": {
+    "topic": "Mixed wholesale bedding",
+    "photo": "Rolled linens, packaged bedding and a dark throw illustrate the mix of textures. Some photos show complete bed displays for styling ideas. Ask which items are sets and which are individual blankets or linens."
+  },
+  "wholesale-mens-dress-shirts": {
+    "topic": "Men's dress shirts",
+    "photo": "The examples range from white and blue button-front shirts to rich burgundy and black. Pointed collars and long sleeves give the selection a formal look. The tie in the styled example illustrates a pairing."
+  },
+  "wholesale-mens-jeans-supplier": {
+    "topic": "Men's wholesale jeans",
+    "photo": "The examples show dark indigo denim alongside lighter washes with fading across the thighs. Front and back views illustrate pocket placement and leg shape. Compare waist measurements and inseams before choosing a denim assortment."
+  },
+  "wholesale-mens-polo-shirts-bulk": {
+    "topic": "Men's polo shirts",
+    "photo": "Short sleeves, fold-down collars and button plackets are visible across the style examples. The palette ranges from burgundy and orange to light gray and powder blue, offering ideas for a color-grouped casualwear display."
+  },
+  "wholesale-mens-suits-overstock-bulk": {
+    "topic": "New men's suits",
+    "photo": "The sample looks include black, charcoal and lighter gray jackets with matching trousers. Open-collar and tie styling show different ways to wear the suits. Confirm jacket sizing, trouser measurements and the pieces supplied in each set."
+  },
+  "wholesale-new-toys-overstock": {
+    "topic": "New wholesale toys",
+    "photo": "The gallery illustrates colorful boxed toys, handheld play sets and small figures. Package size varies, making a mix of tabletop displays and hanging merchandise possible. Check the age guidance on the actual packaging."
+  },
+  "wholesale-sheet-sets-bulk": {
+    "topic": "New sheet sets",
+    "photo": "Folded samples show soft neutrals, blues, greens and deeper red tones. The bed image illustrates how the linens look in use. Verify fitted-sheet depth, pillowcase count and bed size for the sets available."
+  },
+  "target-toys": {
+    "topic": "Target toy assortment",
+    "photo": "Open cartons show a mix of colorful boxes, activity packs and smaller toys in retail packaging. The variety can support a gift section with several age groups. Confirm the current assortment before advertising a specific character or game."
+  },
+  "ssw-walmart-high-piece-count": {
+    "topic": "Walmart high piece count merchandise",
+    "photo": "The open containers show smaller boxed goods interspersed with loose packaged items. This format gives a bin store flexibility to put out a little of each category on several different sale days.",
+    "order": "This high-count Walmart order is designed for resale by the pallet or by the piece. A bin store can divide the delivery into daily restocks. For online sales, check the condition and shipping dimensions of each selected item before listing."
+  },
+  "ssw-amazon-coffinbox": {
+    "topic": "Amazon Coffinbox truckload",
+    "photo": "The warehouse photo shows long closed cartons stacked in rows and secured to pallets. The program describes a 204-box configuration. Confirm the current box count and whether a packing list is available before calculating your cost per box.",
+    "order": "The Coffinbox program groups Amazon merchandise into large shipping cartons. Use the number of closed boxes as a handling count. A single carton may hold several products, so a box count alone cannot tell you how many individual items you will receive."
+  },
+  "ssw-baby-truck-load": {
+    "topic": "Baby merchandise truckload",
+    "photo": "The photographs show large baby product cartons arranged with smaller retail boxes on wrapped pallets. The sample configuration uses 26 pallets. Ask for the current equipment list and model information if you need a particular stage or age range.",
+    "order": "The baby gear program is offered in a 26-pallet configuration. A pallet may hold large equipment cartons as well as smaller items. If your shop focuses on a specific age range, request an item list with model names and the condition of each package."
+  },
+  "ssw-ashley-furniture": {
+    "topic": "Ashley furniture truckload",
+    "photo": "A low upholstered bed in neutral brown with a contrasting headboard illustrates the bedroom styles associated with this load. The program describes 18 to 22 pallets depending on the shipment. Confirm the room categories and carton dimensions for the available truck.",
+    "order": "Ashley furniture loads typically occupy 18 to 22 pallets. One furniture set may ship in several cartons. Ask for matching carton numbers and hardware information before counting complete pieces for your showroom."
+  },
+  "ssw-cvs-and-amazon-hba": {
+    "topic": "CVS and Amazon health and beauty",
+    "photo": "Pink, green and white packaging, tubes, boxed items and bottles fill the sample bins. This program combines two retail sources and offers several pallet configurations. Ask how many cartons of each product repeat across the order.",
+    "order": "The program lists 5, 10, 24 and 40-pallet options, with custom quantities by request. The smaller three-foot containers are described as holding roughly 1,700 pieces each and the four-foot format roughly 2,200. Verify the chosen height and count for your order."
+  },
+  "ssw-amazon-lpn-shoes": {
+    "topic": "Amazon LPN shoe pallets",
+    "photo": "The open bulk containers show shoe boxes in several sizes, including dark, orange and red packaging. The program describes more than 300 pairs per large container, with an exact count supplied at ordering. Check whether each pair has its matching box.",
+    "order": "This program can include shelf pulls, returns and new shoes. Loads are offered in configurations of 24 to 48 pallets. Count shoes by the pair and ask how many pairs arrive boxed, loose or needing inspection."
+  },
+  "ssw-amazon-fc-2": {
+    "topic": "Amazon fulfillment center stock",
+    "photo": "The photos look down into open warehouse bins filled with small parcels and retail boxes. The program describes new fulfillment center inventory. Sort sealed cases separately from loose packages to compare quantities and prepare individual listings.",
+    "order": "FC stands for fulfillment center. This program is listed as new Amazon merchandise rather than customer returns. For a store with several price tiers, separate individually boxed goods from smaller impulse buys and check for repeated product codes as you unpack."
+  },
+  "ssw-high-value-shoes": {
+    "topic": "Boxed footwear assortment",
+    "photo": "The gallery shows rows of wrapped shoe pallets and a top view of red, green, black and tan shoe boxes. The assortment is organized in bulk. Ask for label photos showing sizes and model codes if your customers favor a particular fit.",
+    "order": "The footwear program describes 40 to 80 pairs per pallet with 24 or 26 pallets available per load. Exact pair counts depend on the shipment. Request a size breakdown to compare how many pairs fit your customers' most requested sizes."
+  },
+  "ssw-raw-lex1-lpn-raw-fc": {
+    "topic": "Amazon LEX1 LPN and FC mix",
+    "photo": "The sample containers are labeled FC and LPN, which helps illustrate the two inventory streams. A sample configuration pairs twelve pallets of each. Ask whether the split can be adjusted to suit your preferred balance of raw and new stock.",
+    "order": "This mixed order starts with a sample split of 12 raw LEX1 LPN pallets and 12 fulfillment center pallets. The ratio may be adjusted by request. Ask for the grade of each group and keep them separate while checking packaging and completeness."
+  },
+  "ssw-senix-tools": {
+    "topic": "Senix boxed power tools",
+    "photo": "Dark blue retail boxes with orange trim show the tool profiles and model information. The examples include cordless equipment. Compare each box's contents to see whether it is a bare tool or a kit with batteries and charging equipment.",
+    "order": "Senix tools are listed as new in their boxes. The model code on each package helps distinguish tool types and compatible accessories. For an online listing, include the code and the contents printed on the box so customers can compare kits accurately."
+  },
+  "ssw-shein-clothing": {
+    "topic": "SHEIN wholesale apparel",
+    "photo": "The photo shows individually bagged pieces in translucent SHEIN packaging with dark lettering. The bags obscure much of the clothing, so ask for unpacked garment photos and a size distribution before selecting a seasonal mix.",
+    "order": "This wholesale SHEIN clothing program is suited to fashion stores buying assorted apparel in volume. For a planned collection, ask for a sample breakdown by garment type, color and size. The quantity purchased can affect the available assortment."
+  },
+  "ssw-target-general-merchandise": {
+    "topic": "Target general merchandise pallets",
+    "photo": "Trailer and warehouse photos show assorted retail cartons under clear wrap, including narrower packages stacked alongside large boxes. Consider the mix of package dimensions when deciding which items to auction and which to price individually.",
+    "order": "Six-foot pallets of Target general merchandise combine colorful retail packaging with a variety of product sizes. You can offer a pallet as one auction lot or break it down for a discount department. Allow space for staging and checking the taller stacks."
+  },
+  "ssw-clothing-truckloads": {
+    "topic": "Mixed retailer clothing",
+    "photo": "Open bulk bins show folded and loose garments in bright colors and darker shades. The program brings together clothing from Sam's Club, Amazon and Target. Ask how the current shipment is divided by retailer and department.",
+    "order": "The clothing comes mixed in large pallet boxes, sometimes called gaylords. Sam's Club, Amazon and Target are the core sources listed for this selection. Ask separately about QVC and Kohl's clothing if you are looking for additional retailer options."
+  },
+  "ssw-grocery-truckloads": {
+    "topic": "Manifested grocery truckloads",
+    "photo": "The illustrative grocery basket includes fresh produce and brightly packaged goods. Use the current manifest for the actual item names, pack counts and shelf life. The program lists multiple shipping locations, so compare freight with the value of the cases.",
+    "order": "This grocery program offers a manifest and lists shipping from five states. Request the version for the exact truck under consideration. Compare cases, units per case and remaining shelf life to work out how many weeks of stock each line represents."
+  },
+  "ssw-lowes-truckloads": {
+    "topic": "Lowe's merchandise pallets",
+    "photo": "The example shows a wrapped pallet with red and dark retail cartons in several dimensions. Available shipping locations can include Florida, California, Indiana, North Carolina and Texas. Check the current origin before requesting a freight estimate.",
+    "order": "The listed origins are Florida, California, Indiana, North Carolina and Texas. The merchandise and shipping cost can differ by location. Request the manifest for the available truck before choosing the pickup point."
+  },
+  "ssw-cvs-manifested": {
+    "topic": "Manifested CVS inventory",
+    "photo": "The gallery shows open cases with personal care packs, boxed products and a package of training pants. A manifest lets you compare repeated lines and pack sizes before ordering. Verify date codes separately where they matter.",
+    "order": "CVS shipments are offered from locations including Georgia, California, Indiana, Texas and Pennsylvania. Ask for the available manifest by region. Compare the package sizes and retail units for each line to avoid counting an outer case as a single product."
+  },
+  "ssw-rug-truckloads": {
+    "topic": "Wholesale rug truckloads",
+    "photo": "The examples show patterned rugs partly unrolled and long rolls secured upright with straps. Roll dimensions affect both storage and delivery. Use the manifest to plan rack space by width, length and style.",
+    "order": "Rug dimensions and the number of rolls affect how many units fit on a pallet. Both the pallet count and total quantity vary by truck. Ask for a manifest that identifies rug sizes and quantities rather than relying on a typical load count."
+  },
+  "ssw-build-a-custom-load-florida": {
+    "topic": "Custom Florida merchandise load",
+    "photo": "Open cartons show boxed accessories and goods of different shapes and sizes. This Florida program lets buyers combine available pallet types. Ask for the current selection and how many pallet positions each combination requires.",
+    "order": "The seven program options include four-foot LPN pallets, four-foot FC pallets, mixed retail, toys, Walmart high-count goods, electronics and food. Mixed retail examples include Walmart, TJ Maxx, Dollar General and Target. Ask about a video walkthrough of the available options."
+  },
+  "ssw-amazon-fc-ft-payne-alabama": {
+    "topic": "Fort Payne Amazon FC merchandise",
+    "photo": "The bins contain colorful small retail cartons, longer packages and loose accessories. The program excludes food and clothing, giving buyers a way to concentrate on other departments when planning a bin-store restock.",
+    "order": "This Fort Payne, Alabama program focuses on Amazon fulfillment center goods outside the food and clothing departments. It suits buyers who prefer general merchandise without sorting garments by size or managing dated grocery items."
+  },
+  "ssw-amazon-sdf9-lpn": {
+    "topic": "Amazon SDF9 LPN pallets",
+    "photo": "The sample bins contain a mixture of clear bags, dark soft goods, compact boxes and brightly colored packaging. Sorting by package type first can help identify items that need opening, matching or checking before sale.",
+    "order": "SDF9 identifies the Amazon facility associated with this LPN program. LPN labels identify individual packages. Use them alongside product labels and any available inventory records when separating mixed goods into saleable groups."
+  },
+  "ssw-kohls-manifested-general-merchandise": {
+    "topic": "Manifested Kohl's merchandise",
+    "photo": "The gallery pairs stacks of wrapped Kohl's cartons with open containers of mixed retail products. Published configurations range from 22 to 30 pallets. Compare the current manifest with the selected truck's pallet count before scheduling transport.",
+    "order": "The number of pallets varies with the Kohl's manifest, typically from 22 to 30 per truck. Ask how the current order is divided across departments and compare the listed quantities with your available display and storage space."
+  },
+  "ssw-target-fc-clothing": {
+    "topic": "Target FC clothing",
+    "photo": "Clear bags reveal folded gray, pale green, white and patterned apparel. New clothing in this program may include repeat styles. Check how those repeats are distributed across sizes if you want to build coordinated racks.",
+    "order": "Target fulfillment center apparel comes new in individual poly bags. Repeated product codes can help you build a size run or keep a display stocked after launch. The pallet count depends on the number of garments ordered."
+  },
+  "ssw-manifested-amazon-lpn": {
+    "topic": "Manifested Amazon LPN stock",
+    "photo": "A row of closed bulk cartons shows the packing format. For the product selection, review the current manifest line by line. Compare the listed retail values with your own expected selling prices, then factor in inspection and freight.",
+    "order": "New manifests for this Amazon LPN program are typically released weekly. The program uses a percentage of the listed retail value to price the assortment. Ask for the current sheet and compare its valuation with the complete lot price shown here."
+  },
+  "ssw-amazon-fc": {
+    "topic": "Raw Amazon FC pallets",
+    "photo": "Tall containers secured in a trailer give a sense of the seven-foot format. The warehouse view shows the variety of parcels inside. Ask for a close-up of the unit labels on the current pallets to plan staff time for unloading and sorting.",
+    "order": "The share of food changes with the piece count. Published configurations include 8,000 to 10,000 pieces with 30 to 40% food, 10,000 to 12,000 with 20 to 30%, 12,000 to 14,000 with 15 to 25%, 14,000 to 16,000 with 10 to 20%, and 16,000 to 18,000 with 2 to 10%. Confirm the current configuration before ordering."
+  },
+  "ssw-amazon-cha1-lpn": {
+    "topic": "Amazon CHA1 LPN inventory",
+    "photo": "The photos show deep open cartons holding packages of different sizes. This format gives buyers room to separate small items for bin sales from individually boxed products suited to online orders. Confirm whether the available load ships from Florida or Texas.",
+    "order": "This CHA1 selection is intended for bin stores and online resale. Florida and Texas are listed as possible dispatch points. Check the available location and ask for a few open-container photos before comparing this option with other Amazon LPN loads."
+  },
+  "ssw-online-returns": {
+    "topic": "Online returns liquidation",
+    "photo": "Photos show tall, wrapped stacks with cartons of different shapes and visible packing tape. Some boxes show wear. Allow space to open returns, match accessories and record the condition of each item before setting a resale price.",
+    "order": "Online returns can arrive in different states of packaging. Check for missing parts, previous use and damage to the retail box. Separate complete items from those needing work, then describe the condition individually for auction, online or open-box sales."
+  },
+  "ssw-frito-truckload": {
+    "topic": "Frito snack truckload",
+    "photo": "The gallery shows a colorful snack display and stacked shipping cases with Frito-Lay markings. Check the actual varieties, bag sizes and case counts for your order. A shipment with single-serving packs needs a different shelf plan from full-size bags.",
+    "order": "For this bulk Frito order, compare the number of cases with the bags in each case. Ask whether flavors come in single-variety cartons or mixed packs and how much shelf life remains. This helps estimate how many individual snack units can be displayed at once."
+  },
+  "ssw-online-returns-truckload": {
+    "topic": "Third-party logistics returns",
+    "photo": "Illustrated cartons show a folding bed and a collapsible wagon among the examples. The warehouse views show wrapped stacks of larger goods. Georgia and California can have different load configurations, so compare the pallet count and origin together.",
+    "order": "The 3PL program brings together online returns from Amazon and other retailers through third-party logistics facilities. Georgia lists 24 or 26-pallet configurations. California lists a 26-pallet configuration. Confirm freight and actual pallet counts for your delivery."
+  },
+  "ssw-amazon-food-loads": {
+    "topic": "Amazon food assortment",
+    "photo": "Packaged grocery items, small containers and colorful multipacks appear in the open bins. Ask how much of the current load comes in intact cases and whether a half load can be arranged for a smaller shop.",
+    "order": "Amazon food merchandise may be available as a half load. For smaller grocery stores, compare the case count and freight for each option. Ask which lines come as multipacks and whether the packaging identifies individual portions for resale."
+  },
+  "ssw-amazon-lpn": {
+    "topic": "Four-foot Amazon LPN pallets",
+    "photo": "An overhead warehouse view shows long rows of open containers holding a wide variety of individually packed goods. The four-foot format is useful when comparing receiving clearance and pallet positions against taller LPN options.",
+    "order": "The standard configuration describes 24 four-foot pallets, with additional pallets available by request. Confirm the shipping origin and number of pallet positions for the selected order. More pallets may change the delivered freight total."
+  },
+  "ssw-amazon-monster-mediums": {
+    "topic": "Amazon Monster Mediums",
+    "photo": "Outdoor staging photos show tall stacks of mixed cartons held together with stretch wrap. The listed pallet height ranges from six to seven feet. Confirm the current truck configuration and the clearance available at your receiving door.",
+    "order": "The Monster Mediums program describes 28 pallets with typical heights of six to seven feet. These stacks need adequate receiving clearance. Ask about total weight and pallet dimensions before arranging a delivery vehicle or an unloading crew."
+  },
+  "ssw-amazon-casepack": {
+    "topic": "Amazon case pack stock",
+    "photo": "The examples include sealed outer cases and an opened carton showing identical retail boxes. The program describes new merchandise, with loads offered in several configurations. Ask for units per case if repeat stock is important to your store.",
+    "order": "The case pack program is described as new stock in configurations of 19 to 26 pallets. Request the item and case breakdown to see how deeply each product is stocked. Repeated units can be kept together for shelf replenishment or smaller wholesale orders."
+  },
+  "ssw-trget-mix-shoes": {
+    "topic": "Mixed Target footwear",
+    "photo": "The open containers show dark and light footwear together, including loose shoes in different colors. Ask how pairs are matched and whether boxes are supplied. A current size breakdown will help you estimate how much shelf space each size needs.",
+    "order": "This Target footwear program lists load options from 24 to 60 pallets. Ask whether the recorded unit is an individual shoe or a complete pair and how many pairs come with original boxes. That distinction matters when comparing the cost of sellable pairs."
+  },
+  "ssw-trget-case-pack-apparel": {
+    "topic": "Target case pack apparel",
+    "photo": "A folded gray collared garment with tags illustrates the clothing, while the warehouse view shows rows of bulk-packed cases. Check which styles repeat and whether sizes are grouped by case or packed together.",
+    "order": "This program is centered on Target apparel packed in cases. Ask whether each case holds a single style, a size run or a mixture of designs. Compare the pieces per carton with your planned stock depth before dividing cases between stores."
+  },
+  "ssw-trget-mix-apparel": {
+    "topic": "Target mixed apparel",
+    "photo": "The examples include a bright blue padded jacket alongside lighter printed garments and dark basics. This range can span multiple seasons. Request a current department split if you are buying specifically for warm or cold weather.",
+    "order": "The mixed apparel program lists 24 to 60 pallets per truck. Because the assortment can span different seasons, request the current department split and sample garment labels. Compare the proportion of heavier layers with lighter pieces before ordering."
+  },
+  "ssw-trget-mix-undergarments": {
+    "topic": "Target underwear and basics",
+    "photo": "The bins show loose garments and packaged basics, with both neutral shades and brighter colors. Ask about the mix of individual garments and multipacks, the state of the packaging and the available size range.",
+    "order": "Target undergarments can be ordered in pallet combinations from 24 to 60 on a truck, subject to availability. Check the pack count, sizes and condition of individual seals. Confirm how multipacks are counted in the total quantity."
+  },
+  "ssw-target-hpc": {
+    "topic": "Target high piece count stock",
+    "photo": "Open cartons show colorful packages, smaller boxed goods and activity items arranged in layers. This format puts a wide variety of products within reach on a single bin table. Ask how frequently individual items repeat in the load.",
+    "order": "HPC refers to a high piece count. The Target program lists configurations between 24 and 60 pallets. Ask how much of the shipment is made up of repeated lines and how much is assorted stock before planning a weekly bin schedule."
+  },
+  "ssw-walmart-gm": {
+    "topic": "Walmart general merchandise pallets",
+    "photo": "Clear wrap reveals larger appliance-style cartons, stacks of smaller boxes and a variety of retail packaging. A mix like this can be broken down into full pallets, individually priced goods and smaller auction groups.",
+    "order": "The Walmart general merchandise program describes 24 to 30 pallets per load. Buyers may arrange their own freight. Request the pickup point, pallet dimensions and total weight to compare carrier quotes for the same shipment."
+  },
+  "ssw-amazon-mystery-boxes": {
+    "topic": "Amazon mystery box pallets",
+    "photo": "The gallery shows uniform brown Amazon cartons stacked tightly on pallets. One listed configuration has 480 boxes across 24 pallets. Confirm the current box count before advertising an event or dividing the load between stores.",
+    "order": "The sample configuration works out to 20 boxes per pallet across 24 pallets. This figure describes the packing pattern, not a guaranteed value or item count inside a mystery box. Check whether the available shipment follows the same pattern."
+  },
+  "ssw-mail-truck-loads": {
+    "topic": "Mixed mail truckload",
+    "photo": "The trailer views show large shipping containers holding bags, parcels and cartons. The program combines clothing with general merchandise and lists different container heights. Ask which packing format is available for your delivery.",
+    "order": "The mail program combines general merchandise and clothing. Two-foot and six-foot container options are described. Ask how many containers fit the selected load and how much of the assortment is bagged clothing versus boxed goods."
+  },
+  "ssw-amazon-lpn-3": {
+    "topic": "Raw Amazon LPN from Los Angeles",
+    "photo": "A top view shows open corrugated bins with smaller parcels and cartons inside. The Los Angeles program describes five-foot pallets. Plan for manual sorting if you sell by item or separate products by condition.",
+    "order": "The Los Angeles option describes a 24-pallet truckload of raw Amazon LPN inventory. Five-foot containers give a different packing profile from the four-foot program. Verify the package mix and inspection requirements before estimating sorting time."
+  },
+  "ssw-target-raw-gm-2": {
+    "topic": "Target raw general merchandise",
+    "photo": "Warehouse views show small retail boxes, standard cases and bulkier cartons sharing the same pallets. Larger pieces may need floor space while smaller packages can go on shelves after inspection.",
+    "order": "This raw Target program combines small, medium and large goods in one shipment. Review the available pallet photos for oversized cartons that may need separate handling. Check packaging and completeness before deciding which pieces are ready for display."
+  },
+  "ssw-amazon-lpn-clothing": {
+    "topic": "Amazon apparel in poly bags",
+    "photo": "Bright pink, blue and patterned pieces sit alongside darker garments in individual bags. The green-stripe program is geared toward bulk apparel buyers. Confirm what the bag labels show about size, style and department before opening cases.",
+    "order": "The SDF9 apparel program identifies its clothing by green-striped poly bags. Keeping the bag and garment together during inspection helps preserve style and size information. Ask whether repeat styles arrive grouped or spread across the load."
+  },
+  "ssw-cvs-hba": {
+    "topic": "CVS health and beauty pallets",
+    "photo": "The sample shows divided cartons packed with small bottles, tubes, boxed goods and personal care items. Sorting by package integrity first makes it easier to count complete products before grouping them into categories.",
+    "order": "This CVS program focuses on health and beauty merchandise and can feature several national brands. Compare the exact product names, sizes and packaging condition with your personal care range. Ask about date codes on products with limited shelf life."
+  },
+  "ssw-amazon-high-piece-count": {
+    "topic": "Amazon LPN and FC truckload",
+    "photo": "Large open bins contain loose packages, shipping cartons and soft goods. The program combines two Amazon inventory types. Ask for a video view of each group and the number of pallets assigned to each before arranging freight.",
+    "order": "The LPN and FC program lists combinations of 24 to 52 pallets. Double stacking may be possible depending on the goods. Ask about a video walkthrough, then confirm whether you will arrange freight or would like delivery coordinated for you."
+  },
+  "ssw-target-casepack": {
+    "topic": "Target case pack merchandise",
+    "photo": "The photos show tightly stacked shipping cartons in a warehouse, secured together for transport. The program describes new goods in original packaging. Ask for the item list and case quantities if you plan to replenish the same shelves over several weeks.",
+    "order": "New Target goods come in original case pack packaging, with 24, 26 and 28-pallet options listed. Ask for the units per outer case and how many cases share a product code. That makes it easier to allocate stock to several locations."
+  },
+  "ssw-beverage-load": {
+    "topic": "Mixed beverage pallets",
+    "photo": "The gallery shows shrink-wrapped bottles, trays of cans and stacked cases. The selection may include soft drinks, teas, energy drinks and sports drinks. Compare flavors, container sizes and date codes before assigning cooler space.",
+    "order": "The beverage assortment changes by load. Possible lines include soda, Gatorade, tea and energy drinks. Request the current breakdown of brands, flavors, units per case and container sizes before committing cooler or shelf space."
+  },
+  "ssw-target-raw-gm": {
+    "topic": "Southern California Target raw load",
+    "photo": "The trailer views show individual pallets with a mix of tall and short packages. The program combines smaller high-count items and larger general merchandise. Plan separate work areas for bin stock and display pieces.",
+    "order": "The Southern California option combines high-count stock and general merchandise in a raw load. Ask for examples from both groups so you can plan space for smaller bin items and bulkier products that need individual inspection."
+  },
+  "ssw-home-depot-turbo": {
+    "topic": "Home Depot Turbo tools and supplies",
+    "photo": "Yellow and black tool packaging and stacks of long rectangular cartons are visible through the wrap. Compare model labels with the listed accessories before grouping items into project sets or auction bundles.",
+    "order": "This Home Depot program can be divided into project supplies, individually listed tools and complete pallet lots. Check the package labels and condition of open cartons before combining items for an auction or discount display."
+  },
+  "ssw-grocery-mixed-truckloads": {
+    "topic": "Mixed grocery truckloads",
+    "photo": "The examples show cases of packaged foods and shelves filled with grocery cartons. Check the case contents, best-by dates and storage needs for each product line, especially if you plan to divide the shipment across stores.",
+    "order": "The sample mixed grocery configuration describes 1,248 boxes. A box may contain several retail units. Ask for a case list with pack sizes and date codes to estimate how much stock each aisle can accommodate."
+  },
+  "ssw-dollar-general": {
+    "topic": "Dollar General wholesale stock",
+    "photo": "Wrapped pallets contain shipping cases, smaller colorful retail packages and bulk cartons. The program draws from multiple distribution locations. A current origin and department breakdown will help you compare the delivered cost of different loads.",
+    "order": "The Dollar General program lists 17 distribution locations. Pickup may be arranged directly or coordinated for delivery to your facility. Compare freight and available merchandise at the different origins before choosing a load. Listed pickup areas include Nebraska (68008), Missouri (65251), Oklahoma (73401), Colorado (80010), Indiana (46592), South Carolina (29353), Georgia (30233), Florida (32615), Ohio (43701), New York (12010), Pennsylvania (19507), Virginia (24592), California (93243), Wisconsin (53546), Mississippi (38751), Arkansas (72117) and Texas (75605)."
+  },
+  "owner-lulus-womens-apparel-1500": {
+    "topic": "Lulus women's boutique clothing",
+    "photo": "A lilac sleeveless dress with a gathered waist and a pink floral garment illustrate two sides of this assortment. The open cartons also show pastel tops, stronger solid colors and prints. Group pieces by silhouette to build outfit displays for everyday wear and special occasions."
+  },
+  "owner-good-american-womens-apparel-moq-100": {
+    "topic": "Good American women's denim and apparel",
+    "photo": "The gallery shows tagged jeans in pale gray, light blue and deeper indigo washes. A vivid pink garment adds contrast to the denim. Ask how many pairs come in each cut, rise and waist size if denim is the focus of your order."
+  },
+  "owner-american-eagle-aerie-apparel-500-piece-minimum": {
+    "topic": "American Eagle and Aerie clothing",
+    "photo": "Animal print, soft rose knits, collegiate lettering and a red patterned sweater appear in the mix. The variety gives a picture of both casual basics and seasonal designs. The proportion of each label and the condition of the available pieces need confirmation."
+  },
+  "owner-arabic-brand-perfumes-50-unit-casepack": {
+    "topic": "Assorted Arabic fragrances",
+    "photo": "The bottles range from tall sculpted shapes to squared glass designs with metallic caps. Dark presentation boxes sit alongside pink and cream packages. Ask for individual scent names, concentrations and bottle volumes before assembling a gift collection."
+  },
+  "owner-boot-barn-mixed-western-boots-50-pair-minimum": {
+    "topic": "Boot Barn Western boots",
+    "photo": "The examples show tall leather-look shafts, stitched panels, contrasting soles and both light and dark finishes. Several pairs are shown in divided cartons. Ask which toe shapes, shaft heights and widths are represented in the available assortment."
+  },
+  "owner-chicme-womens-clothing-200-units": {
+    "topic": "CHICME women's fashion",
+    "photo": "A vivid fuchsia outfit, a sleeveless red dress and a blue-gray long-sleeve top show the contrast between occasionwear and relaxed separates. The pieces appear both on display forms and in bags. Check whether coordinated pieces are supplied together."
+  },
+  "owner-christmas-clothing-pallet-250-pieces": {
+    "topic": "Christmas apparel pallet",
+    "photo": "Examples include a navy sweater with repeating winter motifs, a dark graphic top and a red-and-green striped knit. The mix of patterns and novelty designs works for a holiday rail or a themed sweater event."
+  },
+  "owner-converse-shoes-50-pair-minimum": {
+    "topic": "Converse shoe assortment",
+    "photo": "The sample styles include printed canvas uppers and light-colored high tops with contrasting rubber edges. The gallery shows shoe boxes and individual pairs. Confirm the split between high and low tops, adult sizes and box condition before ordering."
+  },
+  "owner-costco-mixed-mens-womens-clothing-250-pieces": {
+    "topic": "Costco men's and women's clothing",
+    "photo": "The merchandise is shown folded in rows, with striped fabrics, vivid reds, blues and everyday neutrals. Visible tags and packaging vary across the examples. Check the current balance of men's and women's pieces before dividing the lot between departments."
+  },
+  "owner-endless-rose-english-factory-500-unit-minimum": {
+    "topic": "Endless Rose and English Factory fashion",
+    "photo": "The images show pale floral fabrics, a pink textured piece and a black-and-white patterned garment with decorative buttons. The detail shots give buyers a closer look at surface textures and finishing. Ask which styles are repeated across sizes."
+  },
+  "owner-essentials-fear-of-god-hoodies-100-pieces": {
+    "topic": "Essentials and 1977 sweatshirts",
+    "photo": "The folded samples feature large 1977 numerals and smaller chest lettering on cream, gray and charcoal tops. The selection includes both pullovers and hooded looks. Request garment labels, measurements and documentation for the current stock before advertising branded pieces."
+  },
+  "owner-kids-character-clothing-1000-units": {
+    "topic": "Kids' character clothing",
+    "photo": "The open containers show bright graphic prints, pastel pieces and a blue Marvel design. This is a mixed character assortment, so the proportions of different franchises can change. Check the current age range and garment types before building themed bundles."
+  },
+  "owner-kids-christmas-clothing-pallet-250-units": {
+    "topic": "Kids' Christmas apparel",
+    "photo": "A green character sweatshirt and a red and green plaid dress with a contrasting bow show the range from casual holiday tops to dressier outfits. Ask about toddler and older children's sizing if you plan to offer sibling sets."
+  },
+  "owner-lululemon-mixed-clothing-50-unit-casepack": {
+    "topic": "Lululemon activewear assortment",
+    "photo": "The samples show folded leggings and tops in dark brown, black, rose and pale shades. Several pieces have visible hangtags. Request a breakdown by garment type and size before planning coordinated sets for a studio or activewear shop."
+  },
+  "owner-monrow-revolve-apparel-100-piece-minimum": {
+    "topic": "MONROW and Revolve clothing",
+    "photo": "Gray folded basics, warm rust-colored bottoms and darker separates illustrate the palette. A styled reference shows how trousers and tops can work together. Confirm which pieces are sold as sets and which arrive as individual garments."
+  },
+  "owner-name-brand-mini-perfumes-150-units": {
+    "topic": "Miniature fragrance assortment",
+    "photo": "Rows of small presentation boxes show a mix of narrow, square and decorative packages in pastels and dark colors. For a travel or gifting display, check the volume of each mini and whether individual units come in retail boxes."
+  },
+  "owner-name-brand-sports-clothing-500-units": {
+    "topic": "Branded sports clothing",
+    "photo": "The sample cartons show folded athletic garments in individual bags, including bright red, black, blue and dusty rose pieces. Packaging allows a first look at the colors, while garment labels will give the clearest picture of sizing and fabric."
+  },
+  "owner-nautica-mens-sleepwear-100-two-pack-sets": {
+    "topic": "Nautica fleece lounge pants",
+    "photo": "The bundled examples show red, navy, green and black plaid designs held together with branded bands. The two-pack format makes a ready pairing for a men's sleepwear department. Check set counts separately from the number of individual pants."
+  },
+  "owner-nike-fanatics-sports-apparel-100-unit-minimum": {
+    "topic": "Nike and Fanatics team apparel",
+    "photo": "The examples include a dark Orioles graphic, a blue hooded top, a green NFL neckline and blue team lettering. The mix spans several teams and colors. Ask for the current team list if your shop focuses on a local fan base."
+  },
+  "owner-ohio-state-jackets-hoodies-100-unit-minimum": {
+    "topic": "Ohio State fan clothing",
+    "photo": "Scarlet and gray dominate the sample collection, with block lettering, collegiate emblems and hooded silhouettes. Compare the balance of lightweight tops, jackets and warmer sweatshirts if you are buying for a particular part of the season."
+  },
+  "owner-preloved-lululemon-clothing-100-unit-minimum": {
+    "topic": "Preloved Lululemon activewear",
+    "photo": "The flat lays show cropped tops, sports bras, bright leggings and zip layers. Pink, mustard, lilac and blue patterns sit alongside neutral pieces. Treat each garment as individually graded stock and check seams, stretch and surface wear."
+  },
+  "owner-tom-ford-perfume-50-unit-casepack": {
+    "topic": "Tom Ford fragrance case pack",
+    "photo": "The gallery shows clear and dark glass bottles, pale presentation boxes and deep plum packaging. A photo alone cannot establish the scent, volume or provenance of a bottle. Ask for an itemized fragrance list and sourcing records for this case."
+  },
+  "owner-tommy-hilfiger-jackets-100-unit-minimum": {
+    "topic": "Tommy Hilfiger jackets",
+    "photo": "The examples feature horizontal quilting, a stand collar and color blocking in navy, white and brighter blue. The close-ups show hangtags and small flag details. Compare insulation, sizing and closure types when planning a seasonal outerwear rack."
+  },
+  "owner-womens-evening-gowns-150-unit-casepack": {
+    "topic": "Women's evening gowns",
+    "photo": "The photos show a pale embellished bodice, a white tailored silhouette, a dark dress with a contrasting motif and vivid blue fabric. Details such as neckline, lining and hem length can vary, so ask for measurements for the styles you plan to feature."
+  },
+  "owner-womens-new-shoes-150-pair-minimum": {
+    "topic": "New women's shoes without boxes",
+    "photo": "The floor display shows heels, flats and sandals arranged in pairs, with dark neutrals, pale pinks, metallic finishes and vivid red accents. These shoes are supplied without boxes. Allow space to pair, label and protect embellished styles."
+  },
+  "orotex-2989": {
+    "topic": "Women's swimwear lot 205",
+    "photo": "The pink one-piece illustrates a ruffled, asymmetric neckline. Other images show individually bagged swimwear in bulk containers. The written assortment also lists bikinis, tankinis, swim shorts and cover-ups. Ask how separates are paired and sized."
+  },
+  "orotex-4809": {
+    "topic": "Bulk hooded sweatshirts",
+    "photo": "The examples include a white pullover with dark lettering and bright athletic tops with front logos. Hood shapes, pocket treatments and colors vary. Use the garment measurements below to compare body length and width with your customers' preferred fits.",
+    "order": "The hoodie selection covers sizes Small through 2XL. The sizing guide lists the garment length and chest width in inches, useful for comparing a fitted sweatshirt with an oversized look. For buyers mixing layers, the wider program also lists windbreakers, denim jackets, bombers, fleece, rain jackets and camouflage styles. Confirm which outerwear options are part of the current order."
+  },
+  "orotex-5989": {
+    "topic": "Kids' mixed shorts",
+    "photo": "The illustration shows navy, blue and red shorts alongside folded stacks of contrasting colors. It gives a sense of casual warm-weather styling. Ask for actual garment photos and the waist and length range of the available pieces."
+  },
+  "orotex-6179": {
+    "topic": "Kids' shorts pallet",
+    "photo": "The assortment illustration shows stacks of casual shorts in solid shades and brighter colors. For a pallet order, ask how many pieces repeat in each size and whether the stock is separated by age group or packed as a mixed assortment."
+  },
+  "orotex-6116": {
+    "topic": "CTC mixed fashion pallet",
+    "photo": "A dark sleeveless dress, a blue button-front garment and folded separates in muted green, gray and burgundy appear in the examples. The pallet format gives a buyer several styles to mix across a single boutique floor."
+  },
+  "orotex-5935": {
+    "topic": "CTC wholesale fashion truckload",
+    "photo": "The gallery shows the CTC range through a dark dress, a pale blue collared piece and stacks of folded separates. For a larger distribution order, compare the number of repeat styles and size runs across pallets before allocating them to stores."
+  },
+  "orotex-7022": {
+    "topic": "Loume and Nicole Miller handbags",
+    "photo": "The photos show a compact blue patterned bag, a structured blue shoulder style and a vivid pink handbag with short handles and a long strap. Compare strap lengths, closures and interior compartments when preparing individual accessory listings.",
+    "order": "The supplier lists new Loume and Nicole Miller handbags with their original tags, sold as mixed assortments. Individual styles cannot be selected. The program lists 500 and 1,000-unit pallet options, with Miami pickup and international export available by arrangement. Ask which option the displayed price covers. For multi-pallet orders, request the current packing list and freight dimensions to share with your forwarder."
+  },
+  "orotex-3907": {
+    "topic": "Women's summer fashion lot 303",
+    "photo": "The open cartons show bright florals, striped pieces, graphic prints and strong blocks of yellow, turquoise and red. The variety makes it possible to group pieces by color story for a summer display, depending on the mix received."
+  },
+  "orotex-9266": {
+    "topic": "GPK children's apparel",
+    "photo": "The overhead view shows folded kids' pieces in rows, with pastel colors, graphic lettering, stripes and darker basics. Ask how the current shipment is divided between tops and bottoms and which age groups are most represented."
+  },
+  "orotex-4794": {
+    "topic": "Heavy winter coats and jackets",
+    "photo": "Quilted outerwear in bronze, olive, gray and deep blue illustrates the range of finishes. The examples include high collars and padded panels. Ask about closures, hood styles and lining details for the current cold-weather selection.",
+    "order": "The winter program covers men's and women's outerwear in assorted sizes, including plus sizes. The listed range includes puffer coats, heavier raincoats, plush jackets and fur styles. Check fiber labels before describing a trim or lining. For a winter launch, allow time to unpack the coats, inspect zippers and seams, and hang each size group before the weather changes."
+  },
+  "orotex-5188": {
+    "topic": "Women's fashion truckload 408",
+    "photo": "A light garment with floral detailing and a rust-colored sleeveless print illustrate the occasion and warm-weather looks. The warehouse photo shows the scale of the assortment. This truckload is sold as is, so check the condition breakdown before arranging freight."
+  },
+  "orotex-3103": {
+    "topic": "IRI women's fashion lot 204",
+    "photo": "White frayed shorts and distressed blue jeans illustrate the denim styles in the gallery. A separate image shows the warehouse packing format. This as-is order is offered by the truckload only. Confirm the mix of denim and other garments for your shipment."
+  },
+  "orotex-6182": {
+    "topic": "Iris fashion pallet",
+    "photo": "An open bulk container shows folded pieces in black, pink, lime, turquoise and patterned fabrics. The photo is an overview of the mix. Ask for close-ups of the current garment types, labels and sizing before planning a boutique release.",
+    "order": "The Iris fashion collection mixes everyday and dressier pieces. The listed categories span tops and blouses, casual and evening dresses, denim, trousers, shorts and skirts. Light jackets, activewear and loungewear can round out the assortment. The ratio changes by pallet. If you sell through a boutique, ask whether the current selection leans more toward workwear, casual clothing or evening styles."
+  },
+  "orotex-6002": {
+    "topic": "Iris fashion truckload",
+    "photo": "The sample container shows a blend of vivid colors, printed fabrics and dark neutrals. For a multi-pallet order, check how closely each container follows this mix and whether repeat styles can be divided evenly across several stores.",
+    "order": "The supplier describes a 1,300-piece Iris assortment covering casual and evening dresses, blouses, jeans, trousers, skirts and shorts. Light outerwear, activewear and lounge pieces may also appear. Ask how the example count relates to the current truckload and whether the garments are packed by department or mixed across cartons. This helps each store prepare the right number of rails and display tables."
+  },
+  "orotex-5055": {
+    "topic": "JCP men's winter clothing lot 402",
+    "photo": "The folded examples combine plaid shirts, navy and burgundy pieces, graphic tops and neutral layers. This range suits a men's cold-weather department built around layering. Check which garments are lightweight shirts and which are heavier knits."
+  },
+  "orotex-5079": {
+    "topic": "JCP infant clothing lot 404",
+    "photo": "The gallery shows small printed outfits, striped pieces, graphic tops and soft pastel colors alongside darker garments. Ask for sizes in months and confirm whether matching tops and bottoms are supplied together."
+  },
+  "orotex-5061": {
+    "topic": "JCP women's summer clothing lot 403",
+    "photo": "Bright pink, coral, orange and teal sit beside patterned and neutral separates in the cartons. The mix suggests a range of summer outfits. Check the balance of tops and bottoms before creating coordinated displays."
+  },
+  "orotex-5049": {
+    "topic": "JCP women's winter clothing lot 401",
+    "photo": "The samples include striped fabrics, branded lettering, darker layers and bright accent colors. The folded presentation makes individual fabric weights hard to judge. Ask for the mix of sweaters, tops and outerwear in the available order."
+  },
+  "orotex-9247": {
+    "topic": "LVS classic men's denim",
+    "photo": "A bulk container shows folded jeans in several blue washes with darker and lighter pieces. The classic-fit program suits customers who want familiar silhouettes. Request the waist and inseam distribution to identify complete size runs."
+  },
+  "orotex-9224": {
+    "topic": "LVS special edition jeans",
+    "photo": "The assortment photo shows folded garments with visible tags in a bulk bin. This program is described as a single model from one collection. Confirm the precise style code and available washes before advertising a specific edition."
+  },
+  "orotex-4406": {
+    "topic": "Liverpool women's fashion",
+    "photo": "The samples range from a dark floral top to a pale spotted jacket and bright pink trousers. Together they illustrate the contrast between statement prints and tailored separates. Ask which styles are repeated and which are limited to individual pieces."
+  },
+  "orotex-9102": {
+    "topic": "MCY women's apparel",
+    "photo": "The carton view shows a yellow top, pale prints, denim and dark separates arranged in groups. This variety gives you several ways to present casual outfits. Check the balance of tops, denim and other bottoms for the current shipment."
+  },
+  "orotex-6574": {
+    "topic": "MWH men's branded clothing",
+    "photo": "The open bin shows folded collared shirts and other menswear in pale blue, white, pink, navy and neutral shades. Ask for label and collar photos to distinguish dress shirts from casual styles before planning your men's section."
+  },
+  "orotex-6543": {
+    "topic": "Men's dress pants for export",
+    "photo": "The illustration shows tailored navy trousers and folded pairs in darker and khaki shades. This is a full-load formalwear program. Compare rise, leg opening and finished hem lengths with the measurements expected in your destination market."
+  },
+  "orotex-6552": {
+    "topic": "Mixed men's apparel truckload",
+    "photo": "A printed short-sleeve button-up and light shorts illustrate the casual looks in this program. The image is a styling reference. Ask for the actual ratio of shirts, shorts and trousers before planning seasonal displays."
+  },
+  "orotex-6583": {
+    "topic": "Men's branded dress trousers",
+    "photo": "The photo shows folded trousers in navy, tan, charcoal and lighter neutrals, with tags visible on several pairs. Check the style labels for straight, tapered or relaxed cuts and compare finished inseams across sizes."
+  },
+  "orotex-6526": {
+    "topic": "Wholesale men's neckties",
+    "photo": "Individually wrapped ties appear in solid colors, narrow stripes and small repeating patterns. The display tray shows how the darker designs can be grouped with brighter orange and red pieces. Brand disclosure is restricted for this program.",
+    "order": "The program describes men's neckties from a US department store, supplied as new shelf pulls. Contract terms limit public disclosure of the label. Ask about tie widths, lengths and fabric labels before planning a formalwear display. Solid and patterned ties can be grouped with dress shirts for a shop display or offered in small color-coordinated bundles. Miami is listed as the source location."
+  },
+  "orotex-7008": {
+    "topic": "Mixed family apparel",
+    "photo": "The images combine a bulk clothing container with illustrated examples of children's outfits, printed tops and matching separates. Ask which family departments are represented in the current order and whether coordinated pieces arrive as complete sets."
+  },
+  "orotex-9207": {
+    "topic": "NRD women's clothing",
+    "photo": "The open carton shows folded garments in gray, yellow, orange, purple and black. Some pieces have visible tags. The overhead photo gives a color overview, so ask for individual garment shots to check fit and finishing."
+  },
+  "orotex-4450": {
+    "topic": "Name-brand clothing pallets",
+    "photo": "The assortment includes examples of patterned shirts, folded separates, dark bottoms and a short floral dress. Several pieces show labels. Check which tags must stay attached and whether any resale conditions apply to the brands in the shipment."
+  },
+  "orotex-6559": {
+    "topic": "Men's dress shirt truckload",
+    "photo": "The sample shirts are folded with collars displayed in rows. Pale pink, lilac and blue contrast with darker blue shirts and patterned fabrics. Confirm the collar and sleeve sizes if you supply uniform or officewear customers."
+  },
+  "orotex-5109": {
+    "topic": "Nine West and Tahari women's sportswear",
+    "photo": "Turquoise and lilac drawstring hoodies appear alongside a dark sleeveless top with a cutout neckline. The images illustrate casual layers as well as active separates. Check the current proportion of each label and garment type."
+  },
+  "orotex-5087": {
+    "topic": "Women's summer clothing lot 406",
+    "photo": "The cartons show pink, turquoise, red and cream pieces with florals and black-and-white patterns. The supplier restricts public brand disclosure. Use the available garment photos and measurements to assess the selection for your shop."
+  },
+  "orotex-6110": {
+    "topic": "Papillon fashion pallet",
+    "photo": "The examples show bright solids, black-and-white patterns and floral fabrics arranged side by side. Color and print are easy to compare in the flat lays. Ask for the mix of garment types before planning a coordinated boutique rack."
+  },
+  "orotex-5844": {
+    "topic": "Papillon mixed fashion truckload",
+    "photo": "The assortment views show folded clothing in teal, yellow, rose and darker patterns. Ask how many different styles are packed per pallet and whether sizes repeat across containers if you are splitting a truckload between stores."
+  },
+  "orotex-3090": {
+    "topic": "SHP activewear lot 200",
+    "photo": "Close-ups show pale lavender and gray garments with hanging labels, alongside a larger assortment of dark and patterned pieces. Check the garment labels for fabric composition, care instructions and size before grouping active separates by use."
+  },
+  "orotex-3651": {
+    "topic": "STFX and BJ's men's summer lot 300",
+    "photo": "The photos show blue denim, a salmon-colored collared shirt and lighter folded casual pieces. Look for the mix of patterned tops and solid bottoms when planning a coordinated summer selection.",
+    "order": "The STFX portion can feature emerging labels alongside brands such as Nike, Levi's and Tommy Hilfiger. The BJ's selection may include Calvin Klein, Champion, Hanes and Berkley Jensen. These are examples from the program. The supplier text describes a 1,000-piece mix while the inventory record lists a different count. Ask for the actual packing list before working out the cost per garment."
+  },
+  "orotex-3059": {
+    "topic": "STFX men's fashion lot 203",
+    "photo": "A mix of mint, navy and pink pieces appears alongside checked fabrics and tagged gray trousers. The warehouse view shows how the assortment is grouped. Ask for the current mix of casual and tailored items."
+  },
+  "orotex-3679": {
+    "topic": "STFX women's summer lot 208",
+    "photo": "A blue sleeveless garment and dark button-front piece appear alongside a styled green outfit. These show different silhouettes for a summer collection. Confirm whether matching separates come together and which prints are repeated.",
+    "order": "The supplier describes a 1,000-piece summer configuration with roughly 85% T-shirts. The remaining garments may include dresses, shorts, skirts, joggers and leggings. Confirm the ratio for the available lot, since a tee-heavy assortment needs more folded display space than a dress-heavy collection. The mix and count apply to the example configuration."
+  },
+  "orotex-4050": {
+    "topic": "Men's winter sweaters lot 308",
+    "photo": "The examples include a mustard crew neck, a striped blue-gray knit and a patterned sweater with a contrasting shoulder design. The mix illustrates several ways to layer knitwear over shirts or under outerwear."
+  },
+  "orotex-3636": {
+    "topic": "StchFx and BJ women's knitwear",
+    "photo": "The flat lays show argyle, stripes, textured knits and solid sweaters in berry, purple, gray and pastel shades. Check which pieces are lightweight knits and which are heavier pullovers when buying for colder weather."
+  },
+  "orotex-5576": {
+    "topic": "Oversized sweaters lot 414",
+    "photo": "The examples include a burgundy striped hooded style with drawstrings and a wide-striped pullover in soft mauve and cream. Check the manifest for the listed sizes, then compare actual chest widths and lengths to describe the oversized fit."
+  },
+  "orotex-5561": {
+    "topic": "Regular-fit sweaters lot 413",
+    "photo": "A red knit with crossed straps at the neckline and a broad color-block sweater illustrate two of the designs. Use the manifest to compare styles and sizes with the oversized assortment in lot 414."
+  },
+  "orotex-2996": {
+    "topic": "T & A men's apparel lot 201",
+    "photo": "Grouped garments in bright orange, green, blue and red sit beside darker prints. The packing illustration shows several possible container formats. Confirm which format applies to the current menswear order before scheduling delivery."
+  },
+  "orotex-6104": {
+    "topic": "TGT apparel pallet",
+    "photo": "The overhead views show folded and loose clothing with plaids, stripes, bright pinks and darker basics. A single pallet can be sorted into color groups for small releases. Check how many pieces repeat in each size."
+  },
+  "orotex-5797": {
+    "topic": "TGT apparel truckload",
+    "photo": "The sample displays show multicolored separates, prints and checked fabrics in bulk containers. For a truckload, ask whether each pallet has the same department mix or whether specific styles are concentrated together."
+  },
+  "orotex-3997": {
+    "topic": "Taylor V children's clothing lot 306",
+    "photo": "The examples show children's graphic tees, striped pieces, patterned bottoms and soft pink separates. Ask for the age breakdown and any matching sets to help organize a family-friendly display by size."
+  },
+  "orotex-5978": {
+    "topic": "Women's black jeans truckload",
+    "photo": "A slim dark silhouette and stacked folded jeans illustrate the look of this black denim order. Confirm the actual mix of stretch fabrics, rises and leg openings before advertising a specific cut across the full load.",
+    "order": "The supplier describes a 694-piece black jeans configuration from an American fashion label. The single-color format suits a denim specialist looking to stock several sizes without committing to multiple washes. Compare straight, fitted and relaxed cuts using actual garment measurements. Ask which sizes and total quantities apply to the current shipment."
+  },
+  "orotex-4065": {
+    "topic": "Underwear closeout lot 309",
+    "photo": "The cartons contain a mix of retail packs, labeled undergarments and loose pieces in light and dark colors. Check package integrity and match set components before counting the units you can offer individually."
+  },
+  "orotex-3698": {
+    "topic": "Women's boutique fashion mix",
+    "photo": "The examples show collared shirts, checked fabrics, light prints and pink separates. A styled blouse illustrates how the pieces can be paired with tailored bottoms. Ask which labels and sizes are represented in the current assortment.",
+    "order": "This women's closeout assortment is listed as designer apparel from a name-brand source. The gallery shows dark jeans, pale button-front pieces, patterned shirts and brighter prints. The supplier describes a 1,000-unit pallet. Ask for a current breakdown of garment types, condition and size runs, especially if you are buying for a boutique with a specific customer profile. The photographed outfits are styling examples."
+  },
+  "orotex-6580": {
+    "topic": "Wholesale dress shirt pallets",
+    "photo": "Folded collar displays show pink, lilac, pale blue and patterned shirts, with darker blues stacked together. Compare sleeve and neck measurements across styles if your customers often buy several shirts in the same size."
+  },
+  "orotex-5070": {
+    "topic": "Women's pajama sets lot 405",
+    "photo": "The gallery shows short-sleeve button-front tops with coordinating shorts, contrast piping and a range of colors. Confirm the size of both pieces in each set and check whether any longer sleepwear styles are included."
+  },
+  "orotex-3658": {
+    "topic": "Winter army jackets lot 209",
+    "photo": "The warehouse views show bundled dark and camouflage-patterned jackets. A separate illustration shows a quilted puffer silhouette. Request the current lining, insulation and closure details if your customers need a specific jacket weight.",
+    "order": "The listing title and gallery feature winter jackets, while the supplier's written description refers to sweaters and a 250-piece winter assortment. The supplier also names US Army, Cherokee, Bass and Member Only as examples. Ask for a current itemized list showing jackets, sweaters, sizes and labels before ordering. The photos alone cannot establish how many pieces of either type are included."
+  },
+  "orotex-3008": {
+    "topic": "Women's activewear lot 202",
+    "photo": "Close-ups show neutral gray and dark garments, elastic waistbands, drawstrings and hanging tags. The detail shots illustrate the finishing on individual pieces. Ask for the ratio of tops and bottoms and the available fit range."
+  },
+  "orotex-6172": {
+    "topic": "Women's black denim lot",
+    "photo": "The photo shows a pallet-mounted bulk carton filled with folded black jeans. Individual cuts are difficult to identify from the top view. Request a size sheet and front and back views to compare washes, pocket details and rise.",
+    "order": "The described pallet contains 694 pairs of black jeans from a fashion label. A single-color selection can be divided by waist, rise and leg shape for a denim department. Confirm whether the pairs have uniform or assorted hems and whether the size markings use a numeric or letter scale before preparing individual listings."
+  },
+  "orotex-5970": {
+    "topic": "Women's blue jeans truckload",
+    "photo": "The examples show medium-blue denim with lighter fading, distressed areas and cropped hems. The styling image illustrates a closer fit. Check the actual mix of leg shapes and inseams before dividing the load into collections."
+  },
+  "orotex-6176": {
+    "topic": "Mixed women's shorts",
+    "photo": "A bulk carton holds folded shorts in coral, blue, black and light neutrals. The photograph gives a sense of the color balance. Ask for waistband measurements, lengths and fabric types if your customers favor a particular fit."
+  },
+  "orotex-5983": {
+    "topic": "Women's shorts truckload",
+    "photo": "The reference shows fitted denim shorts and a stack of folded blue washes. It illustrates one look in a mixed program. Confirm how many pieces are denim and how many are other fabrics before planning a summer floor reset."
+  },
+  "orotex-6169": {
+    "topic": "Name-brand women's jeans",
+    "photo": "Different shades of folded denim sit together in the bulk carton, with visible tags on several pairs. Use the label information to separate brand, cut and wash before measuring rise and inseam for individual listings."
+  },
+  "orotex-3938": {
+    "topic": "Women's winter fashion lot 304",
+    "photo": "The flat lays show warm rust and camel colors, neutral layers, dark pieces and brighter accents. The assortment description includes outerwear and knitwear. Ask how much of the load consists of heavier coats versus lighter layering pieces."
+  },
+  "orotex-7429": {
+    "topic": "New hiking boots",
+    "photo": "Black and brown lace-up boots are pictured with raised ankle collars, textured outsoles and contrasting trim. The warehouse photos show stacks of shoe cartons. Check the manufacturer's label for technical features before describing a pair as waterproof or insulated."
+  },
+  "orotex-8161": {
+    "topic": "Fall and winter footwear",
+    "photo": "The open bin shows ankle boots, lace-up styles and darker shoes in brown, tan and black. The selection includes different shaft heights and sole shapes. Ask which sizes and styles are paired, boxed or loose in the available pallet.",
+    "order": "This mixed fall and winter shoe program covers men's, women's and children's footwear. The listed selection includes boots, casual shoes, athletic styles and dressier pairs. The supplier describes the shoes as sorted into pairs, with some original tags still attached. Check which pairs have boxes and ask for the current ratio of boots to lower-profile shoes before allocating display space."
+  },
+  "orotex-8145": {
+    "topic": "Spring and summer footwear",
+    "photo": "The sample bin shows a mix of bright accents, light-colored shoes and darker casual styles. The overhead view makes individual pair counts hard to determine. Ask for the split between open and closed styles before ordering for warm weather.",
+    "order": "The warm-weather assortment can include men's, women's and children's shoes, ranging from casual footwear and sneakers to dress styles and work boots. The supplier describes mostly new paired overstock, sometimes with original tags, and notes that a small share may be customer returns. Inspect the soles, closures and packaging before advertising individual pairs as new."
+  },
+  "orotex-6930": {
+    "topic": "Mixed athletic sneakers",
+    "photo": "The close-ups show lace-up sneakers in gray, black and vivid red with contrasting midsoles. An overhead shot shows several other colors packed together. Confirm the size run and box availability before planning a multi-brand sneaker display."
+  },
+  "owner-new-balance-sneakers-50-pair-assortment": {
+    "topic": "New Balance sneakers",
+    "photo": "The example pairs include a pale low-top with a tonal side logo and a dark sneaker with contrasting white trim. A carton view shows stacked red boxes. Check the current style numbers, widths and adult size mix for this order."
+  },
+  "owner-nautica-mens-shoes-100-pair-lot": {
+    "topic": "Nautica men's shoes",
+    "photo": "Photos show gray and navy athletic silhouettes, white low-tops with contrasting side stripes and a cream pair with tan details. The variety spans sporty and casual looks, with pairs shown in individual boxes."
+  },
+  "owner-tommy-hilfiger-nautica-lacoste-calvin-klein-mens-shoes-100-pairs": {
+    "topic": "Mixed men's designer footwear",
+    "photo": "A dark shoe with a striped side panel and white lace-up styles illustrate the mix of casual and minimalist designs. The box views show multiple pairs together. Ask for a count by label if you need a particular share of the four brands."
+  },
+  "owner-victorias-secret-pink-bras-200-units": {
+    "topic": "Victoria's Secret and PINK bras",
+    "photo": "The photos show red, lavender, navy, black and neutral bras, including smooth cups and small patterned designs. Compare band and cup sizes separately. Ask which styles have padding or underwire before creating fit-specific collections."
+  },
+  "owner-womens-private-label-shoes-pallet-200-pairs": {
+    "topic": "Women's private-label shoes",
+    "photo": "The examples include colorful sneakers, light slip-ons, sandals and low-profile casual shoes displayed on boxes. The pallet view shows stacked footwear cartons. Ask for the style and size range before choosing which pairs to feature together."
+  },
+  "owner-guess-womens-shoes-100-pairs": {
+    "topic": "Guess women's platform sneakers",
+    "photo": "The black low-top has a repeating logo pattern, black laces and a contrasting white platform. A second design pairs a sparkling upper with a metallic gold heel. Cream and taupe runners add a more understated option with layered panels and chunky soles."
+  },
+  "owner-victorias-secret-satin-pajama-sets-100-units": {
+    "topic": "Victoria's Secret satin pajamas",
+    "photo": "The photos show short-sleeve collared shirts, coordinating shorts and contrast piping. Solid pink, pale stripes and lighter shades illustrate the color range. Tags and packaging are visible on several examples. Confirm how the sets are sized and paired."
+  },
+  "owner-alo-yoga-clothing-mixed-mens-womens-100-units": {
+    "topic": "Alo Yoga apparel",
+    "photo": "Gray and black layers, zipped tops and individually wrapped garments appear alongside a styled dark athletic outfit. The neutral palette makes it easy to show how individual tops pair with leggings or trousers. Ask for separate men's and women's size breakdowns."
+  },
+  "owner-love-moschino-handbags-category-a-15-pieces": {
+    "topic": "Love Moschino handbags",
+    "photo": "Examples include a tan bag with a large emblem, a rounded pink backpack with a heart motif and a bright quilted design. The range of shapes makes dimensions, closure style and strap configuration useful details for each individual listing."
+  },
+  "owner-skechers-sneakers-100-pairs-mixed-adult-sizes": {
+    "topic": "Skechers adult sneakers",
+    "photo": "The photos show dark slip-on styles, a gray lace-up with a light sole and a neutral tan sneaker. The box labels can help identify model numbers and widths. Ask which styles make up the current adult size assortment."
+  },
+  "owner-fila-mens-shoes-50-pairs-new-in-box": {
+    "topic": "Fila men's sneakers",
+    "photo": "A royal blue and red lace-up, a red high-top and a dark sneaker with white side stripes show the variety of profiles. Other examples feature multicolored panels. Check which colorways and ankle heights are available in each size."
+  },
+  "owner-skims-clothing-200-units-new-with-tags": {
+    "topic": "SKIMS women's clothing",
+    "photo": "The packaging views show individually bagged garments in pale pink, light gray, white and dark shades. SKIMS lettering is visible on bags and cartons. Ask for the size and style breakdown to distinguish fitted basics from relaxed layers."
+  },
+  "owner-milwaukee-tools-gaylord-20-25-new-in-box": {
+    "topic": "Milwaukee tools in bulk",
+    "photo": "Red retail boxes show cordless tool profiles and accessory packs. The assortment photos include drill and impact tool examples alongside smaller packages. M12 and M18 use different battery platforms, so check model labels and whether batteries and chargers are included with each tool."
+  },
+  "owner-new-era-travis-mathew-mixed-hats-300-units": {
+    "topic": "New Era and Travis Mathew hats",
+    "photo": "The samples include dark and bright caps with embroidered front graphics, contrasting brims and team logos. Some New Era hats have names embroidered on the side. Check fitted sizes and adjustable closures separately when sorting the assortment."
+  },
+  "owner-name-brand-sneakers-pallet-100-pairs": {
+    "topic": "Boxed name-brand sneakers",
+    "photo": "The pallet views show several colors of shoe boxes stacked under clear wrap. A close-up shows dark sneakers with textured uppers and white soles. Ask which models arrive in full size runs and which are individual closeout pairs."
+  },
+  "owner-name-brand-sports-sneakers-gaylord-150-pairs": {
+    "topic": "Sports sneaker closeout",
+    "photo": "Open containers show athletic shoes in dark neutrals, light colors and bright accents. Some pairs are packed together without individual boxes. Review the soles and uppers on arrival and separate any marked pairs before grading stock for resale."
+  },
+  "owner-nfl-nba-mlb-sportswear-250-units": {
+    "topic": "Licensed team sportswear",
+    "photo": "The gallery shows bagged New England graphics and dark team apparel with contrasting logos. Individual packages carry labels that help identify team, size and garment type. Ask for the current league and team distribution if you sell to a regional fan base."
+  }
+}

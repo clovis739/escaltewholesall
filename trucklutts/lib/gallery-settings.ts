@@ -5,7 +5,7 @@
 
 import "server-only";
 import { db } from "./db";
-import { lotImages, type LotImage } from "./lotImages";
+import { storefrontGallery, type LotImage } from "./lotImages";
 
 /**
  * Loads the product's gallery and merges any image descriptions saved by an administrator.
@@ -16,9 +16,9 @@ import { lotImages, type LotImage } from "./lotImages";
  * available.
  */
 export async function editableLotImages(
-  lot: Parameters<typeof lotImages>[0] & { id: string },
+  lot: Parameters<typeof storefrontGallery>[0] & { id: string },
 ): Promise<LotImage[]> {
-  const images = lotImages(lot);
+  const images = storefrontGallery(lot);
   const row = await db.siteSetting.findUnique({ where: { key: `gallery.${lot.id}` } });
   let saved: Record<string, { alt?: string; caption?: string }> = {};
   try {

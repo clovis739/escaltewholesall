@@ -28,6 +28,7 @@ import { getI18n } from "@/i18n/server";
 import { WhatsAppOrder } from "@/components/WhatsAppOrder";
 import { FavoriteButton } from "@/components/FavoriteButton";
 import { ProductReviews } from "@/components/lot/ProductReviews";
+import { lotGuide, lotDetails, buyerQuestion } from "@/lib/lot-copy";
 import { ProductDescription } from "@/components/lot/ProductDescription";
 import { PalletPrice } from "@/components/lot/PalletPrice";
 import { getSession } from "@/lib/auth";
@@ -87,6 +88,8 @@ export default async function LotPage({ params }: Props) {
       : null,
   ]);
   const product = lot.catalogProductId ? getProductById(lot.catalogProductId) : null;
+  const guide = lotGuide(product, lot.description);
+  const details = lotDetails(product, lot.title, lot.units);
   const related = await getRelatedCards(lot.categoryId, lot.id);
   const primary = product
     ? catalog.offers.find((offer) => offer.id === product.primary_offer_id)
@@ -104,7 +107,7 @@ export default async function LotPage({ params }: Props) {
     : [];
   const facts = [
     ["Lot reference", product?.supplier_product_code ?? lot.sku],
-    ["Lot size", product ? typeLabels[product.lot_type] : lot.lotSize],
+    ["Order type", product ? typeLabels[product.lot_type] : lot.lotSize],
     [
       "Pallets",
       lot.palletCount
@@ -113,10 +116,7 @@ export default async function LotPage({ params }: Props) {
           ? count(product.quantities.pallets)
           : "Not specified",
     ],
-    [
-      "Pieces / lot",
-      lot.units ? String(lot.units) : product ? count(product.quantities.items) : "Not specified",
-    ],
+    [details.label, details.quantity ?? (product ? count(product.quantities.items) : "Ask us")],
     [
       "Condition",
       product
@@ -124,17 +124,14 @@ export default async function LotPage({ params }: Props) {
         : (lot.sourceCondition ?? lot.condition),
     ],
     ["Ships from", lot.shipsFrom],
-    ["Retail source", product?.retailer ?? "Mixed / not specified"],
+    ...(product?.retailer ? [["Retail source", product.retailer]] : []),
     ...(product?.program ? [["Program", product.program]] : []),
     ...(product?.pallet_height ? [["Pallet height", product.pallet_height]] : []),
     ...(product?.availability_label ? [["Supplier availability", product.availability_label]] : []),
-    [
-      "Est. original retail",
-      product?.estimated_values.retail_minor
-        ? money(product.estimated_values.retail_minor)
-        : "Not published",
-    ],
-    ...(product?.quantities.minimum_order
+    ...(product?.estimated_values.retail_minor
+      ? [["Estimated retail value", money(product.estimated_values.retail_minor)]]
+      : []),
+    ...(!details.conflict && product?.quantities.minimum_order
       ? [
           [
             "Minimum order",
@@ -148,7 +145,7 @@ export default async function LotPage({ params }: Props) {
     <div className="container-pp py-7 sm:py-10">
       <JsonLd
         data={[
-          catalogProductJsonLd(lot),
+          catalogProductJsonLd(lot, guide?.description),
           breadcrumbJsonLd([
             { name: t("Home"), path: lh("/") },
             { name: t("Inventory"), path: lh("/lots") },
@@ -172,7 +169,7 @@ export default async function LotPage({ params }: Props) {
           <div className="mb-2 flex flex-wrap items-center gap-2">
             {product && !product.condition.codes.length ? (
               <span className="text-xs text-muted">
-                <TranslatedText text={"Condition not specified"} />
+                {t(product.condition.source_text ?? lot.sourceCondition ?? "Ask about condition")}
               </span>
             ) : (
               <ConditionBadge condition={lot.condition} />
@@ -182,10 +179,14 @@ export default async function LotPage({ params }: Props) {
             </span>
           </div>
           <h1 className="font-display text-2xl font-bold leading-tight sm:text-3xl">{lot.title}</h1>
+          {guide && (
+            <p className="mt-3 max-w-2xl text-base leading-relaxed text-muted">{guide.intro}</p>
+          )}
           <p className="mt-2 flex items-center gap-1.5 text-sm text-muted">
             <MapPin aria-hidden className="h-4 w-4" />
-            <TranslatedText text={" Ships from "} />
-            {lot.shipsFrom}
+            {lot.shipsFrom === "Location to be confirmed"
+              ? "Ask us for the shipping origin"
+              : "Ships from " + lot.shipsFrom}
           </p>
         </div>
         <div className="flex flex-wrap gap-2">
@@ -206,11 +207,68 @@ export default async function LotPage({ params }: Props) {
           ))}
         </nav>
       )}
+      <nav
+        aria-label="Product details"
+        className="mb-5 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold text-signal-dark"
+      >
+        <a href="#overview" className="hover:underline">
+          About this product
+        </a>
+        <a href="#description" className="hover:underline">
+          Full description
+        </a>
+        <a href="#lot-facts" className="hover:underline">
+          Lot details
+        </a>
+        <a href="#shipping" className="hover:underline">
+          Shipping
+        </a>
+      </nav>
       <div className="mb-8 w-full">
-        <LotGallery images={await editableLotImages(lot)} />
+        <LotGallery key={lot.id} images={await editableLotImages(lot)} />
       </div>
       <div className="grid grid-cols-1 gap-8 lg:grid-cols-[minmax(0,1fr)_350px]">
         <div className="min-w-0 space-y-7">
+          <section id="overview" className="scroll-mt-36 space-y-3">
+            <h2 className="font-display text-2xl font-bold">About this product</h2>
+            {guide && (
+              <>
+                <h3 className="font-display text-xl font-semibold">{guide.topic}</h3>
+                <p className="leading-relaxed">{guide.use}</p>
+                <h3 className="pt-2 font-semibold">What the photos show</h3>
+                <p className="leading-relaxed">{guide.photo}</p>
+                <p className="text-sm text-muted">
+                  Photos illustrate the assortment. Specific items, colors and packaging can vary by
+                  shipment.
+                </p>
+              </>
+            )}
+            <h2 id="description" className="scroll-mt-36 pt-4 font-display text-2xl font-bold">
+              Full product description
+            </h2>
+            {guide?.order && <p className="leading-relaxed">{guide.order}</p>}
+            <ProductDescription
+              product={product}
+              description={lot.description}
+              t={t}
+              revisedOrder={!!guide?.order}
+            />
+            {guide && product && (
+              <div className="rounded-xl bg-sand p-4 text-sm leading-relaxed">
+                <h3 className="mb-1 font-semibold">Before you order</h3>
+                <p>{buyerQuestion(product)}</p>
+              </div>
+            )}
+            {product?.excluded_contents.length ? (
+              <p className="text-sm text-muted">
+                <TranslatedText text={"Excluded contents: "} />
+                {product.excluded_contents.map((value) => t(value)).join(", ")}.
+              </p>
+            ) : null}
+          </section>
+          <h2 id="lot-facts" className="scroll-mt-36 font-display text-2xl font-bold">
+            Lot details
+          </h2>
           <dl className="grid grid-cols-2 gap-px overflow-hidden rounded-2xl bg-line text-sm sm:grid-cols-3">
             {facts.map(([label, value]) => (
               <div key={label} className="min-w-0 bg-white p-3">
@@ -225,15 +283,28 @@ export default async function LotPage({ params }: Props) {
         <aside className="space-y-4 self-start lg:sticky lg:top-32">
           <div className="card space-y-5 p-5">
             <MarketNotice locale={locale} />
-            {product?.pallet_pricing && <PalletPrice pricing={product.pallet_pricing} lot={lot} />}
+            {details.conflict && (
+              <p className="rounded-xl bg-sand p-3 text-sm leading-relaxed">
+                The listed quantities differ. Please{" "}
+                <Link className="font-semibold underline" href={lh("/contact?lot=" + lot.slug)}>
+                  confirm the count with us
+                </Link>{" "}
+                before ordering.
+              </p>
+            )}
+            {!details.conflict && product?.pallet_pricing && (
+              <PalletPrice pricing={product.pallet_pricing} lot={lot} />
+            )}
             <div>
               {lot.priceCents > 0 ? (
                 <>
                   <p className="label">{t("Price per lot")}</p>
                   <p className="font-display text-3xl font-bold">{money(lot.priceCents)}</p>
-                  <p className="mt-2 text-xs text-muted">
-                    {t("Original price")}: {sourceMoney(lot.priceCents)}
-                  </p>
+                  {locale === "es" && (
+                    <p className="mt-2 text-xs text-muted">
+                      {t("Original price")}: {sourceMoney(lot.priceCents)}
+                    </p>
+                  )}
                 </>
               ) : published?.amount_minor ? (
                 <>
@@ -269,7 +340,8 @@ export default async function LotPage({ params }: Props) {
                   )}
                 </p>
               )}
-              {lot.priceCents > 0 &&
+              {!details.conflict &&
+                lot.priceCents > 0 &&
                 primary &&
                 ["item", "set", "suit", "pallet"].includes(primary.basis) && (
                   <p className="mt-2 text-sm text-muted">
@@ -280,7 +352,8 @@ export default async function LotPage({ params }: Props) {
                     {t(`${primary.basis}s`)}.
                   </p>
                 )}
-              {primary?.amount_minor &&
+              {!details.conflict &&
+              primary?.amount_minor &&
               ["item", "set", "suit", "pallet"].includes(primary.basis) ? (
                 <p className="mt-1 text-sm text-muted">
                   {money(primary.amount_minor)}
@@ -324,9 +397,9 @@ export default async function LotPage({ params }: Props) {
 
             <div className="space-y-2 text-sm text-muted">
               {[
-                "Product-specific information",
-                "Local product photography",
-                "Freight for your destination",
+                "Guest checkout available",
+                "Order confirmation by email",
+                "Ask us about delivery to your ZIP code",
               ].map((item) => (
                 <p key={item} className="flex items-center gap-2">
                   <Check aria-hidden className="h-4 w-4 text-moss" />
@@ -355,7 +428,6 @@ export default async function LotPage({ params }: Props) {
       <div className="mt-10 max-w-4xl space-y-9">
         <nav aria-label={t("Lot sections")} className="flex flex-wrap gap-2">
           {[
-            ["overview", "Overview"],
             ["specifications", "Specifications"],
             ["shipping", "Shipping"],
             ["reviews", "Customer reviews"],
@@ -369,19 +441,9 @@ export default async function LotPage({ params }: Props) {
             </a>
           ))}
         </nav>
-        <section id="overview" className="scroll-mt-36 space-y-3">
-          <h2 className="font-display text-2xl font-bold">{t("About this lot")}</h2>
-          <ProductDescription product={product} description={lot.description} t={t} />
-          {product?.excluded_contents.length ? (
-            <p className="text-sm text-muted">
-              <TranslatedText text={"Excluded contents: "} />
-              {product.excluded_contents.map((value) => t(value)).join(", ")}.
-            </p>
-          ) : null}
-        </section>
         <section id="specifications" className="scroll-mt-36 space-y-4">
           <h2 className="font-display text-2xl font-bold">
-            <TranslatedText text={"Know what you’re sourcing"} />
+            <TranslatedText text={"What to check before delivery"} />
           </h2>
           <div className="grid gap-3 sm:grid-cols-2">
             <div className="card p-5">
@@ -393,7 +455,7 @@ export default async function LotPage({ params }: Props) {
                 {product?.manifests?.length
                   ? t("Review the manifest for published contents and quantities.")
                   : t(
-                      "Published counts are estimates and may vary. An item-level manifest has not been supplied for this listing; ask for current load details.",
+                      "No itemized list is attached. Contact us to check the current assortment and final count.",
                     )}
               </p>
               {product?.manifests?.map((manifest) => (
@@ -414,25 +476,27 @@ export default async function LotPage({ params }: Props) {
                 <TranslatedText text={"Condition and product images"} />
               </h3>
               <p className="mt-2 text-sm leading-relaxed text-muted">
-                {t(product?.condition.source_text ?? "Condition is not specified")}
+                {t(
+                  product?.condition.source_text ??
+                    lot.sourceCondition ??
+                    "Ask us about the current condition",
+                )}
                 <TranslatedText
-                  text={
-                    ". Review the condition and request further load-specific information before committing."
-                  }
+                  text={". Photos show examples. Individual items and packaging may vary."}
                 />
               </p>
             </div>
           </div>
           {product?.supplier_id === "orotex" && (
             <dl className="card divide-y divide-line p-5 text-sm">
-              {Object.entries(product.specification_observations[0]?.fields ?? {}).map(
-                ([label, value]) => (
+              {Object.entries(product.specification_observations[0]?.fields ?? {})
+                .filter(([key, value]) => value && key !== "Wholesale price")
+                .map(([label, value]) => (
                   <div key={label} className="flex flex-wrap justify-between gap-3 py-3">
                     <dt className="font-semibold">{t(label)}</dt>
-                    <dd className="text-muted">{t(value)}</dd>
+                    <dd className="text-muted">{t(value.split(" Which brand?")[0])}</dd>
                   </div>
-                ),
-              )}
+                ))}
             </dl>
           )}
           {product?.quantities.sizes && (
@@ -455,11 +519,11 @@ export default async function LotPage({ params }: Props) {
               </p>
               <p className="mt-2 text-sm leading-relaxed text-muted">
                 {lead
-                  ? `The supplier publishes ${lead.min === lead.max ? lead.min : `${lead.min}–${lead.max}`} business days after payment. Confirm the current dispatch window for your load.`
+                  ? `Allow ${lead.min === lead.max ? lead.min : `${lead.min}–${lead.max}`} business days after payment. Ask us to confirm the dispatch date.`
                   : t("Contact us for the current dispatch window.")}
                 <TranslatedText
                   text={
-                    " Freight, dock access and any collection arrangements depend on your location and selected lot."
+                    " Send your ZIP code and let us know if you need a liftgate or have a loading dock."
                   }
                 />
               </p>

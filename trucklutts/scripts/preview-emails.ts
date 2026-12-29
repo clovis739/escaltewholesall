@@ -13,7 +13,7 @@ import {
   orderDeliveredEmail,
   orderCancelledEmail,
 } from "../lib/email-templates";
-import { cleanProductPhotos } from "../lib/product-photos";
+import { storefrontPhotos } from "../lib/product-photos";
 import { db } from "../lib/db";
 
 async function main() {
@@ -23,7 +23,7 @@ async function main() {
     where: { status: "ACTIVE" },
     select: { title: true, images: true, priceCents: true },
   });
-  const image = cleanProductPhotos(lot?.images)[0];
+  const image = storefrontPhotos(lot?.images)[0];
   const price = lot?.priceCents || 50000;
   const order: OrderNotice = {
     id: "preview-order",

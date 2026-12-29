@@ -23,3 +23,9 @@ export function cleanProductPhotos(images: string | string[] | null | undefined)
     ),
   ];
 }
+
+/** Reverse the first three usable photos without changing the saved upload order. */
+export function storefrontPhotos(images: string | string[] | null | undefined): string[] {
+  const photos = cleanProductPhotos(images);
+  return [...photos.slice(0, 3).reverse(), ...photos.slice(3)];
+}

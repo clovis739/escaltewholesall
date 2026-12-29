@@ -1,3 +1,4 @@
+import { productSections } from "@/lib/product-sections";
 /** Render imported lot sections using the same safe blocks as the site's editable articles. */
 import type { Product } from "@/data/truckloads/types";
 import type { Block } from "@/lib/blocks";
@@ -27,19 +28,24 @@ export function ProductDescription({
   product,
   description,
   t,
+  revisedOrder = false,
 }: {
   product: Product | null;
   description: string;
   t: (text: string) => string;
+  revisedOrder?: boolean;
 }) {
   const useSections =
     product?.detail_blocks?.length &&
     (description === product.description || description === t(product.description));
+  const sections = useSections ? productSections(product.detail_blocks!, revisedOrder) : [];
+  // The page already renders the rewritten order narrative, even when there is no table.
+  if (useSections && revisedOrder && !sections.length) return null;
   return (
     <Blocks
       blocks={
-        useSections
-          ? product.detail_blocks!.map((block) => translateBlock(block, t))
+        sections.length
+          ? sections.map((block) => translateBlock(block, t))
           : description
               .split(/\n\s*\n/)
               .filter(Boolean)

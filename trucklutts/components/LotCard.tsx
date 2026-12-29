@@ -7,6 +7,7 @@ import { TranslatedText } from "@/components/TranslatedText";
 import Link from "next/link";
 import { getProductById, catalog } from "@/data/truckloads";
 import { AppImage } from "@/components/ui/AppImage";
+import { lotDetails } from "@/lib/lot-copy";
 import { lotCover } from "@/lib/lotImages";
 import { getI18n } from "@/i18n/server";
 import { CardAddToCart } from "./lot/CardAddToCart";
@@ -65,6 +66,7 @@ export type LotCardData = {
 export async function LotCard({ lot, priority = false }: { lot: LotCardData; priority?: boolean }) {
   const { t, lh, money } = await getI18n();
   const product = lot.catalogProductId ? getProductById(lot.catalogProductId) : null;
+  const details = lotDetails(product, lot.title, lot.units);
   const cover = lot.images?.trim() ? lotCover(lot) : null;
   const soldOut = lot.status !== "ACTIVE" || lot.available === 0;
   const href = lh(`/lots/${lot.slug}`);
@@ -82,7 +84,7 @@ export async function LotCard({ lot, priority = false }: { lot: LotCardData; pri
       "Pallet count",
       lot.palletCount || (product ? quantity(product.quantities.pallets) : "Not specified"),
     ],
-    ["Pieces / lot", lot.units || (product ? quantity(product.quantities.items) : "Not specified")],
+    [details.label, details.quantity ?? (product ? quantity(product.quantities.items) : "Ask us")],
   ];
   const icons = [Truck, Layers, Boxes];
   const published = product
@@ -193,10 +195,12 @@ export async function LotCard({ lot, priority = false }: { lot: LotCardData; pri
             href={href}
             className="inline-flex min-h-11 items-center gap-1.5 rounded-xl bg-ink px-3 text-xs font-semibold text-white hover:bg-signal"
           >
-            {t("View details")} <ArrowRight aria-hidden className="h-3.5 w-3.5" />
+            {t("Explore lot")} <ArrowRight aria-hidden className="h-3.5 w-3.5" />
           </Link>
         </div>
-        {product?.pallet_pricing && <PalletPrice pricing={product.pallet_pricing} lot={lot} />}
+        {!details.conflict && product?.pallet_pricing && (
+          <PalletPrice pricing={product.pallet_pricing} lot={lot} />
+        )}
         <div data-order-actions className="space-y-2">
           <WhatsAppOrder
             compact

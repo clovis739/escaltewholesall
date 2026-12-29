@@ -27,7 +27,7 @@
 import { FLAT_SHIPPING_CENTS, HANDLING_DAYS, TRANSIT_DAYS } from "./shipping-policy";
 import type { Metadata } from "next";
 import { CONDITIONS, LOT_SIZES } from "@/lib/format";
-import { parseImages } from "@/lib/lotImages";
+import { storefrontPhotos } from "@/lib/product-photos";
 import { resolveImageRef } from "@/lib/imageRef";
 import { photoSrc } from "@/content/photos";
 import { rebrandText, type BusinessSettings, type SeoSettings } from "@/lib/settings-schema";
@@ -717,7 +717,7 @@ export function merchantReturnPolicyJsonLd(): Json {
 export function productJsonLd(lot: LotForSchema, sellerName = SITE_NAME): Json | null {
   const url = absoluteUrl(`/lots/${lot.slug}`);
   // Only real uploaded photos describe the product. Stock photos are illustrative, so they're left out.
-  const images = parseImages(lot.images).flatMap((src) => {
+  const images = storefrontPhotos(lot.images).flatMap((src) => {
     try {
       if (!/^(https?:\/\/|\/(?!\/))/.test(src)) return [];
       const image = new URL(absoluteUrl(src));

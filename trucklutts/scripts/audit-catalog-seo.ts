@@ -1,5 +1,9 @@
+import { getProductById } from "../data/truckloads";
+import { lotGuide, lotDetails } from "../lib/lot-copy";
+import { productSections } from "../lib/product-sections";
 import assert from "node:assert/strict";
 import { existsSync } from "node:fs";
+import { cleanProductPhotos, storefrontPhotos } from "../lib/product-photos";
 import { PrismaClient } from "@prisma/client";
 import { listingSeo, catalogProductJsonLd } from "../lib/catalog-seo";
 import { PAGE_SEO, SEO_ORIGIN } from "../content/page-seo";
@@ -10,6 +14,8 @@ async function audit() {
   const titles = new Set<string>();
   const descriptions = new Set<string>();
   let photos = 0;
+  const photoNotes = new Set<string>();
+  let countsToConfirm = 0;
   function check(title: string, description: string) {
     assert(title.trim() && !titles.has(title), title);
     assert(
@@ -24,7 +30,31 @@ async function audit() {
   for (const lot of lots) {
     const { title, description, images } = listingSeo(lot);
     check(title, description);
-    const data = catalogProductJsonLd(lot);
+    const product = lot.catalogProductId ? getProductById(lot.catalogProductId) : null;
+    const guide = lotGuide(product, lot.description);
+    if (product && product.description === lot.description) {
+      assert(guide?.intro && guide.use && guide.photo, lot.slug);
+      assert(!photoNotes.has(guide.photo), lot.slug);
+      photoNotes.add(guide.photo);
+      assert.equal(lotGuide(product, "An edited product description"), null);
+      const original = product.detail_blocks ?? [];
+      const sections = productSections(original, !!guide.order);
+      assert(
+        guide.order || sections.some((b) => b.type === "paragraph" && b.text.length > 40),
+        lot.slug,
+      );
+      assert.equal(
+        sections.filter((b) => b.type === "table").length,
+        original.filter((b) => b.type === "table").length,
+      );
+      assert(
+        sections.filter((b) => b.type === "list").length >=
+          original.filter((b) => b.type === "list").length,
+      );
+      if (lotDetails(product, lot.title, lot.units).conflict) countsToConfirm++;
+    }
+    const data = catalogProductJsonLd(lot, guide?.description);
+    if (guide) assert(data.description.includes(guide.photo), lot.slug);
     assert.equal(data.url, SEO_ORIGIN + "/lots/" + lot.slug);
     assert.equal(
       data.offers?.price,
@@ -37,6 +67,13 @@ async function audit() {
         "https://schema.org/OutOfStock",
       );
     assert(images.length, lot.slug);
+    const saved = cleanProductPhotos(lot.images);
+    const cover = saved[Math.min(2, saved.length - 1)];
+    const gallery = storefrontPhotos(lot.images);
+    assert.equal(gallery[0], cover, lot.slug);
+    assert.deepEqual(gallery.slice(3), saved.slice(3));
+    assert.deepEqual([...gallery].sort(), [...saved].sort());
+    assert.equal(images[0], new URL(cover, SEO_ORIGIN).href);
     assert.deepEqual(images, data.image);
     for (const image of images) {
       const url = new URL(image);
@@ -48,6 +85,8 @@ async function audit() {
   }
   console.log({
     lots: lots.length,
+    photoNotes: photoNotes.size,
+    countsToConfirm,
     uniqueTitles: titles.size,
     uniqueDescriptions: descriptions.size,
     photos,

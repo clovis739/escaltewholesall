@@ -12,7 +12,7 @@ import "server-only";
 import { money as formatMoney } from "@/lib/format";
 import { emailConfigured, sendEmail, validEmail } from "@/lib/email";
 import { db } from "@/lib/db";
-import { cleanProductPhotos } from "@/lib/product-photos";
+import { storefrontPhotos } from "@/lib/product-photos";
 import { ORDER_STATUS_LABEL, paymentLabel } from "@/lib/commerce";
 import {
   BRAND,
@@ -392,7 +392,7 @@ export async function notifyCreatedOrder(orderId: string) {
       const lang = await getUserLocale();
       // Resolve current product photos to public absolute URLs; order titles/prices stay snapshots.
       const items = order.items.map(({ lot, ...item }) => {
-        const photo = cleanProductPhotos(lot.images)[0];
+        const photo = storefrontPhotos(lot.images)[0];
         let imageUrl: string | undefined;
         try {
           if (photo) {

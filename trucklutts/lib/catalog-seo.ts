@@ -1,10 +1,14 @@
+import { lotGuide } from "./lot-copy";
+import { getProductById } from "@/data/truckloads";
 import type { Lot } from "@prisma/client";
 import { SEO_ORIGIN } from "@/content/page-seo";
-import { cleanProductPhotos } from "./product-photos";
+import { storefrontPhotos } from "./product-photos";
 import { LOT_SIZES, purchasePrice } from "./format";
 
 type Listing = Pick<
   Lot,
+  | "description"
+  | "catalogProductId"
   | "title"
   | "slug"
   | "sku"
@@ -35,6 +39,10 @@ export function listingSeo(lot: Listing) {
       : name;
   const title = place && label.length + place.length <= 59 ? label + " - " + place : label;
   const price = purchasePrice(lot);
+  const guide = lotGuide(
+    lot.catalogProductId ? getProductById(lot.catalogProductId) : null,
+    lot.description,
+  );
   const details = [
     label.replace(/[. ]+$/, "") + ".",
     lot.available === 0 || lot.status === "SOLD_OUT"
@@ -42,11 +50,15 @@ export function listingSeo(lot: Listing) {
       : price
         ? usd.format(price / 100) + " per lot."
         : "",
+    guide?.photo.split(/(?<=\.) /)[0] ?? "",
+    guide?.intro ?? "",
     place ? "Ships from " + place + "." : "",
     lot.sourceCondition && !/confirm|not specified/i.test(lot.sourceCondition)
       ? "Condition: " + lot.sourceCondition.replace(/[. ]+$/, "") + "."
       : "",
-    "Review photos and lot details at Escalate Wholesale.",
+    guide
+      ? "View " + guide.topic + " in detail."
+      : "Review photos and lot details at Escalate Wholesale.",
   ];
   let description = details[0];
   for (const part of details.slice(1)) {
@@ -55,14 +67,17 @@ export function listingSeo(lot: Listing) {
   return {
     title,
     description,
-    images: cleanProductPhotos(lot.images)
+    images: storefrontPhotos(lot.images)
       .filter((src) => /^(?:https:\/\/|\/(?!\/))/.test(src))
       .map((src) => new URL(src, SEO_ORIGIN).href),
   };
 }
 
 // Use the same editable lot as the cart, including manually added inventory.
-export function catalogProductJsonLd(lot: Listing & { category: { name: string } }) {
+export function catalogProductJsonLd(
+  lot: Listing & { category: { name: string } },
+  fullDescription?: string,
+) {
   const url = SEO_ORIGIN + "/lots/" + lot.slug;
   const { description, images } = listingSeo(lot);
   const priced =
@@ -74,7 +89,7 @@ export function catalogProductJsonLd(lot: Listing & { category: { name: string }
     url,
     mainEntityOfPage: url,
     name: lot.title,
-    description,
+    description: fullDescription ?? description,
     sku: lot.sku,
     category: lot.category.name,
     image: images.length ? images : undefined,

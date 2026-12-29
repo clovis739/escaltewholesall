@@ -7,7 +7,7 @@
 // Lot photos: real uploads when the lot has them, otherwise a category stock photo that the UI labels as such.
 import { projectImageUrl } from "./project-image-cdn";
 import { CATEGORY_POOLS, LOT_TOPICS, PHOTOS, photoSrc, type StockPhoto } from "@/content/photos";
-import { cleanProductPhotos } from "./product-photos";
+import { cleanProductPhotos, storefrontPhotos } from "./product-photos";
 import catalog from "@/data/truckloads/catalog.json";
 import { ownerProducts } from "@/data/owner-products";
 import { orotexProducts } from "./orotex-catalog";
@@ -102,8 +102,8 @@ function uploadAlt(title: string, i: number, n: number) {
 /**
  * All photos for a lot's gallery. Stock photos are cropped by the CDN to `ratio` (width / height).
  */
-export function lotImages(lot: LotLike, width = 1200, ratio = 16 / 10): LotImage[] {
-  const real = parseImages(lot.images);
+export function storefrontGallery(lot: LotLike, width = 1200, ratio = 16 / 10): LotImage[] {
+  const real = storefrontPhotos(lot.images);
   if (real.length)
     return real.map((src, i) => {
       const image = photoDetails.get(src);
@@ -135,5 +135,5 @@ export function lotImages(lot: LotLike, width = 1200, ratio = 16 / 10): LotImage
  * Cover photo for cards, cart and checkout thumbnails.
  */
 export function lotCover(lot: LotLike, width = 640, ratio = 16 / 10): LotImage {
-  return lotImages(lot, width, ratio)[0];
+  return storefrontGallery(lot, width, ratio)[0];
 }

@@ -6,6 +6,8 @@
 import { SEO_ORIGIN } from "@/content/page-seo";
 import { db } from "@/lib/db";
 import { getSetting } from "@/lib/settings";
+import { getProductById } from "@/data/truckloads";
+import { lotGuide } from "@/lib/lot-copy";
 import { buildMerchantFeed } from "@/lib/merchant-feed";
 
 /**
@@ -27,7 +29,17 @@ export async function GET() {
     }),
     getSetting("business"),
   ]);
-  const feed = buildMerchantFeed(lots, base, business.name);
+  const feed = buildMerchantFeed(
+    lots.map((lot) => {
+      const product = lot.catalogProductId ? getProductById(lot.catalogProductId) : null;
+      return {
+        ...lot,
+        description: lotGuide(product, lot.description)?.description ?? lot.description,
+      };
+    }),
+    base,
+    business.name,
+  );
   return new Response(feed.body, {
     headers: {
       "Content-Type": "application/xml; charset=utf-8",

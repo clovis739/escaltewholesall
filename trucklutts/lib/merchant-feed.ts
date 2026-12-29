@@ -4,7 +4,7 @@
  */
 import type { Lot } from "@prisma/client";
 import { purchasePrice, CONDITIONS, LOT_SIZES } from "./format";
-import { cleanProductPhotos } from "./product-photos";
+import { storefrontPhotos } from "./product-photos";
 import { projectImageUrl } from "./project-image-cdn";
 
 type MerchantLot = Pick<
@@ -74,7 +74,7 @@ export function buildMerchantFeed(
     const price = purchasePrice(lot);
     const photos = [
       ...new Set(
-        cleanProductPhotos(lot.images)
+        storefrontPhotos(lot.images)
           .map((p) => photoUrl(p, base))
           .filter((p): p is string => !!p),
       ),

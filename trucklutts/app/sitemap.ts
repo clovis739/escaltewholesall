@@ -5,7 +5,7 @@
 
 import type { MetadataRoute } from "next";
 import { isLotPhotoUrl } from "@/lib/mediaUrls";
-import { cleanProductPhotos } from "@/lib/product-photos";
+import { storefrontPhotos } from "@/lib/product-photos";
 import type { Prisma } from "@prisma/client";
 import { db } from "@/lib/db";
 import { cachedPublic } from "@/lib/public-cache";
@@ -79,7 +79,7 @@ const later = (a: Date, b?: Date | null) => (b && b > a ? b : a);
  * Assigned product photos only (stock/fallback photos are never listed).
  */
 const uploadedPhotos = (images: string, base: string) =>
-  cleanProductPhotos(images)
+  storefrontPhotos(images)
     .filter((s) => isLotPhotoUrl(s) || s.startsWith("/images/products/"))
     .map((s) => (s.startsWith("/") ? `${base}${s}` : s));
 
