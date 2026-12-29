@@ -18,7 +18,7 @@ const db = new PrismaClient();
 async function main() {
   let imageCount = 0;
   let pricedCount = 0;
-  const store = await db.seller.findUniqueOrThrow({ where: { slug: "novastock" } });
+  const store = await db.seller.findUniqueOrThrow({ where: { slug: "escalatewholesale" } });
   const preferred = [
     "export",
     "paper-diapers",

@@ -1,6 +1,6 @@
 # Mexico storefront
 
-New visitors use English with original **USD** prices. Selecting **Español (México) · MXN** switches the content to Mexican Spanish (`es-MX`) and prices to estimated pesos. Switching back restores English/USD. The selection is remembered in `novastock_locale`; the previous automatically assigned Spanish cookie is ignored. Product names, original supplier descriptions, photographs and published U.S. origins remain attached to their original catalog records.
+New visitors use English with original **USD** prices. Selecting **Español (México) · MXN** switches the content to Mexican Spanish (`es-MX`) and prices to estimated pesos. Switching back restores English/USD. The selection is remembered in `escalatewholesale_locale`; the previous automatically assigned Spanish cookie is ignored. Product names, original supplier descriptions, photographs and published U.S. origins remain attached to their original catalog records.
 
 ## Currency
 

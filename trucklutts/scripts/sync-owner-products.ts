@@ -39,7 +39,7 @@ async function main() {
     }
   }
 
-  const seller = await db.seller.findUniqueOrThrow({ where: { slug: "novastock" } });
+  const seller = await db.seller.findUniqueOrThrow({ where: { slug: "escalatewholesale" } });
   await db.$transaction(
     async (tx) => {
       for (const product of ownerProducts) {

@@ -25,7 +25,7 @@ import { LOCALE_TAG } from "@/i18n/config";
 import { getBrandLogo } from "@/lib/brand";
 import { gaMeasurementId } from "@/lib/analytics";
 import { SITE_NAME, siteMetadata } from "@/lib/seo";
-import { requestSiteUrl } from "@/lib/site-url";
+import { SEO_ORIGIN } from "@/content/page-seo";
 import { getSetting, getSettings } from "@/lib/settings";
 import "./globals.css";
 import { CATALOG_PREVIEW } from "@/lib/catalog-preview";
@@ -49,9 +49,7 @@ const grotesk = localFont({
  */
 export async function generateMetadata(): Promise<Metadata> {
   const [{ seo, business }, { t }] = await Promise.all([getSettings(), getI18n()]);
-  const metadata = siteMetadata(seo, business.name || SITE_NAME, await requestSiteUrl(), (x) =>
-    t(x),
-  );
+  const metadata = siteMetadata(seo, business.name || SITE_NAME, SEO_ORIGIN, (x) => t(x));
   return CATALOG_PREVIEW ? { ...metadata, robots: { index: false, follow: false } } : metadata;
 }
 

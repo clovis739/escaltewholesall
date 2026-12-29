@@ -66,7 +66,7 @@ metadata. Normalized fields never substitute an inferred brand, invented stock o
   translated URLs are not counted as additional inventory.
 
 The supplier's sales/warehouse/contact text in raw evidence describes Orotex. It has not been
-adopted as NovaStock's policies, contact details, stock, brand authorization or delivery promises.
+adopted as Escalate's policies, contact details, stock, brand authorization or delivery promises.
 
 ## Reproduce
 

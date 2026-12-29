@@ -19,7 +19,7 @@ export const getStore = cache(async () => {
       where: { user: { role: "ADMIN" } },
       orderBy: { createdAt: "asc" },
     })) ?? (await db.seller.findFirst({ orderBy: { createdAt: "asc" } }));
-  if (store) return { ...store, name: store.name.replace(/\bNovaStock\b/g, "Escalate") };
+  if (store) return store;
   // First run with an empty database: create the store record.
   return db.seller.create({
     data: {

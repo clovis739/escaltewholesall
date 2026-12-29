@@ -18,7 +18,7 @@ Programs with location, manifest, order-size or configuration-dependent pricing 
 
 ## Card layout
 
-The shared `LotCard` follows the reference's 4:3 photo, availability badge, retailer label, prominent title, program subtitle, compact facts grid, description preview and price/details footer. Forest-green surfaces and mint accents preserve NovaStock's palette. Cart buttons remain available on priced lots. Illustration/lifestyle covers carry a visible label. Links and buttons retain native keyboard access and visible focus states.
+The shared `LotCard` follows the reference's 4:3 photo, availability badge, retailer label, prominent title, program subtitle, compact facts grid, description preview and price/details footer. Forest-green surfaces and mint accents preserve Escalate's palette. Cart buttons remain available on priced lots. Illustration/lifestyle covers carry a visible label. Links and buttons retain native keyboard access and visible focus states.
 
 ## Refresh and verify
 

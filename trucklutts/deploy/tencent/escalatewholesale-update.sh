@@ -1,26 +1,26 @@
 #!/usr/bin/env bash
-# NovaStock release script for the Tencent Lighthouse server.
+# Escalate release script for the Tencent Lighthouse server.
 #
-# Installed as /usr/local/bin/novastock-update and run as the forced command of the GitHub Actions
+# Installed as /usr/local/bin/escalatewholesale-update and run as the forced command of the GitHub Actions
 # deploy key, so that key can do nothing except deliver a release. It reads a .tar.gz of the
 # repository from standard input, builds it beside the running site, swaps it in, and rolls back
 # automatically when the new build does not answer. The peptides site and Nginx are never touched.
 set -euo pipefail
 
-APP=/var/www/novastock
-NEXT=/var/www/novastock-next
-PREV=/var/www/novastock-prev
-SHARED=/var/lib/novastock
-ENV_FILE=/etc/novastock/novastock.env
+APP=/var/www/escalatewholesale
+NEXT=/var/www/escalatewholesale-next
+PREV=/var/www/escalatewholesale-prev
+SHARED=/var/lib/escalatewholesale
+ENV_FILE=/etc/escalatewholesale/escalatewholesale.env
 DOMAIN=escalatewholesale.com
 PORT=3002
 NODE_BIN=/usr/local/lighthouse/softwares/nodejs/node/bin
 export PATH="$NODE_BIN:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
 
-log() { printf '[novastock-update] %s\n' "$*"; }
+log() { printf '[escalatewholesale-update] %s\n' "$*"; }
 
 # One deploy at a time; a second push waits in GitHub's queue instead of racing this one.
-exec 9>/run/lock/novastock-deploy.lock
+exec 9>/run/lock/escalatewholesale-deploy.lock
 flock -n 9 || { log "Another deploy is already running."; exit 75; }
 
 # The workflow sends "deploy <commit sha>". Accept nothing else from the SSH command line.
@@ -78,23 +78,23 @@ systemd-run --scope --quiet -p MemoryMax=1200M -p CPUQuota=100% \
   NEXT_BUILD_CPUS=1 NODE_OPTIONS=--max-old-space-size=768 NEXT_TELEMETRY_DISABLED=1 \
   bash -c 'npm ci --no-audit --no-fund && node --env-file=.env scripts/netlify-build.mjs'
 
-chown -R novastock:novastock "$NEXT" "$SHARED"
+chown -R escalatewholesale:escalatewholesale "$NEXT" "$SHARED"
 
 log "Switching to the new release"
-systemctl stop novastock
+systemctl stop escalatewholesale
 rm -rf "$PREV"
 if [ -d "$APP" ]; then mv "$APP" "$PREV"; fi
 mv "$NEXT" "$APP"
-systemctl start novastock
+systemctl start escalatewholesale
 
 if ! wait_healthy; then
   log "New release did not answer on port $PORT. Rolling back."
-  journalctl -u novastock -n 40 --no-pager || true
-  systemctl stop novastock
+  journalctl -u escalatewholesale -n 40 --no-pager || true
+  systemctl stop escalatewholesale
   rm -rf "$NEXT"
   mv "$APP" "$NEXT"
   if [ -d "$PREV" ]; then mv "$PREV" "$APP"; fi
-  systemctl start novastock
+  systemctl start escalatewholesale
   wait_healthy && log "Previous release restored." || log "Previous release is not answering either."
   exit 1
 fi

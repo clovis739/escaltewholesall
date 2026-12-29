@@ -13,7 +13,7 @@ export type Locale = (typeof LOCALES)[number];
 export const DEFAULT_LOCALE: Locale = "en";
 // English is the default. Spanish is remembered only after the visitor picks it in the language
 // switcher; the cookie was renamed so preferences set just by opening a /es link are forgotten.
-export const LOCALE_COOKIE = "novastock_lang";
+export const LOCALE_COOKIE = "escalatewholesale_lang";
 export const LOCALE_HEADER = "x-locale";
 export const LOCALE_LABEL: Record<Locale, string> = {
   en: "English · USD",

@@ -31,7 +31,7 @@ import { parseImages } from "@/lib/lotImages";
 import { resolveImageRef } from "@/lib/imageRef";
 import { photoSrc } from "@/content/photos";
 import { rebrandText, type BusinessSettings, type SeoSettings } from "@/lib/settings-schema";
-import { PAGE_SEO, BRAND_DESCRIPTION } from "@/content/page-seo";
+import { PAGE_SEO, BRAND_DESCRIPTION, SEO_ORIGIN } from "@/content/page-seo";
 
 export { JsonLd } from "@/components/JsonLd";
 
@@ -99,19 +99,19 @@ export function siteUrl() {
  */
 export function absoluteUrl(path = "/") {
   if (/^https?:\/\//i.test(path)) return path;
-  return `${siteUrl()}${path.startsWith("/") ? "" : "/"}${path}`;
+  return `${SEO_ORIGIN}${path.startsWith("/") ? "" : "/"}${path}`;
 }
 
 /**
  * Builds the org id part of the seo interface. The caller supplies its current data and options;
  * this function returns the content and controls displayed for that section.
  */
-const ORG_ID = () => `${siteUrl()}/#organization`;
+const ORG_ID = () => `${SEO_ORIGIN}/#organization`;
 /**
  * Builds the website id part of the seo interface. The caller supplies its current data and
  * options; this function returns the content and controls displayed for that section.
  */
-const WEBSITE_ID = () => `${siteUrl()}/#website`;
+const WEBSITE_ID = () => `${SEO_ORIGIN}/#website`;
 
 /**
  * Provides the env step used by seo.
@@ -143,6 +143,7 @@ export async function pageMetadata({
   title,
   description,
   path,
+  image,
   imageAlt,
   type = "website",
   noIndex = false,
@@ -178,7 +179,7 @@ export async function pageMetadata({
    */
   page?: number;
 }): Promise<Metadata> {
-  const editorial = PAGE_SEO[path];
+  const editorial = path === "/" ? undefined : PAGE_SEO[path];
   if (editorial) {
     title = editorial.title;
     description = editorial.description;
@@ -192,31 +193,34 @@ export async function pageMetadata({
   title = t(rebrandText(title, brand));
   description = description ? t(rebrandText(description, brand)) : description;
   if (imageAlt) imageAlt = t(rebrandText(imageAlt, brand));
+  const socialPath = path;
   const pageQuery = page > 1 ? `?page=${page}` : "";
   if (pageQuery) title = `${title} – Page ${page}`;
   path = `${path}${pageQuery}`;
-  const desc = description ? trimDescription(description) : undefined;
-  // The brand suffix (" · Pallet Liquidation-US", 24 characters) only fits short titles. Past ~65 characters
+  const desc = trimDescription(description || BRAND_DESCRIPTION);
   // Google cuts the title off, so long titles go out on their own and Google shows the site name separately.
   const withBrand = `${title} · ${brand}`;
   const dropBrand = !absoluteTitle && !title.includes(brand) && withBrand.length > 65;
   const fullTitle = absoluteTitle || dropBrand || title.includes(brand) ? title : withBrand;
-  const img = {
-    url: `/social?path=${encodeURIComponent(path)}`,
-    width: 1200,
-    height: 630,
-    alt: imageAlt ?? fullTitle,
-  };
+  const img =
+    image && /^(?:https:\/\/|\/(?!\/))/.test(image)
+      ? { url: absoluteUrl(image), alt: imageAlt ?? fullTitle }
+      : {
+          url: absoluteUrl(`/social?path=${encodeURIComponent(socialPath)}`),
+          width: 1200,
+          height: 630,
+          alt: imageAlt ?? fullTitle,
+        };
   return {
     // A title that already names the brand goes out as-is; the layout template would repeat it
     // ("About Escalate Wholesale | Escalate Wholesale").
     title: absoluteTitle || dropBrand || title.includes(brand) ? { absolute: title } : title,
     description: desc,
-    alternates: { canonical: path },
+    alternates: { canonical: absoluteUrl(path) },
     openGraph: {
       siteName: brand,
       locale: "en_US",
-      url: path,
+      url: absoluteUrl(path),
       title: fullTitle,
       description: desc,
       images: [img],
@@ -263,7 +267,7 @@ export function ogImageUrl(ref: string | null | undefined) {
 export function siteMetadata(
   seo: SeoSettings,
   brand = SITE_NAME,
-  base = siteUrl(),
+  base = SEO_ORIGIN,
   t: (text: string) => string = (x) => x,
 ): Metadata {
   /**
@@ -276,7 +280,7 @@ export function siteMetadata(
   const custom = image !== DEFAULT_OG_IMAGE;
   const description = seo.defaultDescription || undefined;
   // Shorter share text for social cards (falls back to the meta description).
-  const shareDescription = t(BRAND_DESCRIPTION);
+  const shareDescription = description || t(BRAND_DESCRIPTION);
   const ogImage = custom
     ? { url: image, width: 1200, height: 630, alt: title }
     : {
@@ -292,19 +296,6 @@ export function siteMetadata(
     applicationName: brand,
     title: { default: title, template },
     description,
-    keywords: [
-      "liquidation pallets",
-      "wholesale liquidation",
-      "liquidation pallets for sale",
-      "customer returns pallets",
-      "overstock pallets",
-      "truckload liquidation",
-      "wholesale truckloads",
-      "amazon return pallets",
-      "case packs",
-      "bin store inventory",
-      "liquidation pallets Los Angeles",
-    ],
     authors: [{ name: brand, url: base }],
     creator: brand,
     publisher: brand,
@@ -318,7 +309,6 @@ export function siteMetadata(
       ],
       apple: [{ url: "/apple-icon.png", sizes: "180x180", type: "image/png" }],
     },
-    alternates: { canonical: "/" },
     formatDetection: { telephone: false, email: false, address: false },
     robots: {
       index: true,
@@ -584,21 +574,17 @@ export function organizationJsonLd(store: StoreLike, business?: OrgBusiness): Js
   const physical = Boolean(street && address);
   return {
     "@context": "https://schema.org",
-    "@type": physical ? ["OnlineStore", "WholesaleStore"] : "OnlineStore",
+    "@type": physical && store.pickup ? ["OnlineStore", "Store"] : "OnlineStore",
     "@id": ORG_ID(),
     name: store.name,
-    url: `${siteUrl()}/`,
+    url: `${SEO_ORIGIN}/`,
     logo: { "@type": "ImageObject", url: absoluteUrl(LOGO_PATH), width: 512, height: 512 },
     image: [...photos, absoluteUrl(LOGO_PATH)],
-    description: store.bio,
+    description: BRAND_DESCRIPTION,
     slogan: SITE_TAGLINE,
     // What the business sells and who it serves: entity facts that Google's Knowledge Graph and AI
     // assistants use to decide when to recommend the site.
     knowsAbout: ORG_TOPICS,
-    areaServed: [
-      { "@type": "Country", name: "United States" },
-      { "@type": "Country", name: "Mexico" },
-    ],
     address,
     hasMap: physical && business?.googleMapsUrl ? business.googleMapsUrl : undefined,
     openingHoursSpecification: physical ? hours : undefined,
@@ -638,12 +624,12 @@ export function websiteJsonLd(name = SITE_NAME): Json {
     "@type": "WebSite",
     "@id": WEBSITE_ID(),
     name,
-    url: `${siteUrl()}/`,
+    url: `${SEO_ORIGIN}/`,
     inLanguage: "en-US",
     publisher: { "@id": ORG_ID() },
     potentialAction: {
       "@type": "SearchAction",
-      target: { "@type": "EntryPoint", urlTemplate: `${siteUrl()}/search?q={search_term_string}` },
+      target: { "@type": "EntryPoint", urlTemplate: `${SEO_ORIGIN}/search?q={search_term_string}` },
       "query-input": "required name=search_term_string",
     },
   };
@@ -854,7 +840,7 @@ export function articleJsonLd(
     datePublished: post.date,
     dateModified: post.updated ?? post.date,
     // Bylines on this site are team names, so the author is an Organization rather than a Person.
-    author: { "@type": "Organization", name: opts.authorName, url: `${siteUrl()}/about` },
+    author: { "@type": "Organization", name: opts.authorName, url: `${SEO_ORIGIN}/about` },
     publisher: { "@id": ORG_ID() },
     mainEntityOfPage: { "@type": "WebPage", "@id": url },
     url,

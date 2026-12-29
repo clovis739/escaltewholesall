@@ -1,6 +1,6 @@
-# NovaStock brand, search and editorial setup
+# Escalate brand, search and editorial setup
 
-The brand is NovaStock Wholesale, as recorded in `domain-brand.md`. The vector identity uses a custom-drawn interlocking N/S monogram, a forward-cut N and curved S in the NovaStock wordmark, and a spaced WHOLESALE descriptor in forest and fern greens with mint accents. The descriptor follows the selected language. It is rendered in the header/footer, generated social cards, browser icons and app manifest. Shared editable path geometry lives in `content/brand-art.json`.
+The brand is Escalate Wholesale, as recorded in `domain-brand.md`. The vector identity uses a custom-drawn interlocking N/S monogram, a forward-cut N and curved S in the Escalate wordmark, and a spaced WHOLESALE descriptor in forest and fern greens with mint accents. The descriptor follows the selected language. It is rendered in the header/footer, generated social cards, browser icons and app manifest. Shared editable path geometry lives in `content/brand-art.json`.
 
 ## Assets
 
@@ -33,9 +33,9 @@ There is no guaranteed AI-search or Google placement. This work improves accessi
 
 ## Editorial content
 
-`content/novastock-blog.json` contains six original articles covering lot-size comparisons, unit pricing, Amazon programs, Target programs, sample photos versus manifests, and delivery preparation. Each has original prose, an answer-first introduction, source links to the supplied supplier sites, a review date, related NovaStock links, a local gallery cover and a visible FAQ. Source material is summarized, not republished as supplier-owned marketing copy. No invented reseller testimonial or expert biography is used.
+`content/escalatewholesale-blog.json` contains six original articles covering lot-size comparisons, unit pricing, Amazon programs, Target programs, sample photos versus manifests, and delivery preparation. Each has original prose, an answer-first introduction, source links to the supplied supplier sites, a review date, related Escalate links, a local gallery cover and a visible FAQ. Source material is summarized, not republished as supplier-owned marketing copy. No invented reseller testimonial or expert biography is used.
 
-The byline is NovaStock Wholesale Editorial Team. `npm run content:seed` idempotently publishes these articles to the local content database, updates the journal navigation/home section and SEO defaults, and preserves unrelated site settings and account data. Fresh setup also runs this seed.
+The byline is Escalate Wholesale Editorial Team. `npm run content:seed` idempotently publishes these articles to the local content database, updates the journal navigation/home section and SEO defaults, and preserves unrelated site settings and account data. Fresh setup also runs this seed.
 
 ## Verification
 

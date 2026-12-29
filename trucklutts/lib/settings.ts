@@ -43,7 +43,7 @@ async function loadStoredSettings(strict = false): Promise<SettingsMap> {
   }
   for (const row of rows) {
     if (!isSettingsKey(row.key)) continue;
-    setKey(out, row.key, row.value.replace(/\bNovaStock\b/g, "Escalate"));
+    setKey(out, row.key, row.value);
   }
   // Renamed business: every settings text that still says the original brand shows the new name instead.
   return currentFulfillmentCopy(rebrandDeep(out, out.business.name));

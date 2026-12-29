@@ -1,7 +1,7 @@
 ﻿/** Remove supplier reference links from existing articles without replacing other CMS edits. */
 import assert from "node:assert/strict";
 import { PrismaClient } from "@prisma/client";
-import posts from "../content/novastock-blog.json";
+import posts from "../content/escalatewholesale-blog.json";
 assert(process.env.DATABASE_URL?.startsWith("file:"), "Local content update only.");
 const db = new PrismaClient();
 const supplier = /https?:\/\/(?:www\.)?(?:truckloadliquidations\.com|smartsourcewholesale\.com)/i;

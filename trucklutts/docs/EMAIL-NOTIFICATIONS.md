@@ -1,6 +1,6 @@
 # Customer and admin emails
 
-All templates share the green NovaStock header, responsive table layout, support address,
+All templates share the blue Escalate Wholesale header, responsive table layout, support address,
 plain-text alternative and safe escaping of customer-provided text.
 
 | Event                                                             | Customer                                                                                                                        | Admin                                                                        |
@@ -27,14 +27,14 @@ Configure these on Netlify as well as locally, then redeploy:
 
 ```env
 APP_URL=https://escalatewholesale.com
-EMAIL_FROM=NovaStock Wholesale <orders@novastockdeals.com>
-EMAIL_TO=sales@novastockdeals.com
+EMAIL_FROM=Escalate Wholesale <orders@escalatewholesale.com>
+EMAIL_TO=sales@escalatewholesale.com
 RESEND_API_KEY=<save the private Resend key in your environment>
 AUTH_SECRET=<existing stable application secret>
 ```
 
-Verify novastockdeals.com in Resend. Domain verification does not create an inbox for
-sales@novastockdeals.com: that address must separately be a working mailbox or forwarding alias.
+Verify escalatewholesale.com in Resend. Domain verification does not create an inbox for
+sales@escalatewholesale.com: that address must separately be a working mailbox or forwarding alias.
 Admin → Site settings → Order notifications can override the admin recipient for orders.
 Contact/newsletter notifications use EMAIL_TO. Neither credentials nor bank account details
 are embedded in these source files.

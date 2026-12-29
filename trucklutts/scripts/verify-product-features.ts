@@ -166,7 +166,7 @@ async function main() {
       assert.equal(item.price, `${(record.priceCents / 100).toFixed(2)} USD`);
       assert(item.link.endsWith("?lang=en") && item.image.startsWith("http"));
     }
-    await context.addCookies([{ name: "novastock_locale", value: "es", url: base }]);
+    await context.addCookies([{ name: "escalatewholesale_locale", value: "es", url: base }]);
     await page.goto(`${base}/lots/${lot.slug}?lang=en`);
     assert.equal(await page.locator("html").getAttribute("lang"), "en-US");
     await page.goto(`${base}/es/lots/${lot.slug}`);

@@ -1050,10 +1050,10 @@ export const DEFAULTS: SettingsMap = {
     ],
   },
   seo: {
-    defaultTitle: "Escalate Wholesale — Wholesale liquidation pallets & truckloads",
-    titleTemplate: "%s · Escalate Wholesale",
+    defaultTitle: "Liquidation Pallets & Truckloads | Escalate Wholesale",
+    titleTemplate: "%s | Escalate Wholesale",
     defaultDescription:
-      "Browse wholesale truckloads, pallet lots and bulk inventory. Compare product galleries, condition, quantities, shipping origins and published prices.",
+      "Shop liquidation pallets, truckloads and case packs for resale. Compare lot photos, condition, prices and shipping origins, then check out as a guest.",
     ogImage: "",
   },
 };
@@ -1106,7 +1106,6 @@ export const DEFAULT_BRAND = "Escalate Wholesale";
  */
 export function rebrandText(text: string, brand: string | undefined | null): string {
   const b = (brand ?? "").trim();
-  text = text.replace(/\bNovaStock\b/g, "Escalate");
   if (!b || b === DEFAULT_BRAND || !text.includes(DEFAULT_BRAND)) return text;
   return text
     .split(b)

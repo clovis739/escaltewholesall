@@ -4,7 +4,7 @@
  */
 
 import type { MetadataRoute } from "next";
-import { requestSiteUrl } from "@/lib/site-url";
+import { SEO_ORIGIN } from "@/content/page-seo";
 import { UNNECESSARY_CRAWLERS } from "@/lib/crawler-access";
 import { CATALOG_PREVIEW } from "@/lib/catalog-preview";
 
@@ -78,7 +78,7 @@ export const dynamic = "force-dynamic";
  */
 export default async function robots(): Promise<MetadataRoute.Robots> {
   if (CATALOG_PREVIEW) return { rules: { userAgent: "*", disallow: "/" } };
-  const base = await requestSiteUrl();
+  const base = SEO_ORIGIN;
   const allowAi = process.env.ALLOW_AI_CRAWLERS?.trim().toLowerCase() !== "false";
   return {
     rules: [
@@ -90,6 +90,5 @@ export default async function robots(): Promise<MetadataRoute.Robots> {
         : { userAgent: AI_CRAWLERS, disallow: "/" },
     ],
     sitemap: `${base}/sitemap.xml`,
-    host: base,
   };
 }

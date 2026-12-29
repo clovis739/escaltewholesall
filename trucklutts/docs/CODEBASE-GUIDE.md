@@ -1,6 +1,6 @@
 # Reading and maintaining the code
 
-This project contains the NovaStock storefront and its administration area. A **page** is a screen reached at a website address. A **component** is a smaller piece of a screen, such as a product card or a password field. A **server action** receives a form submission and checks it before changing saved information.
+This project contains the Escalate storefront and its administration area. A **page** is a screen reached at a website address. A **component** is a smaller piece of a screen, such as a product card or a password field. A **server action** receives a form submission and checks it before changing saved information.
 
 ## Where to start
 

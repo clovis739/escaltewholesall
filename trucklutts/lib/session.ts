@@ -5,7 +5,7 @@
 
 import { SignJWT, jwtVerify } from "jose";
 
-export const SESSION_COOKIE = "novastock_session";
+export const SESSION_COOKIE = "escalatewholesale_session";
 const MAX_AGE = 60 * 60 * 24 * 14; // 14 days
 
 export type SessionPayload = {

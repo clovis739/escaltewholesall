@@ -20,7 +20,7 @@ const PROTECTED = ["/orders", "/account"]; // the admin (/dashboard) is guarded 
  */
 function rewriteUrl(req: NextRequest) {
   const url = req.nextUrl.clone();
-  if (process.env.NOVASTOCK_SELF_HOSTED === "1") url.protocol = "http:";
+  if (process.env.ESCALATE_SELF_HOSTED === "1") url.protocol = "http:";
   return url;
 }
 
@@ -28,14 +28,14 @@ function rewriteUrl(req: NextRequest) {
  * Marks the server's own second pass of a rewrite (see rewriteUrl). The value is random per server
  * process and never sent to browsers, so a visitor cannot use it to choose the language header.
  */
-const INTERNAL_HEADER = "x-novastock-internal";
+const INTERNAL_HEADER = "x-escalatewholesale-internal";
 const INTERNAL_TOKEN = crypto.randomUUID();
 
 /** Request headers for a rewrite that sets the page language. */
 function rewriteHeaders(req: NextRequest, locale: "es" | "en") {
   const headers = new Headers(req.headers);
   headers.set(LOCALE_HEADER, locale);
-  if (process.env.NOVASTOCK_SELF_HOSTED === "1") headers.set(INTERNAL_HEADER, INTERNAL_TOKEN);
+  if (process.env.ESCALATE_SELF_HOSTED === "1") headers.set(INTERNAL_HEADER, INTERNAL_TOKEN);
   else headers.delete(INTERNAL_HEADER);
   return headers;
 }

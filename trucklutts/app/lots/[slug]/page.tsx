@@ -17,9 +17,9 @@ import { CopyLink } from "@/components/lot/CopyLink";
 
 import { getProductById, catalog } from "@/data/truckloads";
 import type { Quantity } from "@/data/truckloads";
-import { pageMetadata, JsonLd, breadcrumbJsonLd } from "@/lib/seo";
-import { catalogProductJsonLd } from "@/lib/catalog-seo";
-import { requestSiteUrl } from "@/lib/site-url";
+import { pageMetadata, JsonLd, breadcrumbJsonLd, lotIndexable } from "@/lib/seo";
+import { catalogProductJsonLd, listingSeo } from "@/lib/catalog-seo";
+
 import { CardAddToCart } from "@/components/lot/CardAddToCart";
 import { MarketNotice } from "@/components/MarketNotice";
 import { sourceMoney } from "@/lib/market";
@@ -56,23 +56,16 @@ const count = (value: Quantity | null) =>
 export async function generateMetadata({ params }: Props) {
   const { slug } = await params;
   const lot = await getPublicLot(slug);
-  const product = lot?.catalogProductId ? getProductById(lot.catalogProductId) : null;
-  const { locale, t } = await getI18n();
-  const duplicateName =
-    product && catalog.products.filter((candidate) => candidate.name === product.name).length > 1;
-  const title =
-    lot && duplicateName
-      ? `${lot.title} - ${product.shipping.source_origin ?? lot.shipsFrom}`
-      : lot?.title;
-  return lot
-    ? pageMetadata({
-        title: locale === "es" ? `${title} | Mayoreo para México` : title!,
-        description: t(lot.description),
-        path: `/lots/${slug}`,
-        image: lot.images.split("\n")[0],
-        localized: true,
-      })
-    : { title: "Lot not found" };
+  if (!lot) notFound();
+  const { title, description, images } = listingSeo(lot);
+  return pageMetadata({
+    title,
+    description,
+    path: "/lots/" + slug,
+    image: images[0],
+    imageAlt: lot.title,
+    noIndex: !lotIndexable(lot),
+  });
 }
 
 /**
@@ -155,7 +148,7 @@ export default async function LotPage({ params }: Props) {
     <div className="container-pp py-7 sm:py-10">
       <JsonLd
         data={[
-          ...(product ? [catalogProductJsonLd(product, await requestSiteUrl(), t, locale)] : []),
+          catalogProductJsonLd(lot),
           breadcrumbJsonLd([
             { name: t("Home"), path: lh("/") },
             { name: t("Inventory"), path: lh("/lots") },

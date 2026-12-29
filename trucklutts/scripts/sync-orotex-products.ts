@@ -29,7 +29,7 @@ async function main() {
     }
     for (const manifest of product.manifests ?? []) await readFile(`public${manifest.url}`);
   }
-  const seller = await db.seller.findUniqueOrThrow({ where: { slug: "novastock" } });
+  const seller = await db.seller.findUniqueOrThrow({ where: { slug: "escalatewholesale" } });
   await db.$transaction(
     async (tx) => {
       for (const product of orotexProducts) {

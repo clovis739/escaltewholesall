@@ -9,7 +9,7 @@ import { cleanProductPhotos } from "@/lib/product-photos";
 import type { Prisma } from "@prisma/client";
 import { db } from "@/lib/db";
 import { cachedPublic } from "@/lib/public-cache";
-import { COLLECTIONS } from "@/lib/collections";
+import { catalog } from "@/data/truckloads";
 import { blogCategories, categorySlug } from "@/lib/blog";
 import {
   getHelpArticles,
@@ -20,8 +20,7 @@ import {
   type ContentArticle,
 } from "@/lib/content";
 import { LATEST_ORDER_SELECT, SOLD_INDEX_DAYS, lotIndexable } from "@/lib/seo";
-import { requestSiteUrl } from "@/lib/site-url";
-import { PAGE_SEO } from "@/content/page-seo";
+import { PAGE_SEO, SEO_ORIGIN } from "@/content/page-seo";
 
 export const dynamic = "force-dynamic";
 
@@ -109,6 +108,7 @@ const getSitemapInventory = cachedPublic(
           status: true,
           createdAt: true,
           images: true,
+          catalogProductId: true,
           category: { select: { slug: true } },
           orderItems: LATEST_ORDER_SELECT,
         },
@@ -125,15 +125,6 @@ const getSitemapInventory = cachedPublic(
             : null,
         ),
       ),
-      Promise.all(
-        COLLECTIONS.map((c) =>
-          db.lot.findFirst({
-            where: { AND: [c.where, { status: "ACTIVE" }] },
-            orderBy: { createdAt: "desc" },
-            select: { createdAt: true },
-          }),
-        ),
-      ),
     ] as const);
   },
   "sitemap-inventory",
@@ -144,7 +135,7 @@ const getSitemapInventory = cachedPublic(
  * Provides the sitemap step used by sitemap.
  */
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const base = await requestSiteUrl();
+  const base = SEO_ORIGIN;
 
   // Content (DB entries, or the built-in TS content before import). Entries marked noindex are left out.
   const indexable = (list: ContentArticle[]) => list.filter((a) => !a.meta.noindex);
@@ -164,10 +155,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   // Category pages list active lots: lastModified = newest active lot in the category.
   const catUpdated = new Map<string, Date>();
+  const tags = new Map(catalog.products.map((p) => [p.id, p.category_ids]));
   for (const l of lots) {
     if (l.status !== "ACTIVE") continue;
-    const prev = catUpdated.get(l.category.slug);
-    if (!prev || prev < l.createdAt) catUpdated.set(l.category.slug, l.createdAt);
+    for (const slug of [l.category.slug, ...(tags.get(l.catalogProductId ?? "") ?? [])]) {
+      const prev = catUpdated.get(slug);
+      if (!prev || prev < l.createdAt) catUpdated.set(slug, l.createdAt);
+    }
   }
   const latestPost = posts
     .map((p) => p.updated ?? p.date ?? "")
@@ -183,10 +177,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
           ? date(latestPost)
           : undefined,
     })).filter((entry) => !PAGE_SEO[entry.url.slice(base.length) || "/"]?.noIndex),
-    ...categories.map((c) => ({
-      url: `${base}/c/${c.slug}`,
-      lastModified: catUpdated.get(c.slug),
-    })),
+    ...categories
+      .filter((c) => catUpdated.has(c.slug))
+      .map((c) => ({
+        url: `${base}/c/${c.slug}`,
+        lastModified: catUpdated.get(c.slug),
+      })),
   ];
 
   const lotEntries: Entry[] = lots.map((l) => {

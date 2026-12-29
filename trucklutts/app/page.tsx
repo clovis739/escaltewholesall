@@ -30,7 +30,7 @@ import {
   ShoppingBag,
   Truck,
 } from "lucide-react";
-import { pageMetadata } from "@/lib/seo";
+import { pageMetadata, ogImageUrl } from "@/lib/seo";
 import { getI18n } from "@/i18n/server";
 import { SiteFaq } from "@/components/content/SiteFaq";
 import { Pager, pageCount, pageParam } from "@/components/ui/Pager";
@@ -47,8 +47,6 @@ const HERO_CHIPS = [
   { icon: ShoppingBag, label: "Guest checkout" },
 ];
 
-const HOME_TITLE = "Escalate Wholesale — Liquidation Pallets & Truckloads";
-
 /**
  * Builds the page title and information used by search results and shared links. It returns
  * metadata to the framework rather than adding visible page content.
@@ -56,10 +54,11 @@ const HOME_TITLE = "Escalate Wholesale — Liquidation Pallets & Truckloads";
 export async function generateMetadata() {
   const { seo, business } = await getSettings();
   return pageMetadata({
-    title: rebrandText(HOME_TITLE, business.name),
+    title: rebrandText(seo.defaultTitle, business.name),
     absoluteTitle: true,
     description: seo.defaultDescription || undefined,
     path: "/",
+    image: seo.ogImage ? ogImageUrl(seo.ogImage) : undefined,
   });
 }
 

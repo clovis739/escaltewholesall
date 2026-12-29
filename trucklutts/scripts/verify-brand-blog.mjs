@@ -10,7 +10,7 @@ import os from "node:os";
 import path from "node:path";
 const require = createRequire(import.meta.url);
 const { chromium } = require(process.env.PLAYWRIGHT_MODULE_PATH || "playwright");
-const posts = JSON.parse(await readFile("content/novastock-blog.json", "utf8"));
+const posts = JSON.parse(await readFile("content/escalatewholesale-blog.json", "utf8"));
 const base = process.env.VERIFY_BASE_URL || "http://127.0.0.1:3000";
 const directory = path.join(os.tmpdir(), "trucklutts-brand-blog-qa");
 await mkdir(directory, { recursive: true });

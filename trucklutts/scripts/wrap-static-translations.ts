@@ -41,7 +41,7 @@ async function scan(dir: string) {
         const trimmed = decode(node.text.replace(/\s+/g, " ").trim());
         if (
           trimmed &&
-          !/^(Nova|Stock|Escalate|WHOLESALE|Google|Facebook|LinkedIn|X)$/.test(trimmed)
+          !/^(Escalate|WHOLESALE|Google|Facebook|LinkedIn|X)$/.test(trimmed)
         ) {
           const spaces = !/\n/.test(node.text);
           const value = `${spaces && /^\s/.test(node.text) ? " " : ""}${trimmed}${spaces && /\s$/.test(node.text) ? " " : ""}`;

@@ -7,7 +7,7 @@ import assert from "node:assert/strict";
 import { createRequire } from "node:module";
 import { PrismaClient } from "@prisma/client";
 import catalog from "../data/truckloads/catalog.json";
-import posts from "../content/novastock-blog.json";
+import posts from "../content/escalatewholesale-blog.json";
 import { ES } from "../i18n/es";
 import { ES_MX } from "../i18n/es-mx";
 import COMPLETE from "../i18n/es-complete.json";
@@ -55,8 +55,6 @@ async function main() {
       "Wholesale",
       "Escalate Wholesale",
       "Escalate",
-      "Nova",
-      "Stock",
       "English",
       "Google",
       "Facebook",

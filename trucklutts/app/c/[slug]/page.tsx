@@ -26,28 +26,35 @@ type Params = Promise<{ slug: string }>;
  * Builds the page title and information used by search results and shared links. It returns
  * metadata to the framework rather than adding visible page content.
  */
-export async function generateMetadata({ params }: { params: Params }) {
+export async function generateMetadata({
+  params,
+  searchParams,
+}: {
+  params: Params;
+  searchParams: Promise<{ page?: string }>;
+}) {
   const { slug } = await params;
   const { t } = await getI18n();
   const c = await db.category.findUnique({
     where: { slug },
     select: {
       name: true,
-      blurb: true,
-      _count: { select: { lots: { where: { status: "ACTIVE" } } } },
+      hidden: true,
     },
   });
-  if (!c) return { title: t("Category not found"), robots: { index: false } };
+  if (!c || c.hidden) return { title: t("Category not found"), robots: { index: false } };
   const count = await db.lot.count({ where: { ...categoryProducts({ slug }), status: "ACTIVE" } });
   return pageMetadata({
     // Matches how buyers search ("automotive liquidation pallets for sale").
     title: t("{name} liquidation pallets for sale", { name: t(c.name) }),
     // Written to fit Google's ~155-character snippet whole, with the keyword up front.
     description: t(
-      "Buy {name} liquidation pallets and truckloads wholesale. {count} lots with photos, condition, quantities and prices. Ships from U.S. warehouses.",
+      "Explore wholesale {name} inventory for resale. Compare photos, condition and prices across {count} available listings.",
       { name: t(c.name).toLowerCase(), count: String(count) },
     ),
     path: `/c/${slug}`,
+    page: pageParam((await searchParams).page, pageCount(count, NEW_PER_PAGE)),
+    noIndex: count === 0,
   });
 }
 
@@ -78,7 +85,7 @@ export default async function CategoryLanding({
       },
     },
   });
-  if (!category) notFound();
+  if (!category || category.hidden) notFound();
   const { t, lh } = await getI18n();
   const name = t(category.name);
 

@@ -1,72 +1,60 @@
-/**
- * @file Built-in content for page seo. Keeping this information separate from the page layout
- * makes the wording and configuration easier to locate and maintain.
- */
+export const SEO_ORIGIN = "https://escalatewholesale.com";
 
-/**
- * Metadata describes the actual catalog; unsupported template programs stay out of search.
- *
- * Each indexable page targets one primary keyword (see the SEO plan): it leads the title, and the
- * description works it in with one or two secondary terms. Titles that do not name the brand get
- * " | Escalate Wholesale" from the layout template, so keep them to about 40 characters.
- * Descriptions stay at or under 155 characters so Google shows them whole. Spanish versions live
- * in src/i18n/es-seo.ts.
- */
 export const PAGE_SEO: Record<string, { title: string; description: string; noIndex?: boolean }> = {
   "/": {
-    title: "Liquidation Pallets & Truckloads for Sale | Escalate Wholesale",
+    title: "Liquidation Pallets & Truckloads | Escalate Wholesale",
     description:
-      "Buy wholesale liquidation pallets, truckloads and case packs of Amazon and Target returns and overstock. Compare photos, condition and prices.",
+      "Shop liquidation pallets, truckloads and case packs for resale. Compare lot photos, condition, prices and shipping origins, then check out as a guest.",
   },
   "/lots": {
-    title: "Shop All Wholesale Liquidation Lots",
+    title: "Wholesale Liquidation Lots for Resale",
     description:
-      "Shop every liquidation pallet, truckload and case pack in stock. Filter by retailer, category, condition and load size, then compare photos and prices.",
+      "Browse wholesale lots by category, condition and load size. Compare photos and prices for clothing, tools, electronics and general merchandise.",
   },
   "/truckloads": {
     title: "Liquidation Truckloads for Sale",
     description:
-      "Buy full liquidation truckloads of Amazon, Target and retail returns and overstock. Compare pallet counts, condition, shipping origin and prices.",
+      "Compare full truckloads of retailer returns and overstock. Check pallet counts, shipping origins and lot prices for Amazon, Target and other programs.",
   },
   "/pallets": {
-    title: "Wholesale Liquidation Pallets for Sale",
+    title: "Wholesale Liquidation Pallets",
     description:
-      "Buy liquidation pallets of clothing, tools, bedding, housewares and general merchandise. Compare minimum orders, photos, condition and prices.",
+      "Source clothing, tools, housewares and mixed merchandise by the pallet. Review lot photos, condition and order quantities before you buy.",
   },
   "/case-packs": {
-    title: "Wholesale Case Packs & Bulk Lots",
+    title: "Wholesale Case Packs for Resale",
     description:
-      "Buy new overstock in case packs and bulk lots for resale. Check each listing for quantities, packaging, minimum order and price per unit.",
+      "Shop wholesale merchandise by the case. Check pack sizes, product photos and pricing to find smaller orders that fit your shelves and budget.",
   },
   "/categories": {
-    title: "Liquidation Pallets by Category",
+    title: "Wholesale Inventory by Category",
     description:
-      "Shop liquidation pallets by category: clothing, footwear, electronics, tools, toys, furniture, grocery, bin store and general merchandise.",
+      "Browse liquidation lots by department, from apparel and footwear to tools and electronics. Compare available pallets, truckloads and case packs.",
   },
   "/new": {
-    title: "New Liquidation Pallets & Truckloads",
+    title: "New Wholesale Inventory",
     description:
-      "The newest liquidation pallets, truckloads and case packs added to the catalog, with photos, condition, quantities, shipping origin and prices.",
+      "Find the latest pallets, case packs and truckloads added to Escalate Wholesale. Check each new listing for photos, condition and pricing.",
   },
   "/trending": {
-    title: "Popular Liquidation Pallets & Loads",
+    title: "Popular Wholesale Lots",
     description:
-      "See the liquidation pallets and truckloads resellers view most. Compare Amazon, Target and other retail programs by category, condition and size.",
+      "Explore the wholesale lots buyers view most. Compare popular pallets and truckloads by merchandise type, condition, shipping origin and price.",
   },
   "/about": {
-    title: "About Escalate Wholesale | Liquidation Supplier",
+    title: "About Escalate Wholesale",
     description:
-      "Escalate Wholesale sells liquidation pallets, truckloads and case packs to resellers, bin stores and discount retailers across the US and Mexico.",
+      "Learn how Escalate Wholesale helps bin stores, discount retailers and online resellers compare surplus inventory, retail returns and overstock.",
   },
   "/contact": {
-    title: "Contact Escalate Wholesale | Santa Fe Springs, CA",
+    title: "Contact Escalate Wholesale",
     description:
-      "Contact Escalate Wholesale about liquidation pallets and truckloads. Warehouse: 14059 Stage Rd, Santa Fe Springs, CA 90670. Ask about a lot or freight.",
+      "Ask about lot availability, product condition or freight. Include the listing link and delivery ZIP code so our team can check the details.",
   },
   "/how-to-buy": {
-    title: "How to Buy Liquidation Pallets",
+    title: "How to Buy Wholesale Lots",
     description:
-      "How to buy liquidation pallets and truckloads: read the lot details, compare per-unit and full-load prices, add fixed-price lots to cart and check out.",
+      "Learn how to compare lot sizes and prices, review shipping details and buy liquidation inventory as a guest at Escalate Wholesale.",
   },
   "/how-it-works": {
     title: "How Wholesale Buying Works",
@@ -74,29 +62,29 @@ export const PAGE_SEO: Record<string, { title: string; description: string; noIn
       "Understand lot sizes, product images, condition and pricing before selecting inventory. Start with the Escalate buying guide.",
   },
   "/shipping": {
-    title: "Pallet & Truckload Freight Shipping",
+    title: "Pallet & Truckload Shipping",
     description:
-      "How liquidation pallets and truckloads ship: published shipping origins, dispatch times and freight options for your lot and delivery address.",
+      "Plan a wholesale delivery. Check where your lot ships from, review freight options and learn what information to provide for a delivery quote.",
   },
   "/blog": {
-    title: "Liquidation Buying Guides & Reseller Tips",
+    title: "Liquidation Guides for Resellers",
     description:
-      "Guides for resellers: truckload pricing, Amazon and Target liquidation programs, manifests, bin store inventory and preparing for pallet delivery.",
+      "Read the Escalate Journal for practical guides to comparing retail returns, calculating per-piece costs and choosing pallets or truckloads.",
   },
   "/guides": {
-    title: "Liquidation Buying Guides by Store Type",
+    title: "Wholesale Buying Guides",
     description:
-      "Which liquidation pallets suit your business? Buying guides for bin stores, discount stores, online sellers and flea market resellers.",
+      "Choose inventory for a bin store, discount shop, online store or flea market. Learn which lot sizes and conditions fit your resale business.",
   },
   "/help": {
-    title: "Buyer Help: Pallets & Truckloads",
+    title: "Wholesale Buyer Help Center",
     description:
-      "Answers for buyers of liquidation pallets and truckloads: lot details, condition, pricing, ordering, account, freight and delivery.",
+      "Find answers about wholesale orders, product condition, pricing, guest checkout, shipment tracking and freight delivery.",
   },
   "/site-map": {
-    title: "Escalate Website Directory",
+    title: "Escalate Wholesale Site Directory",
     description:
-      "Find inventory categories, truckload listings, buying guides, blog articles and buyer information on the Escalate website.",
+      "Find product categories, wholesale lots, buying guides, shipping information and customer support across Escalate Wholesale.",
   },
   "/search": {
     title: "Search Wholesale Inventory",

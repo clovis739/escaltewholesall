@@ -1,4 +1,4 @@
-# Palette to NovaStock migration
+# Palette to Escalate migration
 
 The `../pallet` project is the source template. Its source was copied into this project's root `app`, `components`, `content`, `i18n` and `lib` directories. The original project has not been modified. `docs/DESIGN-SYSTEM.md` preserves its design specification.
 
@@ -10,13 +10,13 @@ The `../pallet` project is the source template. Its source was copied into this 
 - Database models, adapted to an isolated local SQLite database for immediate development.
 - Inter and Space Grotesk variable fonts, now self-hosted with their licenses under `public/fonts`.
 
-## NovaStock data integration
+## Escalate data integration
 
 `data/truckloads/catalog.json` remains the supplier snapshot and import source. `prisma/seed.ts` imports its 47 unique lots, primary categories, descriptions, current selling prices and complete local gallery associations. The full category memberships, range values, source observations, alternate prices and provenance remain in the JSON and are used on product detail pages.
 
 Product routes use the catalog's published quantity ranges rather than presenting minimum values as exact counts. Photo descriptions and alt text are carried into the gallery. Detail galleries include source-associated `reference_only` assets with explicit illustration or lifestyle labels; covers prefer approved sample photos. Individual product examples are identified as examples in their captions.
 
-Brand: **NovaStock Wholesale**, from `../domain-brand.md`. The other text in that file was not treated as a domain, credential or public tagline. No Palette `.env`, account records, payment credentials, customer data, analytics keys or private database connections were copied.
+Brand: **Escalate Wholesale**, from `../domain-brand.md`. The other text in that file was not treated as a domain, credential or public tagline. No Palette `.env`, account records, payment credentials, customer data, analytics keys or private database connections were copied.
 
 Imported lots have `quoteOnly: false`. The 39 lots with a current source price use Add to cart; the 8 without a current price display Price unavailable and are blocked by server cart actions. Per-item prices are multiplied by the published minimum order to obtain the cart price. Historical offers are preserved in the source JSON and are not used as current selling prices.
 
@@ -38,7 +38,7 @@ The storefront uses real database tables for accounts and inquiries. No administ
 
 Inquiries are saved locally. Email delivery is optional and is not configured. Configure the sender and recipient using the transferred email module before relying on notifications. No live payments or deployment have been configured.
 
-For a persistent Node host, SQLite needs a persistent disk and backups. For a serverless deployment, choose a production database first; `schema.postgresql.prisma` retains the original template model reference but must receive the NovaStock fields and provider-specific transaction adaptations before use. Do not point this project at Palette's database.
+For a persistent Node host, SQLite needs a persistent disk and backups. For a serverless deployment, choose a production database first; `schema.postgresql.prisma` retains the original template model reference but must receive the Escalate fields and provider-specific transaction adaptations before use. Do not point this project at Palette's database.
 
 Set `APP_URL` to the actual HTTPS domain and remove the local `FORCE_HTTPS=0` override when hosting. Product images are in `public/images/products` and use the host's domain automatically.
 

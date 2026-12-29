@@ -3,7 +3,7 @@
  * response directly instead of rendering a normal website page.
  */
 
-import { requestSiteUrl } from "@/lib/site-url";
+import { SEO_ORIGIN } from "@/content/page-seo";
 import { db } from "@/lib/db";
 import { getSetting } from "@/lib/settings";
 import { buildMerchantFeed } from "@/lib/merchant-feed";
@@ -18,7 +18,7 @@ export const dynamic = "force-dynamic";
  * requesting service.
  */
 export async function GET() {
-  const base = await requestSiteUrl();
+  const base = SEO_ORIGIN;
   const [lots, business] = await Promise.all([
     db.lot.findMany({
       where: { status: "ACTIVE", available: { gt: 0 }, priceCents: { gt: 0 }, quoteOnly: false },

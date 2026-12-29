@@ -4,7 +4,7 @@
  */
 
 import { getPublishedPosts } from "@/lib/content";
-import { requestSiteUrl } from "@/lib/site-url";
+import { SEO_ORIGIN } from "@/content/page-seo";
 
 /**
  * Provides the xml step used by route.
@@ -21,7 +21,8 @@ export const dynamic = "force-dynamic";
  * requesting service.
  */
 export async function GET() {
-  const [posts, base] = await Promise.all([getPublishedPosts(), requestSiteUrl()]);
+  const base = SEO_ORIGIN;
+  const posts = (await getPublishedPosts()).filter(post => !post.meta.noindex);
   const items = posts
     .map(
       (post) =>

@@ -14,7 +14,7 @@ export const contentType = "image/png";
  */
 export default function OpengraphImage() {
   return createSocialImage({
-    title: "Your next truckload starts here.",
-    description: "Compare truckloads, pallets and bulk merchandise. Published prices in USD.",
+    title: "Liquidation pallets, truckloads and case packs",
+    description: "Compare lot photos, condition and prices for your resale business.",
   });
 }

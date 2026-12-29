@@ -5,10 +5,11 @@
 
 import { PAGE_SEO } from "@/content/page-seo";
 import { catalog } from "@/data/truckloads";
-import posts from "@/content/novastock-blog.json";
+import posts from "@/content/escalatewholesale-blog.json";
 import { createSocialImage } from "@/lib/social-image";
-import { catalogPurchasePrice } from "@/lib/catalog-purchase";
-import { money } from "@/lib/format";
+import { getPublicLot } from "@/lib/storefront-products";
+import { listingSeo } from "@/lib/catalog-seo";
+import { money, purchasePrice } from "@/lib/format";
 import { getTFor } from "@/i18n/server";
 
 export const dynamic = "force-dynamic";
@@ -20,7 +21,9 @@ export async function GET(request: Request) {
   const locale = "en";
   const t = await getTFor(locale);
   const path = new URL(request.url).searchParams.get("path") ?? "/";
-  const product = catalog.products.find((product) => path === `/lots/${product.slug}`);
+  const product = /^\/lots\/[a-z0-9-]{1,200}$/.test(path)
+    ? await getPublicLot(path.slice(6))
+    : null;
   const post = posts.find((post) => path === `/blog/${post.slug}`);
   const category = catalog.categories.find((category) => path === `/c/${category.id}`);
   const editorial = PAGE_SEO[path];
@@ -30,23 +33,23 @@ export async function GET(request: Request) {
       !post &&
       !category &&
       !editorial &&
-      !/^\/(help|guides|legal|blog\/category)\/[a-z0-9-]+$/.test(path))
+      !/^\/(help|guides|legal|blog|p|c|collections|blog\/category)\/[a-z0-9-]+$/.test(path))
   )
     return new Response("Page not found", { status: 404 });
-  const amount = product ? catalogPurchasePrice(product, catalog.offers) : null;
+  const amount = product ? purchasePrice(product) : null;
   return createSocialImage({
     title: t(
-      product?.name ??
+      product?.title ??
         post?.title ??
         category?.name ??
         editorial?.title ??
         path.split("/").at(-1)!.replaceAll("-", " "),
     ),
     description: product
-      ? t(product.description)
+      ? listingSeo(product).description
       : post
         ? t(post.excerpt)
-        : "Wholesale inventory, product images, published shipping origins and USD prices.",
+        : (editorial?.description ?? PAGE_SEO["/"].description),
     locale,
     label: "Wholesale inventory",
     price: amount ? `${money(amount, { locale })} per lot` : undefined,

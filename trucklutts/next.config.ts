@@ -11,7 +11,7 @@ const nextConfig: NextConfig = {
   env: { CATALOG_PREVIEW: process.env.CATALOG_PREVIEW === "1" ? "1" : "0" },
   outputFileTracingIncludes:
     process.env.CATALOG_PREVIEW === "1" ? { "/*": ["./prisma/netlify-preview.db"] } : undefined,
-  distDir: process.env.NOVASTOCK_BUILD_DIR || ".next",
+  distDir: process.env.ESCALATE_BUILD_DIR || ".next",
   poweredByHeader: false,
   serverExternalPackages: ["bcryptjs"],
   // The Tencent server (which sets NEXT_BUILD_CPUS) builds inside a 1.2 GB memory cap, and the type

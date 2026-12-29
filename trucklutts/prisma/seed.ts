@@ -30,10 +30,10 @@ const photo = (id: string) => {
  */
 async function main() {
   const store = await db.seller.upsert({
-    where: { slug: "novastock" },
+    where: { slug: "escalatewholesale" },
     create: {
-      id: "novastock-store",
-      slug: "novastock",
+      id: "escalatewholesale-store",
+      slug: "escalatewholesale",
       name: "Escalate Wholesale",
       location: "Multiple U.S. distribution centers",
       bio: "Wholesale truckloads, pallets and bulk inventory for resellers. Compare lot details and request current pricing and freight.",
@@ -370,10 +370,10 @@ async function main() {
   // Suppress template product blog content until Escalate's own content is written.
   for (const type of ["POST", "GUIDE"])
     await db.contentEntry.upsert({
-      where: { type_slug: { type, slug: "novastock-editorial-placeholder" } },
+      where: { type_slug: { type, slug: "escalatewholesale-editorial-placeholder" } },
       create: {
         type,
-        slug: "novastock-editorial-placeholder",
+        slug: "escalatewholesale-editorial-placeholder",
         title: "Editorial content",
         status: "DRAFT",
       },

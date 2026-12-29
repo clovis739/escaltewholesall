@@ -3,11 +3,11 @@
  * directly instead of rendering a normal website page.
  */
 
-import { catalog } from "@/data/truckloads";
+import { db } from "@/lib/db";
+import { listingSeo } from "@/lib/catalog-seo";
 import { getPublishedPosts } from "@/lib/content";
-import { requestSiteUrl } from "@/lib/site-url";
 import { getSetting } from "@/lib/settings";
-import { BRAND_DESCRIPTION } from "@/content/page-seo";
+import { SEO_ORIGIN, BRAND_DESCRIPTION } from "@/content/page-seo";
 import { formatAddress } from "@/components/ContactDetails";
 
 export const dynamic = "force-dynamic";
@@ -16,10 +16,12 @@ export const dynamic = "force-dynamic";
  * requesting service.
  */
 export async function GET() {
-  const [base, posts, business] = await Promise.all([
-    requestSiteUrl(),
+  const base = SEO_ORIGIN;
+  const [posts, business, lots, categories] = await Promise.all([
     getPublishedPosts(),
     getSetting("business"),
+    db.lot.findMany({ where: { status: "ACTIVE" }, orderBy: { slug: "asc" } }),
+    db.category.findMany({ where: { hidden: false }, orderBy: { name: "asc" } }),
   ]);
   /**
    * Provides the link step used by route.
@@ -31,7 +33,7 @@ export async function GET() {
   const facts = [
     `- Business: ${business.name}, a wholesale seller of liquidation pallets, truckloads and case packs to resellers, bin stores and discount retailers.`,
     ...(address ? [`- Warehouse address: ${address}.`] : []),
-    "- Serves: buyers across the United States and Mexico. Site language: English.",
+    "- Serves: wholesale buyers and resellers. Site language: English.",
     "- Sells: Amazon, Target and other retail customer returns, overstock and open-box goods, sold as pallet lots, full truckloads and case packs.",
     ...(business.hours ? [`- Hours: ${business.hours}.`] : []),
     `- Contact: ${base}/contact`,
@@ -49,7 +51,7 @@ export async function GET() {
     "",
     "## How to interpret the catalog",
     "",
-    `The catalog currently contains ${catalog.products.length} distinct products. Retailer programs from separate suppliers remain separate records.`,
+    `The catalog currently contains ${lots.length} distinct products. Retailer programs from separate suppliers remain separate records.`,
     "- Prices are listed in USD. Transport and import costs are confirmed separately.",
     "- Add to cart is available when a fixed full-order price can be calculated. Other listings may show a unit price or configuration-dependent program price without a fixed checkout total.",
     "- No current published price means no numeric selling price. Historical struck-through amounts are not current selling prices.",
@@ -68,22 +70,20 @@ export async function GET() {
     "",
     "## Categories",
     "",
-    ...catalog.categories.map((category) =>
-      link(
-        category.name,
-        `/c/${category.id}`,
-        `${category.product_ids.length} catalog programs in this category.`,
-      ),
+    ...categories.map((category) =>
+      link(category.name, `/c/${category.slug}`, "Browse current wholesale inventory."),
     ),
     "",
     "## Original buying guides",
     "",
-    ...posts.map((post) => link(post.title, `/blog/${post.slug}`, post.excerpt)),
+    ...posts
+      .filter((post) => !post.meta.noindex)
+      .map((post) => link(post.title, `/blog/${post.slug}`, post.excerpt)),
     "",
     "## Product details",
     "",
-    ...catalog.products.map((product) =>
-      link(product.name, `/lots/${product.slug}`, product.description),
+    ...lots.map((product) =>
+      link(product.title, `/lots/${product.slug}`, listingSeo(product).description),
     ),
     "",
     "## Contact and identity",

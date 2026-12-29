@@ -1,4 +1,4 @@
-# NovaStock green palette
+# Escalate green palette
 
 The live theme is defined in `app/globals.css`. The original Palette design reference remains in `DESIGN-SYSTEM.md`; its navy/orange color values are superseded by these tokens.
 

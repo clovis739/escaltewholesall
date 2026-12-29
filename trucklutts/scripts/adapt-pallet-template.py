@@ -1,4 +1,4 @@
-"""One-time local adaptation of the copied Palette source to NovaStock."""
+"""One-time local adaptation of the copied Palette source to Escalate."""
 
 from pathlib import Path
 import json
@@ -14,8 +14,7 @@ for directory in ["app", "components", "content", "i18n", "lib"]:
     for file in (ROOT / directory).rglob("*"):
         if file.suffix in {".ts", ".tsx", ".json"}:
             text = file.read_text(encoding="utf-8")
-            text = text.replace("PalletPort", "NovaStock Wholesale").replace(
-                "Palle Liquidation-US", "NovaStock Wholesale"
+                          "Palle Liquidation-US", "Escalate Wholesale"
             )
             file.write_text(text, encoding="utf-8")
 
@@ -37,11 +36,11 @@ proxy = (
 )
 (ROOT / "proxy.ts").write_text(proxy, encoding="utf-8")
 # Keep the local file name separate from deployment credentials and example connection URLs.
-local_database_name = "novastock.db"
+local_database_name = "escalatewholesale.db"
 (ROOT / ".env").write_text(
     f'DATABASE_URL="file:./{local_database_name}"\nAUTH_SECRET="'
     + secrets.token_urlsafe(48)
-    + '"\nSTORE_NAME="NovaStock Wholesale"\nWAREHOUSE_LOCATION="Multiple U.S. distribution centers"\nFORCE_HTTPS="0"\n',
+    + '"\nSTORE_NAME="Escalate Wholesale"\nWAREHOUSE_LOCATION="Multiple U.S. distribution centers"\nFORCE_HTTPS="0"\n',
     encoding="utf-8",
 )
 ignore = (ROOT / ".gitignore").read_text(encoding="utf-8")

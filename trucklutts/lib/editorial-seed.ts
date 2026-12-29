@@ -4,7 +4,7 @@
  */
 
 import type { PrismaClient } from "@prisma/client";
-import posts from "../content/novastock-blog.json";
+import posts from "../content/escalatewholesale-blog.json";
 import { PAGE_SEO, BRAND_DESCRIPTION } from "../content/page-seo";
 import { blocksSchema } from "./blocks";
 import { SETTINGS_SCHEMAS } from "./settings-schema";
