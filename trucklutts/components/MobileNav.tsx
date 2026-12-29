@@ -305,7 +305,7 @@ function NavigationDrawer({
           setRender(true);
           setOpen(true);
         }}
-        className="grid h-10 w-10 place-items-center rounded-full hover:bg-sand lg:hidden"
+        className="grid h-10 w-10 place-items-center rounded-full hover:bg-white/10 lg:hidden"
         aria-label={tr("Open menu")}
         aria-expanded={open}
       >

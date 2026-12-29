@@ -21,6 +21,11 @@ await writeFile(`${directory}/mark.svg`, symbol());
 await writeFile(`${directory}/logo.svg`, wordmark());
 await writeFile(`${directory}/logo-inverse.svg`, wordmark(true));
 await writeFile("app/icon.svg", symbol());
+// White-tile mark for the navy email header.
+await sharp(Buffer.from(symbol(true)), { density: 288 })
+  .resize(184, 184)
+  .png()
+  .toFile(`${directory}/mark-inverse.png`);
 await sharp(Buffer.from(wordmark())).resize(1240, 296).png().toFile(`${directory}/logo.png`);
 await sharp(Buffer.from(wordmark(true)))
   .resize(1240, 296)

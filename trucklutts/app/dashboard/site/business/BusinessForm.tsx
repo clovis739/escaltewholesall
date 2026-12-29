@@ -173,7 +173,7 @@ export function BusinessForm({ initial }: { initial: Value }) {
                 type="tel"
                 label="WhatsApp"
                 placeholder="+1 614 555 0100"
-                hint="Include the country code. Shows the floating “Chat on WhatsApp” button on every page (leave empty to hide it)."
+                hint="Include the country code. Turns on the WhatsApp chat button, order buttons and groups popup. Leave empty to turn them all off."
               />
             </div>
           </FormSection>

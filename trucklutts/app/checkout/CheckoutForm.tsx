@@ -694,15 +694,17 @@ export function CheckoutForm(props: {
             </p>
           </div>
         </div>
-        <section className="card space-y-3 p-4 sm:p-5" aria-label={t("Order through WhatsApp")}>
-          <h2 className="font-display text-lg font-bold">{t("Order through WhatsApp")}</h2>
-          <p className="text-sm leading-relaxed text-muted">
-            {t(
-              "Prefer to order with our team? Share the items in your cart on WhatsApp to confirm availability, delivery and the final total.",
-            )}
-          </p>
-          {props.whatsappOrder}
-        </section>
+        {props.whatsappOrder && (
+          <section className="card space-y-3 p-4 sm:p-5" aria-label={t("Order through WhatsApp")}>
+            <h2 className="font-display text-lg font-bold">{t("Order through WhatsApp")}</h2>
+            <p className="text-sm leading-relaxed text-muted">
+              {t(
+                "Prefer to order with our team? Share the items in your cart on WhatsApp to confirm availability, delivery and the final total.",
+              )}
+            </p>
+            {props.whatsappOrder}
+          </section>
+        )}
       </aside>
     </form>
   );

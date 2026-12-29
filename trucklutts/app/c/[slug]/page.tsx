@@ -238,7 +238,7 @@ export default async function CategoryLanding({
           </section>
         ) : (
           <>
-            <section id="best-value" className="scroll-mt-24">
+            <section id="best-value" className="scroll-mt-36">
               <div className="mb-4 flex flex-wrap items-end justify-between gap-x-4 gap-y-1">
                 <h2 className="font-display text-2xl font-bold">{t("Best value right now")}</h2>
                 <Link
@@ -266,7 +266,7 @@ export default async function CategoryLanding({
               />
             </section>
 
-            <section id="newest" className="scroll-mt-24">
+            <section id="newest" className="scroll-mt-36">
               <div className="mb-4 flex flex-wrap items-end justify-between gap-x-4 gap-y-1">
                 <h2 className="font-display text-2xl font-bold">{t("Newly listed")}</h2>
                 <Link

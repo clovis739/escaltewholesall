@@ -71,7 +71,7 @@ export default async function CategoriesPage() {
             key={g.group}
             id={anchor(g.group)}
             aria-labelledby={`h-${anchor(g.group)}`}
-            className="scroll-mt-24"
+            className="scroll-mt-36"
           >
             <h2
               id={`h-${anchor(g.group)}`}

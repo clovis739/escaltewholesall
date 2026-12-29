@@ -292,7 +292,7 @@ export default async function Home({
           <section
             key={key}
             id="explore-lots"
-            className={`container-pp scroll-mt-24 pb-12 ${top(prev)}`}
+            className={`container-pp scroll-mt-36 pb-12 ${top(prev)}`}
           >
             <Head
               title={s.title}
@@ -334,7 +334,7 @@ export default async function Home({
           <section
             key={key}
             id="recently-added"
-            className={`container-pp scroll-mt-24 pb-12 ${top(prev)}`}
+            className={`container-pp scroll-mt-36 pb-12 ${top(prev)}`}
           >
             <Head
               title={s.title}
@@ -425,7 +425,7 @@ export default async function Home({
           <section
             key={key}
             id="best-value"
-            className={`container-pp scroll-mt-24 pb-12 ${top(prev)}`}
+            className={`container-pp scroll-mt-36 pb-12 ${top(prev)}`}
           >
             <Head
               title={s.title}

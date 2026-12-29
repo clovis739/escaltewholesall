@@ -33,7 +33,7 @@ export async function ProductReviews({ lotId, sellerId }: { lotId: string; selle
     <section
       id="reviews"
       aria-labelledby="product-reviews-title"
-      className="mt-12 scroll-mt-28 space-y-5"
+      className="mt-12 scroll-mt-36 space-y-5"
     >
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div>

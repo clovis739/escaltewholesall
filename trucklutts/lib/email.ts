@@ -5,7 +5,7 @@
 
 import "server-only";
 import { sendEmail as sendRaw } from "./email-client";
-import { BRAND, LOGO_WORDMARK } from "./email-layout";
+import { LOGO_WORDMARK, wordmarkHtml } from "./email-layout";
 import { rebrandText } from "./settings-schema";
 
 export { emailConfigured, validEmail } from "./email-client";
@@ -19,7 +19,7 @@ const escHtml = (s: string) =>
 /**
  * Sends an email with the current brand: every "Escalate Wholesale" in the subject, text and HTML
  * (templates, headers, footers) becomes the business name from Admin → Business profile, and the
- * header logo uses its green highlight.
+ * header logo shows its accent word in light blue.
  */
 export async function sendEmail(message: Parameters<typeof sendRaw>[0]) {
   let name = "";
@@ -34,8 +34,11 @@ export async function sendEmail(message: Parameters<typeof sendRaw>[0]) {
   const i = accent ? name.lastIndexOf(accent) : -1;
   const wordmark =
     i >= 0
-      ? `${escHtml(name.slice(0, i))}<span style="color:${BRAND.signal}">${escHtml(accent)}</span>${escHtml(name.slice(i + accent.length))}`
-      : escHtml(name);
+      ? wordmarkHtml(
+          escHtml(`${name.slice(0, i)}${name.slice(i + accent.length)}`.trim()),
+          escHtml(accent),
+        )
+      : wordmarkHtml(escHtml(name));
   return sendRaw({
     ...message,
     subject: rebrandText(message.subject, name),

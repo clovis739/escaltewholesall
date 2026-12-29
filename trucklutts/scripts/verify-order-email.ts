@@ -76,6 +76,7 @@ async function main() {
     });
     orderId = order.id;
     const settings = await getOrderNotifications();
+    // Customer emails are always English, even for a buyer with an old saved Spanish preference.
     for (const lang of ["en", "es"]) {
       if (lang === "es")
         await db.siteSetting.create({ data: { key: `pref.locale.${userId}`, value: '"es"' } });
@@ -97,20 +98,12 @@ async function main() {
           "Call before arrival",
         ])
           assert(message.text.includes(expected), expected);
-      assert(
-        customer.text.includes(
-          lang === "es" ? settings.customerMessageEs : settings.customerMessage,
-        ),
-      );
-      assert(
-        customer.html.includes(
-          lang === "es" ? settings.customerMessageEs : settings.customerMessage,
-        ),
-      );
+      assert(customer.text.includes(settings.customerMessage));
+      assert(customer.html.includes(settings.customerMessage));
       assert(!JSON.stringify(captured).includes("NEVER-IN-EMAIL"));
     }
     console.log(
-      "Verified customer/admin emails, contact and order data, English/Spanish acknowledgement and secret exclusion. Provider intercepted; no email sent.",
+      "Verified customer/admin emails, contact and order data, English acknowledgement and secret exclusion. Provider intercepted; no email sent.",
     );
   } finally {
     globalThis.fetch = originalFetch;

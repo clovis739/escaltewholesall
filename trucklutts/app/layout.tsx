@@ -25,6 +25,7 @@ import { LOCALE_TAG } from "@/i18n/config";
 import { getBrandLogo } from "@/lib/brand";
 import { gaMeasurementId } from "@/lib/analytics";
 import { SITE_NAME, siteMetadata } from "@/lib/seo";
+import { whatsappNumber } from "@/lib/whatsapp-order";
 import { SEO_ORIGIN } from "@/content/page-seo";
 import { getSetting, getSettings } from "@/lib/settings";
 import "./globals.css";
@@ -71,7 +72,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
     getSetting("whatsappGroups"),
     getStaffUser(),
   ]);
-  const whatsapp = (business.whatsapp || process.env.STORE_WHATSAPP || "").replace(/\D/g, "");
+  const whatsapp = whatsappNumber(business.whatsapp || process.env.STORE_WHATSAPP) ?? "";
   const isStaffViewer = !!staffViewer;
   // Staff browsing the shop would skew the numbers, so they are never tracked.
   const gaId = isStaffViewer ? null : gaMeasurementId(seo.gaMeasurementId);
@@ -113,15 +114,10 @@ export default async function RootLayout({ children }: { children: React.ReactNo
             <RouteProgress />
             <MotionProvider>
               <HideOnAdmin active={isStaffViewer}>
-                {waGroups.enabled && waGroups.groups.length > 0 && (
+                {whatsapp && waGroups.enabled && waGroups.groups.length > 0 && (
                   <WhatsAppGroups settings={waGroups} />
                 )}
                 {announcement.enabled && <AnnouncementBar settings={announcement} />}
-                <div className="bg-ink px-4 py-2 text-center text-xs text-white">
-                  {locale === "es"
-                    ? "Mayoreo para México · Precios de referencia en MXN · Origen de mercancía: EE. UU."
-                    : "Wholesale inventory · Prices in USD · Published shipping origins: United States"}
-                </div>
                 <Header />
               </HideOnAdmin>
               <main className="min-w-0">{children}</main>

@@ -23,17 +23,19 @@ An old subscription token cannot cancel a newer subscription. Keep AUTH_SECRET s
 
 ## Environment
 
-Configure these on Netlify as well as locally, then redeploy:
+On the live server, run `sudo escalate-email`: it asks for the inbox and the Resend key, sends a test
+email, saves the settings and restarts the store. For local use, set these in `.env`:
 
 ```env
-APP_URL=https://escalatewholesale.com
-EMAIL_FROM=Escalate Wholesale <orders@escalatewholesale.com>
+APP_URL=https://www.escalatewholesale.com
+EMAIL_FROM=Escalate Wholesale <orders@sales.escalatewholesale.com>
 EMAIL_TO=sales@escalatewholesale.com
 RESEND_API_KEY=<save the private Resend key in your environment>
 AUTH_SECRET=<existing stable application secret>
 ```
 
-Verify escalatewholesale.com in Resend. Domain verification does not create an inbox for
+Emails are sent from sales.escalatewholesale.com, which must be verified in Resend; the API key needs
+sending access to that domain. Domain verification does not create an inbox for
 sales@escalatewholesale.com: that address must separately be a working mailbox or forwarding alias.
 Admin → Site settings → Order notifications can override the admin recipient for orders.
 Contact/newsletter notifications use EMAIL_TO. Neither credentials nor bank account details

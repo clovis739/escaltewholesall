@@ -226,6 +226,8 @@ export const ES_CHECKOUT: Dictionary = {
   "Enter a valid postal code.": "Ingresa un código postal válido.",
   "Enter postal code": "Ingresa el código postal",
   "Choose a country from the list.": "Elige un país de la lista.",
+  "Choose bank transfer or Zelle so our team can confirm the total.":
+    "Elige transferencia bancaria o Zelle para que nuestro equipo confirme el total.",
   "Choose bank transfer, Zelle or WhatsApp so our team can confirm the total.":
     "Elige transferencia bancaria, Zelle o WhatsApp para que nuestro equipo confirme el total.",
   "Mexico CLABE (SPEI)": "CLABE México (SPEI)",

@@ -369,7 +369,7 @@ export default async function LotPage({ params }: Props) {
             </a>
           ))}
         </nav>
-        <section id="overview" className="scroll-mt-28 space-y-3">
+        <section id="overview" className="scroll-mt-36 space-y-3">
           <h2 className="font-display text-2xl font-bold">{t("About this lot")}</h2>
           <ProductDescription product={product} description={lot.description} t={t} />
           {product?.excluded_contents.length ? (
@@ -379,7 +379,7 @@ export default async function LotPage({ params }: Props) {
             </p>
           ) : null}
         </section>
-        <section id="specifications" className="scroll-mt-28 space-y-4">
+        <section id="specifications" className="scroll-mt-36 space-y-4">
           <h2 className="font-display text-2xl font-bold">
             <TranslatedText text={"Know what you’re sourcing"} />
           </h2>
@@ -444,7 +444,7 @@ export default async function LotPage({ params }: Props) {
             </p>
           )}
         </section>
-        <section id="shipping" className="scroll-mt-28 space-y-3">
+        <section id="shipping" className="scroll-mt-36 space-y-3">
           <h2 className="font-display text-2xl font-bold">{t("Shipping and fulfillment")}</h2>
           <div className="card flex gap-4 p-5">
             <Truck aria-hidden className="h-6 w-6 shrink-0 text-signal-dark" />

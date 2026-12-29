@@ -31,7 +31,7 @@ import { getT } from "@/i18n/server";
 import { translateMessage } from "@/i18n/config";
 import { Prisma } from "@prisma/client";
 import { guardOrderPlacement } from "@/lib/order-placement";
-import { whatsappPaymentMethods } from "@/lib/whatsapp-order";
+import { whatsappNumber, whatsappPaymentMethods } from "@/lib/whatsapp-order";
 import { MEXICO_STATES } from "@/lib/market";
 import { findCountry, postalCodeOk } from "@/lib/countries";
 import { isCheckoutPayment } from "@/lib/payment-methods";
@@ -155,7 +155,11 @@ async function placeOrderInner(_: FormState, formData: FormData): Promise<FormSt
   if (!mexicoOrder && !postalCodeOk(country.code, ship.shipPostal))
     return { error: "Enter a valid postal code." };
   if (internationalOrder && !isCheckoutPayment(ship.paymentMethod))
-    return { error: "Choose bank transfer, Zelle or WhatsApp so our team can confirm the total." };
+    return {
+      error: whatsappNumber(business.whatsapp)
+        ? "Choose bank transfer, Zelle or WhatsApp so our team can confirm the total."
+        : "Choose bank transfer or Zelle so our team can confirm the total.",
+    };
   /**
    * Provides the req step used by customer orders.
    */

@@ -24,7 +24,6 @@ export async function WhatsAppOrder({
   items,
   orderNumber,
   label = "Buy on WhatsApp",
-  showUnavailable = true,
   compact = false,
   disabled = false,
   formId,
@@ -34,7 +33,6 @@ export async function WhatsAppOrder({
   items: WhatsAppOrderItem[];
   orderNumber?: string;
   label?: string;
-  showUnavailable?: boolean;
   compact?: boolean;
   disabled?: boolean;
   formId?: string;
@@ -66,7 +64,9 @@ export async function WhatsAppOrder({
     ...savedCustomer,
   };
   const number = whatsappNumber(business.whatsapp);
-  if (number && !disabled)
+  // No number in Admin → Business profile: WhatsApp ordering is off everywhere.
+  if (!number) return null;
+  if (!disabled)
     return (
       <div className="space-y-2" data-whatsapp-order="available">
         <WhatsAppPurchaseButton
@@ -113,10 +113,9 @@ export async function WhatsAppOrder({
         )}
       </div>
     );
-  if (!showUnavailable && !disabled) return null;
-  const buttonClass = `inline-flex min-h-12 w-full cursor-not-allowed items-center justify-center gap-2 border border-signal-dark bg-signal-dark px-4 py-3 text-sm font-semibold text-white ${compact ? "rounded-md" : "rounded-full"} ${disabled ? "opacity-60" : ""}`;
+  const buttonClass = `inline-flex min-h-12 w-full cursor-not-allowed items-center justify-center gap-2 border border-signal-dark bg-signal-dark px-4 py-3 text-sm font-semibold text-white ${compact ? "rounded-md" : "rounded-full"} opacity-60`;
   return (
-    <div className="space-y-2" data-whatsapp-order={disabled ? "sold-out" : "unavailable"}>
+    <div className="space-y-2" data-whatsapp-order="sold-out">
       <button type="button" disabled className={buttonClass}>
         <MessageCircle aria-hidden className="h-4 w-4" />
         {t(label)}
@@ -128,13 +127,7 @@ export async function WhatsAppOrder({
             : "text-xs leading-relaxed text-muted"
         }
       >
-        {t(
-          disabled
-            ? "Sold out"
-            : compact
-              ? "WhatsApp ordering is not connected yet."
-              : "WhatsApp ordering is not available yet. You can save your request using the checkout form or contact our team.",
-        )}
+        {t("Sold out")}
       </p>
     </div>
   );

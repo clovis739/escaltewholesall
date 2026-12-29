@@ -19,7 +19,7 @@ import { getI18n } from "@/i18n/server";
 import { db } from "@/lib/db";
 import { findBlockingOrder } from "@/lib/order-placement";
 import { ExistingOrderNotice } from "@/components/checkout/ExistingOrderNotice";
-import { whatsappPaymentMethods } from "@/lib/whatsapp-order";
+import { whatsappNumber, whatsappPaymentMethods } from "@/lib/whatsapp-order";
 import { isCheckoutPayment } from "@/lib/payment-methods";
 import { getFxRates } from "@/lib/fx";
 import { GUEST_ROLE } from "@/lib/guest";
@@ -62,6 +62,7 @@ export default async function CheckoutPage({
     getFxRates(),
   ]);
   const business = await getSetting("business");
+  const whatsappOn = !!whatsappNumber(business.whatsapp);
   if (cart.items.length === 0 || cart.minimumsUnmet.length > 0 || cart.unavailable.length > 0)
     redirect(lh("/cart"));
 
@@ -95,33 +96,34 @@ export default async function CheckoutPage({
           {t("Secure checkout")}
         </p>
       </div>
-      <section
-        className="mb-6 grid gap-4 rounded-2xl border border-signal/30 bg-sand p-4 sm:p-5 lg:grid-cols-[minmax(0,1fr)_340px] lg:items-center"
-        aria-label={t("Order through WhatsApp")}
-      >
-        <div>
-          <h2 className="font-display text-lg font-bold">{t("Order through WhatsApp")}</h2>
-          <p className="mt-1 text-sm text-muted">
-            {t(
-              "Prefer to order with our team? Share the items in your cart on WhatsApp to confirm availability, delivery and the final total.",
-            )}
-          </p>
-        </div>
-        <WhatsAppOrder
-          label="Buy on WhatsApp"
-          formId="checkout-order-form"
-          discountCents={cart.discountCents}
-          showUnavailable
-          items={cart.items.map((item) => ({
-            title: item.lot.title,
-            slug: item.lot.slug,
-            quantity: item.quantity,
-            unitCents: item.unitCents,
-            itemsPerLot: item.lot.units,
-            palletsPerLot: item.lot.palletCount,
-          }))}
-        />
-      </section>
+      {whatsappOn && (
+        <section
+          className="mb-6 grid gap-4 rounded-2xl border border-signal/30 bg-sand p-4 sm:p-5 lg:grid-cols-[minmax(0,1fr)_340px] lg:items-center"
+          aria-label={t("Order through WhatsApp")}
+        >
+          <div>
+            <h2 className="font-display text-lg font-bold">{t("Order through WhatsApp")}</h2>
+            <p className="mt-1 text-sm text-muted">
+              {t(
+                "Prefer to order with our team? Share the items in your cart on WhatsApp to confirm availability, delivery and the final total.",
+              )}
+            </p>
+          </div>
+          <WhatsAppOrder
+            label="Buy on WhatsApp"
+            formId="checkout-order-form"
+            discountCents={cart.discountCents}
+            items={cart.items.map((item) => ({
+              title: item.lot.title,
+              slug: item.lot.slug,
+              quantity: item.quantity,
+              unitCents: item.unitCents,
+              itemsPerLot: item.lot.units,
+              palletsPerLot: item.lot.palletCount,
+            }))}
+          />
+        </section>
+      )}
 
       <CheckoutForm
         items={cart.items.map((i) => ({
@@ -151,20 +153,21 @@ export default async function CheckoutPage({
         taxExempt={user?.certStatus === "APPROVED"}
         email={guest ? "" : user.email}
         whatsappOrder={
-          <WhatsAppOrder
-            label="Buy on WhatsApp"
-            formId="checkout-order-form"
-            discountCents={cart.discountCents}
-            showUnavailable
-            items={cart.items.map((item) => ({
-              title: item.lot.title,
-              slug: item.lot.slug,
-              quantity: item.quantity,
-              unitCents: item.unitCents,
-              itemsPerLot: item.lot.units,
-              palletsPerLot: item.lot.palletCount,
-            }))}
-          />
+          whatsappOn && (
+            <WhatsAppOrder
+              label="Buy on WhatsApp"
+              formId="checkout-order-form"
+              discountCents={cart.discountCents}
+              items={cart.items.map((item) => ({
+                title: item.lot.title,
+                slug: item.lot.slug,
+                quantity: item.quantity,
+                unitCents: item.unitCents,
+                itemsPerLot: item.lot.units,
+                palletsPerLot: item.lot.palletCount,
+              }))}
+            />
+          )
         }
         config={{
           paymentTitle: checkout.paymentTitle,

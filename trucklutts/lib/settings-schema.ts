@@ -577,7 +577,8 @@ export const DEFAULTS: SettingsMap = {
     email: "",
     salesEmail: "",
     phone: "",
-    whatsapp: "+18182746389",
+    // Empty keeps every WhatsApp feature off until the owner enters a number.
+    whatsapp: "",
     addressStreet: "14059 Stage Rd",
     addressCity: "Santa Fe Springs",
     addressRegion: "CA",

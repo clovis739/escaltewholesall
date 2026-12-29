@@ -15,18 +15,22 @@ import { MobileNav, type MobileLink } from "./MobileNav";
 import { NavDropdown } from "./NavDropdown";
 import { getSettings, headerTones, type NavTone } from "@/lib/settings";
 import { can, isStaff } from "@/lib/permissions";
-import { Heart, LayoutDashboard, LogOut, Search, ShoppingCart } from "lucide-react";
+import { Heart, LayoutDashboard, LogOut, Search, ShoppingCart, User } from "lucide-react";
 import { getI18n } from "@/i18n/server";
 
+/** Menu links on the navy bar. */
+const PILL_BASE =
+  "h-9 shrink-0 rounded-lg px-3 font-semibold text-white transition-colors focus-visible:outline-2 focus-visible:outline-white";
 const PILL: Record<NavTone, string> = {
-  primary: "shrink-0 rounded-full bg-ink px-3 py-1.5 font-semibold text-white hover:bg-ink-2",
-  urgent: "shrink-0 rounded-full px-3 py-1.5 font-semibold text-rust hover:bg-sand",
-  default: "shrink-0 rounded-full px-3 py-1.5 font-semibold hover:bg-sand",
+  primary: `${PILL_BASE} bg-signal hover:bg-signal-dark`,
+  urgent: `${PILL_BASE} text-leaf hover:bg-white/10`,
+  default: `${PILL_BASE} hover:bg-white/10`,
 };
 
 /**
- * Storefront header. Quick links (Admin → Site → Navigation) are grouped under "Shop"; DB
- * categories under "Categories" (a mega menu by department group).
+ * Storefront header: one navy bar with the logo, centred menus (large screens; smaller ones use
+ * the drawer) and search, account and cart on the right. Quick links (Admin → Site → Navigation) are grouped under
+ * "Shop"; DB categories under "Categories" (a mega menu by department group).
  */
 export async function Header() {
   const [user, categoryGroups, settings, { t, lh }] = await Promise.all([
@@ -45,7 +49,7 @@ export async function Header() {
     })),
     ...(nav.mobileExtra ?? []).map((l) => ({ label: l.label, href: lh(l.href), children: [] })),
   ];
-  // Three centred drop-downs. Plain quick links from Admin → Site → Navigation are sorted by URL:
+  // Three drop-downs. Plain quick links from Admin → Site → Navigation are sorted by URL:
   // lot-size pages go under "Lot sizes", everything else under "Shop". Categories come from the database.
   const SIZE_PATHS = ["/truckloads", "/pallets", "/case-packs"];
   const plain = nav.header
@@ -80,17 +84,24 @@ export async function Header() {
   const canInbox = staff && can(user?.role, "inbox");
 
   return (
-    <header className="relative top-0 z-40 bg-white [@media(min-height:560px)]:sticky">
-      <div className="container-pp flex h-16 items-center gap-3 sm:gap-4 lg:grid lg:grid-cols-[auto_minmax(0,1fr)_auto] lg:gap-4">
-        <Link href={lh("/")} className="shrink-0 justify-self-start text-ink">
-          <Logo />
+    <header className="relative top-0 z-40 border-b border-white/15 bg-navy text-white [@media(min-height:560px)]:sticky">
+      <div className="container-pp flex h-16 items-center gap-3 sm:gap-4 lg:grid lg:h-[72px] lg:grid-cols-[1fr_auto_1fr]">
+        <Link href={lh("/")} className="shrink-0 justify-self-start">
+          <Logo className="text-white" />
         </Link>
-        {/* Centre: three drop-downs on large screens; the search box takes this spot on tablets. */}
-        <div
-          className="hidden min-w-0 items-center justify-center gap-1 whitespace-nowrap text-xs lg:flex xl:text-sm"
+        <nav
           aria-label={t("Shop")}
-          role="navigation"
+          className="hidden min-w-0 items-center justify-center gap-1 whitespace-nowrap text-sm lg:flex"
         >
+          {megaGroups.length > 0 && (
+            <NavDropdown
+              item={{ label: t("Categories"), href: lh("/categories") }}
+              allLabel={t("Browse all categories")}
+              childLinks={[]}
+              groups={megaGroups}
+              className={PILL.default}
+            />
+          )}
           {shopLinks.length > 0 && (
             <NavDropdown
               item={{ label: t("Shop"), href: lh("/lots") }}
@@ -107,15 +118,6 @@ export async function Header() {
               className={PILL.default}
             />
           )}
-          {megaGroups.length > 0 && (
-            <NavDropdown
-              item={{ label: t("Categories"), href: lh("/categories") }}
-              allLabel={t("Browse all categories")}
-              childLinks={[]}
-              groups={megaGroups}
-              className={PILL.default}
-            />
-          )}
           {groupLinks.map(({ item, i }) => (
             <NavDropdown
               key={`${item.href}-${i}`}
@@ -124,46 +126,19 @@ export async function Header() {
               className={PILL[tones[i]]}
             />
           ))}
-        </div>
-        <form action={lh("/search")} className="relative hidden flex-1 md:block lg:hidden">
-          <Search
-            aria-hidden
-            className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-muted"
-          />
-          <input
-            name="q"
-            type="search"
-            aria-label={t("Search lots")}
-            placeholder={t("Search products, brands, SKUs…")}
-            className="input rounded-full pl-10"
-          />
-        </form>
-        <nav className="relative ml-auto flex shrink-0 items-center gap-1 justify-self-end whitespace-nowrap text-sm font-medium sm:gap-2 lg:ml-0">
-          {/* Compact search leaves room for the wordmark and translated navigation. */}
+        </nav>
+        <nav className="relative ml-auto flex shrink-0 items-center gap-1 justify-self-end whitespace-nowrap text-sm font-medium sm:gap-2">
           <Link
             href={lh("/search")}
-            className="hidden h-10 w-10 place-items-center rounded-full hover:bg-sand lg:grid 2xl:hidden"
+            className={`${user ? "hidden min-[400px]:grid" : "grid"} h-10 w-10 place-items-center rounded-full hover:bg-white/10`}
             aria-label={t("Search lots")}
           >
-            <Search aria-hidden className="h-5 w-5" strokeWidth={1.8} />
+            <Search aria-hidden className="h-5 w-5" strokeWidth={2} />
           </Link>
-          <form action={lh("/search")} className="relative hidden 2xl:block 2xl:w-32">
-            <Search
-              aria-hidden
-              className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-muted"
-            />
-            <input
-              name="q"
-              type="search"
-              aria-label={t("Search lots")}
-              placeholder={t("Search lots…")}
-              className="input rounded-full pl-10"
-            />
-          </form>
           {staff && (
             <Link
               href="/dashboard"
-              className="hidden items-center gap-1.5 rounded-full bg-sand px-3 py-2 font-semibold hover:bg-line xl:inline-flex"
+              className="hidden items-center gap-1.5 rounded-full bg-white/10 px-3 py-2 font-semibold hover:bg-white/20 xl:inline-flex"
             >
               <LayoutDashboard aria-hidden className="h-4 w-4" /> {t("Admin")}
             </Link>
@@ -172,13 +147,13 @@ export async function Header() {
             <>
               <Link
                 href={lh("/orders")}
-                className="hidden rounded-full px-3 py-2 hover:bg-sand xl:block"
+                className="hidden rounded-full px-3 py-2 hover:bg-white/10 xl:block"
               >
                 {t("My orders")}
               </Link>
               <Link
                 href={lh("/account/favorites")}
-                className="hidden h-10 w-10 place-items-center rounded-full hover:bg-sand sm:grid"
+                className="hidden h-10 w-10 place-items-center rounded-full hover:bg-white/10 sm:grid"
                 aria-label={t("Saved lots")}
               >
                 <Heart aria-hidden className="h-6 w-6" strokeWidth={1.8} />
@@ -186,11 +161,11 @@ export async function Header() {
               <details className="sm:relative">
                 <summary
                   aria-label={t("Account menu")}
-                  className="grid h-10 w-10 cursor-pointer list-none place-items-center rounded-full bg-ink font-display text-xs font-bold text-white"
+                  className="grid h-10 w-10 cursor-pointer list-none place-items-center rounded-full bg-white font-display text-xs font-bold text-navy"
                 >
                   {initials(user.name)}
                 </summary>
-                <div className="pp-pop pp-pop-in absolute right-0 mt-2 w-56 max-w-[calc(100vw-2rem)] rounded-xl bg-white p-2 text-sm">
+                <div className="pp-pop pp-pop-in absolute right-0 mt-2 w-56 max-w-[calc(100vw-2rem)] rounded-xl bg-white p-2 text-sm text-ink">
                   <p className="truncate px-3 py-2 text-xs text-muted">
                     {user.businessName ?? user.email}
                   </p>
@@ -219,21 +194,28 @@ export async function Header() {
               </details>
             </>
           ) : (
-            <Link href={lh("/login")} className="btn-dark hidden h-10 shrink-0 px-5 sm:inline-flex">
+            <Link
+              href={lh("/login")}
+              className="hidden h-10 shrink-0 items-center gap-2 rounded-full px-3 font-semibold hover:bg-white/10 sm:inline-flex"
+            >
+              <User aria-hidden className="h-6 w-6" strokeWidth={1.8} />
               {t("Account")}
             </Link>
           )}
           <Link
             href={lh("/cart")}
-            className="relative grid h-10 w-10 place-items-center rounded-full hover:bg-sand"
-            aria-label={t("Cart")}
+            className="inline-flex h-10 min-w-10 items-center justify-center gap-2 rounded-full font-semibold hover:bg-white/10 lg:ml-1 lg:bg-signal lg:px-4 lg:hover:bg-signal-dark"
+            aria-label={cartCount > 0 ? `${t("Cart")} (${cartCount})` : t("Cart")}
           >
-            <ShoppingCart aria-hidden className="h-6 w-6" strokeWidth={1.8} />
-            {cartCount > 0 && (
-              <span className="absolute -right-0.5 -top-0.5 grid h-5 min-w-5 place-items-center rounded-full bg-signal px-1 text-[11px] font-bold text-white">
-                {cartCount}
-              </span>
-            )}
+            <span className="relative">
+              <ShoppingCart aria-hidden className="h-6 w-6" strokeWidth={1.8} />
+              {cartCount > 0 && (
+                <span className="absolute -right-2.5 -top-2 grid h-5 min-w-5 place-items-center rounded-full bg-white px-1 text-[11px] font-bold text-navy">
+                  {cartCount}
+                </span>
+              )}
+            </span>
+            <span className="hidden lg:inline">{t("Cart")}</span>
           </Link>
           <MobileNav
             user={

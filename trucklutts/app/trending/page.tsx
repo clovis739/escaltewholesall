@@ -113,7 +113,7 @@ export default async function Trending({
         </div>
       </section>
 
-      <section id="most-viewed" className="scroll-mt-24">
+      <section id="most-viewed" className="scroll-mt-36">
         <div className="mb-4 flex flex-wrap items-end justify-between gap-2">
           <h2 className="font-display text-2xl font-bold">{t("Most viewed")}</h2>
           <Link

@@ -105,7 +105,7 @@ export default async function OrderPage({
           <MarketNotice checkout locale={locale} />
         </div>
       )}
-      {order.paymentMethod === "WHATSAPP" && order.status === "PENDING" && (
+      {payMethod?.id === "WHATSAPP" && order.status === "PENDING" && (
         <div className="card mb-6 space-y-3 p-5">
           <h2 className="font-display text-lg font-bold">
             <TranslatedText text={"Complete your order on WhatsApp"} />

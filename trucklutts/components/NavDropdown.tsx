@@ -144,10 +144,16 @@ export function NavDropdown({
     if (!r) return;
     const vw = document.documentElement.clientWidth;
     const w = Math.min(mega ? 1040 : 256, vw - 16);
-    // The mega menu is centred under the button (clamped to the viewport); the small list aligns to its left edge.
-    const left = mega ? r.left + r.width / 2 - w / 2 : r.left;
+    // The mega menu is centred on the page; the small list aligns to the left edge of its button.
+    const left = mega ? (vw - w) / 2 : r.left;
+    // Open just below the header bar rather than over its bottom edge.
+    const bar = btn.current?.closest("header")?.getBoundingClientRect().bottom ?? r.bottom;
     // Width comes from JS (clientWidth excludes the scrollbar, unlike 100vw), so the panel never slides under it.
-    setPos({ left: Math.max(8, Math.min(left, vw - w - 8)), top: r.bottom + 6, width: w });
+    setPos({
+      left: Math.max(8, Math.min(left, vw - w - 8)),
+      top: Math.max(r.bottom, bar) + 4,
+      width: w,
+    });
   }, [mega]);
 
   useEffect(() => setOpen(false), [pathname]);
@@ -213,7 +219,7 @@ export function NavDropdown({
       <button
         ref={btn}
         type="button"
-        className={`${className} inline-flex items-center gap-1 ${open && !/\bbg-ink\b/.test(className) ? "bg-sand text-signal-dark" : ""}`}
+        className={`${className} inline-flex items-center gap-1 ${open ? "bg-white/15" : ""}`}
         aria-expanded={open}
         aria-controls={open ? id : undefined}
         data-open={open || undefined}

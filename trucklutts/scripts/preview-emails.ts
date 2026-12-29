@@ -27,7 +27,7 @@ async function main() {
   const price = lot?.priceCents || 50000;
   const order: OrderNotice = {
     id: "preview-order",
-    number: "NS-PREVIEW-1001",
+    number: "PP-PREVIEW-1001",
     status: "PENDING",
     paymentMethod: "WIRE",
     subtotalCents: price * 2,

@@ -1,6 +1,6 @@
 ﻿# WhatsApp ordering
 
-The owner supplied +18182746389 is configured in the business profile. Change it in Admin > Site > Business profile > WhatsApp; STORE_WHATSAPP remains an environment fallback. Invalid or missing numbers disable the action.
+WhatsApp is off until a number is saved in Admin > Site > Business profile > WhatsApp; STORE_WHATSAPP remains an environment fallback. With a missing or invalid number, the chat button, order buttons, checkout option and groups popup are all hidden.
 
 Product cards, product pages, cart, checkout and pending-order continuation open a contact review dialog. Guests can enter their name and phone without checkout. Signed-in buyers start with their saved contact and delivery details. Checkout uses current, unsaved form values for recipient, phone, address, notes, purchase order and delivery preferences. Buyers can edit the contact details before continuing.
 
