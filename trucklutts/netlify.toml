@@ -1,5 +1,4 @@
-# The existing truckloadss project deploys clovis739/ngalle, branch main.
-# Netlify's native Git integration then builds and publishes each push to main.
+# Escalate Wholesale. Set the repository base directory to trucklutts.
 [build]
   command = "npm run build:netlify"
   publish = ".next"

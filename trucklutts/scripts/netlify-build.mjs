@@ -4,7 +4,7 @@
  * This does not create tables, seed inventory, copy customer data or change the local schema. On
  * the Tencent server it also adds new owner products to the live database (create-only).
  */
-import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { copyFile, mkdir, readFile, writeFile } from "node:fs/promises";
 import { spawnSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
@@ -67,28 +67,15 @@ export async function buildNetlify({ checkOnly = false } = {}) {
     console.log(
       "Building the read-only catalogue preview. Customer data, orders and payments are disabled.",
     );
+    const previewFile = path.resolve("prisma/netlify-preview.db");
+    process.env.DATABASE_URL = `file:${previewFile.replace(/\\/g, "/")}`;
     run("node_modules/prisma/build/index.js", [
       checkOnly ? "validate" : "generate",
       "--schema",
       "prisma/schema.prisma",
     ]);
     if (checkOnly) return;
-    // This disposable file is built from committed public content, never from the local store DB.
-    const previewFile = path.resolve("prisma/netlify-preview.db");
-    // Creating the file first also avoids SQLite schema-engine creation failures on Windows.
-    await writeFile(previewFile, new Uint8Array(), { flag: "wx" }).catch((error) => {
-      if (error.code !== "EEXIST") throw error;
-    });
-    process.env.DATABASE_URL = `file:${previewFile.replace(/\\/g, "/")}`;
-    run("node_modules/prisma/build/index.js", [
-      "db",
-      "push",
-      "--schema",
-      "prisma/schema.prisma",
-      "--skip-generate",
-    ]);
-    run("node_modules/tsx/dist/cli.mjs", ["prisma/seed.ts"]);
-    run("node_modules/tsx/dist/cli.mjs", ["scripts/prepare-catalog-preview.ts"]);
+    await copyFile("prisma/catalog-seed.db", previewFile);
     run("node_modules/next/dist/bin/next", ["build"]);
     return;
   }

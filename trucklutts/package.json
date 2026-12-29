@@ -8,6 +8,7 @@
     "build:netlify": "node scripts/netlify-build.mjs",
     "netlify:check": "node scripts/netlify-build.mjs --check",
     "start": "next start",
+    "start:sqlite": "node scripts/init-sqlite.mjs && next start",
     "lint": "eslint",
     "db:generate": "prisma generate",
     "db:push": "prisma db push",
